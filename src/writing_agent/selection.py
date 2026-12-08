@@ -1,6 +1,7 @@
 import copy
 import re
 
+from writing_agent.editorial_value import assess, meaningful_number
 from writing_agent.sources import cluster_to_item, source_quality_errors
 
 
@@ -117,30 +118,47 @@ def _editorial_assessment(item, source_count, in_diff):
         score += 2
         reasons.append(f"人物信号（{'、'.join(people[:3])}） +2")
 
-    if re.search(r"\d", text):
+    # 数字信号收紧：只认金额 / 比例 / 人数 / 百分比这类有新闻意义的量。
+    # 原实现是 `re.search(r"\d", text)` —— 任意数字都 +2，
+    # 于是「2026最佳取暖器Top 8」「11月30日-12月6日」这类也拿到数字分。
+    if meaningful_number(text):
         score += 2
-        reasons.append("数字信号 +2")
+        reasons.append("数字信号（金额/比例/人数） +2")
 
-    source_points = min(6, max(0, source_count - 1) * 2)
+    source_points = min(12, max(0, source_count - 1) * 4)
     score += source_points
     source_reason = f"{source_count} 个独立来源"
     if source_points:
         source_reason += f" +{source_points}"
     reasons.append(source_reason)
 
+    # 正文充分性：不再按长度无脑加分。
+    # 产品说明 / 评测文天然 1800 字，硬新闻可能只有 600 字，
+    # 长度与新闻价值并不正相关。改为：达到门槛即不再加分，
+    # 只有「事件性词汇」才说明这是一条真新闻。
     body_length = len(" ".join((item.get("body") or "").split()))
     if body_length >= 2000:
-        body_points = 3
+        reasons.append(f"正文充分（约 {body_length} 字）")
     elif body_length >= 1000:
-        body_points = 2
+        reasons.append(f"正文较充分（约 {body_length} 字）")
     else:
-        body_points = 1
-    score += body_points
-    reasons.append(f"正文充分（约 {body_length} 字） +{body_points}")
+        reasons.append(f"正文偏短（约 {body_length} 字）")
 
+    # 多源差异只作轻微排序信号 —— 产品需求明确要求它「不作为候选池硬限制」，
+    # 差异分析用于提示编辑，不该压倒其他因素（见 test_selection 的契约测试）。
     if in_diff and source_count > 1:
         score += 1
         reasons.append("多源差异 +1")
+
+    # 低新闻价值内容扣分：榜单 / 评测 / 教程 / 产品说明 / 促销 / 活动预告
+    value = assess(
+        item.get("title_zh") or item.get("title") or "",
+        item.get("summary_zh") or "",
+        item.get("body") or "",
+    )
+    if value.penalty:
+        score -= value.penalty
+        reasons.extend(value.reasons)
 
     return score, "；".join(reasons)
 
@@ -220,6 +238,23 @@ def build_candidates(clusters, digest, picker, count=20, diff_clusters=None, sum
                     "topic_id": item["topic_id"],
                     "title": item["title"],
                     "reasons": quality_errors,
+                }
+            )
+            continue
+
+        # 标题结构性缺陷直接排除：代词开头（翻译缺主语）或被截断的标题
+        # 无法作为选题使用 —— 读者看到「它还支持…」根本不知道在说什么。
+        value = assess(
+            item.get("title_zh") or item.get("title") or "",
+            item.get("summary_zh") or "",
+            item.get("body") or "",
+        )
+        if value.hard_exclude:
+            excluded.append(
+                {
+                    "topic_id": item["topic_id"],
+                    "title": item["title"],
+                    "reasons": [value.hard_exclude],
                 }
             )
             continue

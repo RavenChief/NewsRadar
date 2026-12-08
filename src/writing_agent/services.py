@@ -6,7 +6,8 @@ import sys
 import uuid
 from pathlib import Path
 
-from writing_agent.deepseek import DeepSeekClient, SkillLoader
+from writing_agent.llm import LazyLLMClient
+from writing_agent.deepseek import SkillLoader
 from writing_agent.history import (
     eligible_history,
     history_markdown,
@@ -98,7 +99,7 @@ class AgentServices:
         charter = (
             Path(__file__).parent / "charter" / "author-charter.md"
         ).read_text(encoding="utf-8")
-        client = DeepSeekClient()
+        client = LazyLLMClient()
         pipeline = Pipeline(client, SkillLoader(), charter)
         return cls(
             Path("."),

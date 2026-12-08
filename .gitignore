@@ -7,3 +7,11 @@ __pycache__/
 *.pyc
 dist/
 news-daily-*/
+
+# 生成物 / 临时备份（可由 studio 脚本重建）
+miniapp/studio/diff-report.html
+miniapp/studio/content.json.bak.*
+!miniapp/studio/content.json.bak.edition
+miniapp/hot20-preview.html
+*.bak
+*.tmp
