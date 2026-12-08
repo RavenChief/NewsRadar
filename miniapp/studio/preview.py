@@ -248,51 +248,51 @@ def render(content: dict[str, Any], dirty: bool = False) -> str:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NewsRadar · 小程序预览</title>
 <style>
-:root {{ --bg:#F7F3EC; --ink:#24211D; --paper-line:#D8CDBB; }}
+:root {{ --bg:#F4F5F7; --ink:#1B1B1F; --paper-line:#ECEEF1; --accent:#C1440E; }}
 * {{ box-sizing:border-box; }}
-body {{ margin:0; padding:34px 24px 60px; background:#D8CDBB;
+body {{ margin:0; padding:34px 24px 60px; background:#E8EAEE;
   font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif; }}
 .pv-wrap {{ max-width:1400px; margin:0 auto; }}
 .pv-head {{ display:flex; align-items:flex-end; justify-content:space-between;
   gap:20px; margin-bottom:22px; flex-wrap:wrap; }}
-.pv-head h1 {{ font-family:"Songti SC",Georgia,serif; font-size:26px; margin:0 0 6px;
-  color:#24211D; letter-spacing:-.3px; white-space:nowrap; }}
-.pv-head p {{ margin:0; color:#7C7365; font-size:13px; line-height:1.7; }}
+.pv-head h1 {{ font-size:22px; font-weight:600; margin:0 0 6px;
+  color:#1B1B1F; letter-spacing:-.3px; white-space:nowrap; }}
+.pv-head p {{ margin:0; color:#5E6169; font-size:13px; line-height:1.7; }}
 .pv-frames {{ display:flex; gap:26px; flex-wrap:wrap; align-items:flex-start; }}
 .pv-col {{ flex:0 0 auto; }}
-.pv-col-label {{ font-size:12px; color:#7C7365; margin-bottom:10px; letter-spacing:.5px; }}
+.pv-col-label {{ font-size:12px; color:#5E6169; margin-bottom:10px; letter-spacing:.5px; }}
 /* 提示条：置于页面顶部，不覆盖手机预览 */
-.pv-banner {{ background:#9A3412; color:#fff; padding:10px 18px; border-radius:3px;
+.pv-banner {{ background:#C1440E; color:#fff; padding:10px 18px; border-radius:10px;
   font-size:13px; margin:0 auto 18px; max-width:1400px;
-  box-shadow:0 4px 14px rgba(36,33,29,.18); }}
+  box-shadow:0 4px 14px rgba(27,27,31,.14); }}
 .phone {{ width:390px; height:844px; background:var(--bg); border-radius:34px; overflow:hidden;
-  border:9px solid #24211D; box-shadow:0 16px 40px rgba(36,33,29,.26); position:relative;
+  border:9px solid #1B1B1F; box-shadow:0 16px 40px rgba(27,27,31,.18); position:relative;
    }}
 .pv-scroll {{ height:100%; overflow-y:auto; padding-bottom:60px; }}
 .pv-scroll::-webkit-scrollbar {{ width:0; }}
 .navbar {{ height:44px; display:flex; align-items:center; justify-content:center; position:relative;
-  background:#EBE4D8; border-bottom:1px solid #D8CDBB; }}
-.nb-title {{ font-family:"Songti SC",Georgia,serif; font-size:16px; font-weight:600; color:#24211D; }}
-.nb-caps {{ position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(36,33,29,.2); }}
+  background:#FFFFFF; border-bottom:1px solid #ECEEF1; }}
+.nb-title {{ font-size:16px; font-weight:600; color:#1B1B1F; }}
+.nb-caps {{ position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(27,27,31,.18); }}
 .tabbar {{ position:absolute; left:0; right:0; bottom:0; height:56px; display:flex;
-  background:rgba(255,253,248,.97); border-top:1px solid rgba(36,33,29,.13); }}
+  background:rgba(255,255,255,.97); border-top:1px solid #ECEEF1; }}
 .tb-cell {{ flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }}
-.tb-dot {{ width:7px; height:7px; border-radius:50%; background:rgba(36,33,29,.2); }}
-.tb-t {{ font-size:10px; color:#9A9080; }}
-.tb-cell.on .tb-dot {{ background:#B45309; }} .tb-cell.on .tb-t {{ color:#24211D; font-weight:600; }}
+.tb-dot {{ width:7px; height:7px; border-radius:50%; background:rgba(27,27,31,.18); }}
+.tb-t {{ font-size:10px; color:#9A9DA6; }}
+.tb-cell.on .tb-dot {{ background:#C1440E; }} .tb-cell.on .tb-t {{ color:#C1440E; font-weight:600; }}
 
 /* ---- 头版头条 ---- */
-.pv-lead {{ padding:30px 26px 26px; border-bottom:2px solid #24211D; }}
+.pv-lead {{ padding:30px 26px 26px; }}
 .pv-kicker {{ display:flex; align-items:center; gap:10px; margin-bottom:14px; }}
-.pv-kicker-t {{ font-size:11px; letter-spacing:4px; font-weight:700; color:#9A3412; }}
-.pv-kicker-line {{ flex:1; height:1px; background:#D8CDBB; }}
-.pv-kicker-c {{ font-size:11px; letter-spacing:2px; color:#8B7355; }}
-.pv-lead-title {{ font-family:"Songti SC",Georgia,serif; font-size:31px; line-height:1.28;
-  font-weight:700; color:#24211D; margin:0; letter-spacing:-.3px; }}
-.pv-lead-sum {{ font-size:15px; line-height:1.72; color:#6E665A; margin:14px 0 0; }}
-.pv-lead-meta {{ display:flex; align-items:center; gap:8px; margin-top:14px; font-size:12px; color:#A79E8F; }}
-.pv-lead-src {{ color:#8B7355; font-weight:600; }}
-.pv-lead-dot {{ color:#D8CDBB; }}
+.pv-kicker-t {{ font-size:11px; letter-spacing:1px; font-weight:700; color:#C1440E; background:#FDF0EA; padding:3px 8px; border-radius:5px; }}
+.pv-kicker-line {{ flex:1; height:1px; background:#E8EAEE; }}
+.pv-kicker-c {{ font-size:11px; letter-spacing:1px; color:#9A9DA6; }}
+.pv-lead-title {{ font-size:31px; line-height:1.28;
+  font-weight:700; color:#1B1B1F; margin:0; letter-spacing:-.3px; }}
+.pv-lead-sum {{ font-size:15px; line-height:1.72; color:#5E6169; margin:14px 0 0; }}
+.pv-lead-meta {{ display:flex; align-items:center; gap:8px; margin-top:14px; font-size:12px; color:#9A9DA6; }}
+.pv-lead-src {{ color:#C1440E; font-weight:600; }}
+.pv-lead-dot {{ color:#ECEEF1; }}
 {css}
 </style></head><body>
 <div class="pv-wrap">

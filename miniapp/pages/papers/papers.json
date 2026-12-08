@@ -1,7 +1,7 @@
 {
   "navigationBarTitleText": "各报纸头条",
-  "navigationBarBackgroundColor": "#EBE4D8",
+  "navigationBarBackgroundColor": "#FFFFFF",
   "navigationBarTextStyle": "black",
-  "backgroundColor": "#F7F3EC",
+  "backgroundColor": "#F4F5F7",
   "enablePullDownRefresh": false
 }

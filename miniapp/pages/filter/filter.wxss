@@ -87,7 +87,7 @@
   padding: 22rpx var(--gap) calc(22rpx + env(safe-area-inset-bottom));
   background: var(--card);
   border-top: var(--hairline);
-  box-shadow: 0 -6rpx 24rpx rgba(36,33,29, 0.06);
+  box-shadow: 0 -6rpx 24rpx rgba(27,27,31, 0.06);
 }
 
 .flt-bar-l {

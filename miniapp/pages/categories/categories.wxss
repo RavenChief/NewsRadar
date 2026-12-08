@@ -93,7 +93,7 @@
   align-items: flex-start;
   gap: 12rpx;
   padding: 14rpx 0;
-  border-top: 1rpx solid rgba(36,33,29, .06);
+  border-top: 1rpx solid var(--line);
 }
 
 .ct-item:active { background: rgba(0, 0, 0, .02); }

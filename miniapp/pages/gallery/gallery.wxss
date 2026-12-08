@@ -39,12 +39,14 @@
 .ga-chip.on .ga-chip-n { color: var(--on-dark-sub); }
 
 .ga-card {
-  margin-bottom: 44rpx;
+  margin-bottom: 32rpx;
   background: var(--card);
-  border: 1rpx solid var(--paper-line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
 }
 
-.ga-card:active { background: var(--paper); }
+.ga-card:active { opacity: 0.92; }
 
 .ga-figure {
   position: relative;

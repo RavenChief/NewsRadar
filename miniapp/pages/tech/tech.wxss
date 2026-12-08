@@ -1,9 +1,8 @@
 /* 频道页：科技 / 地缘政治 */
 .ch-head {
   padding: 40rpx var(--gap) 34rpx;
-  background-color: var(--paper);
-  
-  border-bottom: var(--rule-double);
+  background-color: var(--card);
+  border-bottom: 1rpx solid var(--line);
 }
 .ch-kicker {
   display: block;
@@ -39,7 +38,7 @@
   justify-content: space-between;
   margin-top: 28rpx;
   padding: 28rpx 30rpx;
-  background: var(--ink);
+  background: var(--accent);
   border-radius: var(--radius);
 }
 .jump-l { display: flex; flex-direction: column; }

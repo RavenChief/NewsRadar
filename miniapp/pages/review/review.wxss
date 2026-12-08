@@ -5,8 +5,8 @@
   margin-top: 40rpx;
   padding: 28rpx;
   border-radius: var(--radius);
-  background: var(--paper);
-  border: 1rpx solid var(--paper-line);
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
 .done-mark {
   width: 48rpx; height: 48rpx;

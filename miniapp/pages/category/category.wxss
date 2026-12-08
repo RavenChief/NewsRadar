@@ -14,7 +14,7 @@
   font-weight: 600;
   color: var(--ink-2);
 }
-.region-tab.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+.region-tab.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
 .region-count {
   font-size: var(--fs-meta);
   font-variant-numeric: tabular-nums;

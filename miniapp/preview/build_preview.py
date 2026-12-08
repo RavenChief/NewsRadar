@@ -364,31 +364,31 @@ def main() -> None:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NewsRadar · 小程序预览</title>
 <style>
-:root {{ --bg:#F7F3EC; --ink:#24211D; --paper-line:#D8CDBB; }}
+:root {{ --bg:#F4F5F7; --ink:#1B1B1F; --paper-line:#ECEEF1; --accent:#C1440E; }}
 * {{ box-sizing:border-box; }}
-body {{ margin:0; padding:40px 32px 64px; background:#D8CDBB;
+body {{ margin:0; padding:40px 32px 64px; background:#E8EAEE;
   font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif; }}
 .page-head {{ max-width:1560px; margin:0 auto 30px; }}
-.page-head h1 {{ font-family:"Songti SC",Georgia,serif; font-size:34px; margin:0 0 8px; color:#24211D; }}
-.page-head p {{ margin:0; color:#7C7365; font-size:14px; line-height:1.7; }}
+.page-head h1 {{ font-size:28px; font-weight:600; margin:0 0 8px; color:#1B1B1F; }}
+.page-head p {{ margin:0; color:#5E6169; font-size:14px; line-height:1.7; }}
 .frames {{ max-width:1560px; margin:0 auto; display:flex; gap:26px; flex-wrap:wrap; }}
 .frame {{ flex:0 0 auto; }}
-.frame-label {{ font-size:13px; color:#7C7365; margin-bottom:12px; letter-spacing:.5px; }}
+.frame-label {{ font-size:13px; color:#5E6169; margin-bottom:12px; letter-spacing:.5px; }}
 .phone {{ width:390px; min-height:844px; background:var(--bg); border-radius:34px; overflow:hidden;
-  border:9px solid #24211D; box-shadow:0 16px 40px rgba(36,33,29,.26); position:relative;
+  border:9px solid #1B1B1F; box-shadow:0 16px 40px rgba(27,27,31,.18); position:relative;
    }}
 .navbar {{ height:44px; display:flex; align-items:center; justify-content:center; position:relative;
-  background:#EBE4D8; border-bottom:1px solid #D8CDBB; }}
-.nb-title {{ font-family:"Songti SC",Georgia,serif; font-size:16px; font-weight:600; color:#24211D; }}
+  background:#FFFFFF; border-bottom:1px solid #ECEEF1; }}
+.nb-title {{ font-size:16px; font-weight:600; color:#1B1B1F; }}
 .nb-back {{ position:absolute; left:14px; width:10px; height:10px;
-  border-left:2px solid #24211D; border-bottom:2px solid #24211D; transform:rotate(45deg); }}
-.nb-caps {{ position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(36,33,29,.2); }}
+  border-left:2px solid #1B1B1F; border-bottom:2px solid #1B1B1F; transform:rotate(45deg); }}
+.nb-caps {{ position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(27,27,31,.18); }}
 .tabbar {{ position:absolute; left:0; right:0; bottom:0; height:56px; display:flex;
-  background:rgba(255,253,248,.97); border-top:1px solid rgba(36,33,29,.13); }}
+  background:rgba(255,255,255,.97); border-top:1px solid #ECEEF1; }}
 .tb-cell {{ flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }}
-.tb-dot {{ width:7px; height:7px; border-radius:50%; background:rgba(36,33,29,.2); }}
-.tb-t {{ font-size:10px; color:#9A9080; }}
-.tb-cell.on .tb-dot {{ background:#B45309; }} .tb-cell.on .tb-t {{ color:#24211D; font-weight:600; }}
+.tb-dot {{ width:7px; height:7px; border-radius:50%; background:rgba(27,27,31,.18); }}
+.tb-t {{ font-size:10px; color:#9A9DA6; }}
+.tb-cell.on .tb-dot {{ background:#C1440E; }} .tb-cell.on .tb-t {{ color:#C1440E; font-weight:600; }}
 .paper-rail {{ white-space:nowrap; overflow-x:auto; padding:12px 16px 4px; }}
 {css}
 </style></head><body>

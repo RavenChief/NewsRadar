@@ -1,68 +1,65 @@
-/* NewsRadar · 砂岩暖调设计系统
- * 令牌为唯一定义源：颜色 / 字号 / 圆角 / 间距只在这里定义，页面不写硬编码色值。
- * 风格：砂岩暖调 + 深棕墨字 + 铜橙主色 + 双线报头；纯色平面，无纹理。
- * 配色取向：明亮暖砂底减少视觉疲劳；深棕墨保证对比度；
- *           铜橙为主强调，深砖红只用于极小面积点睛。
- * 纯色平面，不使用任何纸纹或做旧肌理。
+/* NewsRadar · 现代卡片信息流设计系统
+ * 令牌为唯一定义源：颜色 / 字号 / 圆角 / 间距 / 阴影只在这里定义，页面不写硬编码色值。
+ * 风格：浅灰底 + 白色圆角卡片 + 深灰无衬线字 + 单一砖橙品牌色 + 大留白。
+ * 对标今日头条 / 腾讯新闻：清爽、卡片化、低饱和、扁平；无报纸拟态、无做旧纹理。
+ * 说明：--serif 令牌名保留兼容旧引用，但字体栈已改为无衬线，全站标题统一现代感。
  */
 page {
-  /* 砂岩暖调色板 */
-  --bg: #F7F3EC;            /* 砂岩底色：明亮暖砂，久看不燥 */
-  --card: #FFFDF8;          /* 卡片面：极浅暖白，比纸底亮一档 */
-  --ink: #24211D;           /* 深棕墨：暖调深色，非纯黑 */
-  --ink-2: #6E665A;
-  --ink-3: #A79E8F;
-  --line: rgba(36,33,29, 0.14);
-  --accent: #B45309;        /* 铜橙：主强调色 */
-  --accent-soft: rgba(180,83,9, 0.09);
-  --paper: #EBE4D8;         /* 报头 / 数据面板：一档沉色 */
-  --paper-line: #D8CDBB;
-  --warm: #8B7355;          /* 暖褐：辅助强调，仅小面积 */
-  --warm-soft: rgba(139,115,85, 0.10);
-  --rust: #9A3412;          /* 深砖红：仅用于「头条 / 冲突」等极小面积点睛 */
-  --rust-soft: rgba(154,52,18, 0.10);
+  /* 卡片信息流色板 */
+  --bg: #F4F5F7;            /* 页面底：极浅冷灰，衬托白卡 */
+  --card: #FFFFFF;          /* 卡片面：纯白 */
+  --ink: #1B1B1F;           /* 主文字：近黑深灰，非纯黑 */
+  --ink-2: #5E6169;
+  --ink-3: #9A9DA6;
+  --line: #ECEEF1;          /* 极浅分隔线 */
+  --accent: #C1440E;        /* 砖橙：唯一品牌强调色 */
+  --accent-soft: rgba(193,68,14, 0.08);
+  --paper: #F4F5F7;         /* 兼容旧引用：沉色面 ≈ 页面底 */
+  --paper-line: #ECEEF1;
+  --warm: #8B8F99;          /* 中性暖灰：辅助信息 */
+  --warm-soft: rgba(139,143,153, 0.10);
+  --rust: #C1440E;          /* 兼容旧引用：统一到品牌色 */
+  --rust-soft: rgba(193,68,14, 0.08);
 
   --on-dark: #FFFFFF;
   --on-dark-sub: rgba(255, 255, 255, 0.72);
 
-  /* 字体：正文无衬线，标题衬线（编辑部质感） */
+  /* 字体：全站无衬线，标题层级靠字重与字号，不靠衬线 */
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
-  --serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+  --serif: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif; /* 兼容旧引用：标题一律无衬线 */
 
-  /* 字号阶梯（光学尺寸）：大标题收紧字距、小字放宽字距
-   * 焦点 44 / 标题 32 / 正文 26 / 元信息 21 —— 四级为主，靠字重与留白分层
-   * 注：中文标题字面密度高，焦点不宜超过 44rpx，否则长标题会挤成三行 */
-  --fs-lead: 44rpx;
+  /* 字号阶梯：焦点 40 / 标题 32 / 正文 27 / 元信息 22 */
+  --fs-lead: 40rpx;
   --fs-title: 32rpx;
-  --fs-body: 26rpx;
-  --fs-meta: 21rpx;
+  --fs-body: 27rpx;
+  --fs-meta: 22rpx;
 
-  /* 光学字距：大字负字距收紧，小字正字距放宽 */
-  --ls-lead: -0.4rpx;
-  --ls-title: -0.2rpx;
+  /* 光学字距：大字轻微收紧，小字放宽 */
+  --ls-lead: -0.6rpx;
+  --ls-title: -0.3rpx;
   --ls-body: 0;
-  --ls-meta: 0.6rpx;
+  --ls-meta: 0.4rpx;
 
-  /* 行高：正文 1.72，中文长文更耐读；大标题 1.3 避免行间过挤 */
-  --lh-lead: 1.3;
-  --lh-body: 1.72;
+  --lh-lead: 1.35;
+  --lh-body: 1.7;
 
-  --radius: 4rpx;          /* 直角是老报纸的骨架，避免现代卡片圆角 */
-  --radius-sm: 2rpx;
-  --gap: 34rpx;
+  --radius: 20rpx;          /* 统一卡片圆角 */
+  --radius-sm: 10rpx;
+  --gap: 28rpx;
 
-  /* 栏间距：高级感来自更大的呼吸空间 */
-  --gap-lg: 48rpx;
-  --gap-sm: 20rpx;
+  --gap-lg: 40rpx;
+  --gap-sm: 18rpx;
 
-  /* 高级感层级：报纸分栏细线 */
-  --hairline: 1rpx solid var(--paper-line);
-  --rule: 2rpx solid var(--ink);
-  --rule-double: 5rpx double var(--ink);
+  /* 柔和阴影：卡片轻浮起，克制不厚重 */
+  --shadow: 0 4rpx 20rpx rgba(27, 27, 31, 0.05);
 
-  /* 纯色平面：不使用纸纹与做旧肌理 */
+  --hairline: 1rpx solid var(--line);
+  --rule: 1rpx solid var(--line);
+  --rule-double: none;      /* 取消报纸双线 */
+
+  /* 纯色页面底：无纹理 */
   background-color: var(--bg);
-  
+
   color: var(--ink);
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
@@ -73,49 +70,45 @@ view, text, scroll-view, input { box-sizing: border-box; }
 .page { min-height: 100vh; padding-bottom: 80rpx; }
 .container { padding: 0 var(--gap); }
 
-/* ============ 报头 Masthead · 老报纸双线报头 ============
- * 暖砂纸底 + 上下双线（刊头规则线）+ 铜橙雷达 + 衬线刊名。
+/* ============ 头部 Header · 品牌栏 ============
+ * 白底 + 砖橙圆角 logo + 无衬线品牌名 + 底部细线。
  */
 .masthead {
-  background-color: var(--paper);
-  
-  padding: 24rpx var(--gap) 22rpx;
-  border-top: 6rpx double var(--ink);
-  border-bottom: 6rpx double var(--ink);
+  background-color: var(--card);
+  padding: 28rpx var(--gap) 24rpx;
+  border-bottom: 1rpx solid var(--line);
 }
 .mast-row { display: flex; align-items: center; justify-content: space-between; }
 .mast-brand { display: flex; align-items: center; gap: 16rpx; }
-/* 雷达标记：同心环 + 中心点，纯 CSS 几何 */
+/* 品牌标记：砖橙圆角方块 + 白色同心环，纯 CSS 几何 */
 .radar-mark {
-  width: 36rpx; height: 36rpx;
-  border: 3rpx solid var(--accent);
-  border-radius: 50%;
+  width: 44rpx; height: 44rpx;
+  background: var(--accent);
+  border-radius: 12rpx;
   position: relative;
   flex-shrink: 0;
 }
 .radar-mark::before {
   content: '';
   position: absolute;
-  left: 5rpx; top: 5rpx; right: 5rpx; bottom: 5rpx;
-  border: 2rpx solid var(--accent);
+  left: 9rpx; top: 9rpx; right: 9rpx; bottom: 9rpx;
+  border: 2rpx solid rgba(255,255,255,.85);
   border-radius: 50%;
-  opacity: 0.5;
 }
 .radar-mark::after {
   content: '';
   position: absolute;
   left: 50%; top: 50%;
-  width: 10rpx; height: 10rpx;
-  background: var(--accent);
+  width: 8rpx; height: 8rpx;
+  background: #FFFFFF;
   border-radius: 50%;
   transform: translate(-50%, -50%);
 }
 .mast-name {
   display: block;
-  font-family: var(--serif);
-  font-size: 44rpx;
+  font-size: 40rpx;
   font-weight: 700;
-  letter-spacing: -0.4rpx;
+  letter-spacing: -0.6rpx;
   line-height: 1;
   color: var(--ink);
 }
@@ -123,14 +116,14 @@ view, text, scroll-view, input { box-sizing: border-box; }
   display: flex;
   align-items: center;
   gap: 10rpx;
-  padding: 10rpx 20rpx;
-  border: 1rpx solid var(--paper-line);
+  padding: 12rpx 22rpx;
   border-radius: 999rpx;
   font-size: var(--fs-meta);
-  color: var(--ink-2);
-  background: rgba(255, 255, 255, 0.35);
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
 }
-.mast-save:active { background: rgba(255, 255, 255, 0.7); }
+.mast-save:active { opacity: 0.85; }
 .mast-save-n {
   font-family: var(--serif);
   font-size: 24rpx;
@@ -140,25 +133,24 @@ view, text, scroll-view, input { box-sizing: border-box; }
 .mast-sub {
   display: flex;
   align-items: center;
-  gap: 12rpx;
+  gap: 10rpx;
   margin-top: 12rpx;
   font-size: var(--fs-meta);
-  letter-spacing: 2rpx;
-  color: var(--warm);
+  color: var(--ink-3);
 }
-.mast-tick { width: 24rpx; height: 3rpx; background: var(--accent); border-radius: 2rpx; }
-.mast-dot { color: var(--paper-line); }
+.mast-tick { width: 6rpx; height: 6rpx; background: var(--accent); border-radius: 50%; }
+.mast-dot { color: var(--line); }
 
 /* ============ 搜索 ============ */
 .search {
   display: flex;
   align-items: center;
-  height: 84rpx;
-  margin-top: 36rpx;
+  height: 76rpx;
+  margin-top: 28rpx;
   padding: 0 26rpx;
-  border-radius: var(--radius);
-  background: var(--card);
-  border: 1rpx solid var(--line);
+  border-radius: 999rpx;
+  background: var(--bg);
+  border: none;
 }
 .search-glyph {
   width: 26rpx; height: 26rpx;
@@ -214,17 +206,19 @@ view, text, scroll-view, input { box-sizing: border-box; }
   position: relative;
   background: var(--card);
   border-radius: var(--radius);
-  padding: 40rpx 36rpx 34rpx 42rpx;
+  padding: 32rpx 30rpx 30rpx;
   overflow: hidden;
+  box-shadow: var(--shadow);
 }
 .lead::before {
   content: '';
   position: absolute;
-  left: 0; top: 0; bottom: 0;
-  width: 8rpx;
+  left: 30rpx; top: 0;
+  width: 48rpx; height: 6rpx;
+  border-radius: 0 0 6rpx 6rpx;
   background: var(--accent);
 }
-.lead:active { background: #EDE3D3; }
+.lead:active { opacity: 0.9; }
 .lead-meta { display: flex; align-items: center; gap: 14rpx; }
 .lead-source { font-size: var(--fs-meta); font-weight: 600; letter-spacing: 1rpx; color: var(--accent); }
 .lead-multi {
@@ -268,23 +262,25 @@ view, text, scroll-view, input { box-sizing: border-box; }
 }
 
 /* ============ 列表项 News item ============ */
-.news-list { display: flex; flex-direction: column; }
+.news-list { display: block; }
 .news-item {
   display: flex;
   align-items: flex-start;
-  gap: 22rpx;
-  padding: 30rpx 4rpx;
-  border-bottom: 1px solid var(--line);
+  gap: 18rpx;
+  padding: 26rpx 24rpx;
+  margin-bottom: 16rpx;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
-.news-item:active { background: rgba(0, 0, 0, 0.02); }
+.news-item:active { opacity: 0.9; }
 .ni-index {
-  font-family: var(--serif);
-  font-size: 30rpx;
+  font-size: 24rpx;
   font-weight: 700;
   color: var(--ink-3);
-  width: 46rpx;
+  width: 40rpx;
   flex-shrink: 0;
-  line-height: 1.5;
+  line-height: 1.6;
   font-variant-numeric: tabular-nums;
 }
 .ni-body { flex: 1; min-width: 0; }
@@ -373,7 +369,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
 }
 
 /* ============ 通用卡片 / 空态 / 脚注 ============ */
-.card { background-color: var(--card); border-radius: var(--radius); }
+.card { background-color: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); }
 .card-pad { padding: 32rpx; }
 
 .empty {
@@ -425,7 +421,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
   justify-content: center;
   height: 96rpx;
   border-radius: var(--radius);
-  background: var(--ink);
+  background: var(--accent);
   color: #FFFFFF;
   font-size: 28rpx;
   font-weight: 600;
@@ -443,13 +439,11 @@ view, text, scroll-view, input { box-sizing: border-box; }
 
 /* ============ 数据概览面板 Data strip ============ */
 .data-panel {
-  background-color: var(--paper);
-  
-  border: 1rpx solid var(--paper-line);
+  background-color: var(--card);
   border-radius: var(--radius);
-  padding: 30rpx 28rpx 26rpx;
-  margin-top: 28rpx;
-  box-shadow: inset 0 0 0 3rpx rgba(255,255,255,.25);
+  padding: 32rpx 28rpx 28rpx;
+  margin-top: 24rpx;
+  box-shadow: var(--shadow);
 }
 .dp-eyebrow {
   display: block;
@@ -569,10 +563,10 @@ view, text, scroll-view, input { box-sizing: border-box; }
 /* ============ 多源报道 ============ */
 .multi-card {
   display: block;
-  padding: 26rpx 28rpx;
+  padding: 28rpx;
   border-radius: var(--radius);
   background: var(--card);
-  border: 1rpx solid var(--line);
+  box-shadow: var(--shadow);
   margin-bottom: 16rpx;
 }
 .multi-top { display: flex; align-items: center; gap: 12rpx; }
@@ -607,10 +601,13 @@ view, text, scroll-view, input { box-sizing: border-box; }
   display: flex;
   align-items: flex-start;
   gap: 20rpx;
-  padding: 28rpx 4rpx;
-  border-bottom: 1px solid var(--line);
+  padding: 26rpx 24rpx;
+  margin-bottom: 16rpx;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
-.cand:active { background: rgba(0,0,0,.02); }
+.cand:active { opacity: 0.9; }
 .cand-check {
   width: 40rpx; height: 40rpx;
   border: 2rpx solid var(--ink-3);
@@ -669,7 +666,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
   position: fixed;
   left: 0; right: 0; bottom: 0;
   padding: 20rpx var(--gap) calc(20rpx + env(safe-area-inset-bottom));
-  background: rgba(246,245,242,.96);
+  background: rgba(255,255,255,.96);
   border-top: 1rpx solid var(--line);
   z-index: 10;
 }
@@ -741,7 +738,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
   padding: 30rpx;
   border-radius: var(--radius);
   background: var(--card);
-  border: 1rpx solid var(--line);
+  box-shadow: var(--shadow);
   margin-top: 20rpx;
 }
 .slist-card.on { border-color: var(--accent); }
@@ -840,8 +837,9 @@ view, text, scroll-view, input { box-sizing: border-box; }
   align-items: baseline;
   justify-content: space-between;
   margin-top: var(--gap-lg);
-  padding-bottom: 14rpx;
-  border-bottom: var(--rule);
+  margin-bottom: 20rpx;
+  padding-bottom: 0;
+  border-bottom: none;
 }
 .sec-name {
   font-family: var(--serif);
@@ -895,16 +893,17 @@ view, text, scroll-view, input { box-sizing: border-box; }
   font-variant-numeric: tabular-nums;
 }
 
-/* ============ 条目 News row（分栏式） ============
- * 报纸分栏感：左侧竖线序号 + 右侧标题摘要，条目间发丝线。
- */
+/* ============ 条目 News row · 卡片 ============ */
 .nrow {
   display: flex;
   gap: 18rpx;
-  padding: 24rpx 0;
-  border-bottom: var(--hairline);
+  padding: 24rpx 22rpx;
+  margin-bottom: 16rpx;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
-.nrow:last-child { border-bottom: none; }
+.nrow:last-child { margin-bottom: 0; }
 .nrow-idx {
   flex-shrink: 0;
   width: 34rpx;
@@ -963,26 +962,25 @@ view, text, scroll-view, input { box-sizing: border-box; }
   flex: 0 0 auto;
   width: 150rpx;
   height: 108rpx;
-  border-radius: 2rpx;
-  border: 1rpx solid var(--paper-line);
-  background: var(--paper);
-  filter: saturate(0.9) contrast(1.02);
+  border-radius: 12rpx;
+  background: var(--bg);
 }
 /* 有缩略图后元信息行会变窄：允许换行，但每段不拆字 */
 .nrow-meta { flex-wrap: wrap; row-gap: 6rpx; }
 .nrow-meta text { white-space: nowrap; }
 
-/* ============ 热词条 Keyword ============
- * 老报纸的关键词行：带序号，像索引条目。
- */
+/* ============ 热词条 Keyword · 卡片 ============ */
 .kw {
   display: flex;
   align-items: center;
   gap: 16rpx;
-  padding: 22rpx 0;
-  border-bottom: var(--hairline);
+  padding: 22rpx 20rpx;
+  margin-bottom: 12rpx;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
-.kw:last-child { border-bottom: none; }
+.kw:last-child { margin-bottom: 0; }
 .kw-no {
   flex-shrink: 0;
   font-family: var(--serif);
@@ -1017,11 +1015,10 @@ view, text, scroll-view, input { box-sizing: border-box; }
   display: inline-block;
   width: 420rpx;
   margin-right: 18rpx;
-  padding: 26rpx 26rpx 24rpx;
+  padding: 28rpx 26rpx 24rpx;
   background: var(--card);
-  border: 1rpx solid var(--paper-line);
-  border-top: 4rpx solid var(--ink);
-  border-radius: 4rpx;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
   vertical-align: top;
   white-space: normal;
 }
@@ -1074,8 +1071,8 @@ view, text, scroll-view, input { box-sizing: border-box; }
  */
 .rtag {
   display: inline-block;
-  padding: 3rpx 12rpx;
-  border-radius: 4rpx;
+  padding: 4rpx 12rpx;
+  border-radius: var(--radius-sm);
   font-size: 19rpx;
   letter-spacing: 1rpx;
   background: var(--warm-soft);
@@ -1099,11 +1096,10 @@ view, text, scroll-view, input { box-sizing: border-box; }
 .ch-card {
   flex: 1;
   min-width: 0;
-  padding: 26rpx 24rpx 22rpx;
+  padding: 28rpx 24rpx 24rpx;
   background: var(--card);
-  border: 1rpx solid var(--paper-line);
-  border-top: 5rpx solid var(--ink);
-  border-radius: 4rpx;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
 }
 .ch-card-k {
   display: block;
@@ -1132,12 +1128,12 @@ view, text, scroll-view, input { box-sizing: border-box; }
   margin-top: 14rpx;
   margin-right: 8rpx;
   padding: 4rpx 12rpx;
-  border-radius: 4rpx;
-  background: var(--warm-soft);
-  color: var(--warm);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
   font-size: 19rpx;
 }
-.ch-card:active { background: var(--paper); }
+.ch-card:active { opacity: 0.9; }
 
 /* ============ 详情页标签 ============ */
 .article-tags {
@@ -1156,26 +1152,21 @@ view, text, scroll-view, input { box-sizing: border-box; }
 }
 .kw-tag {
   padding: 6rpx 16rpx;
-  border: 1rpx solid var(--paper-line);
-  border-radius: 4rpx;
+  border: 1rpx solid var(--line);
+  border-radius: var(--radius-sm);
   font-size: 21rpx;
   color: var(--warm);
   background: var(--card);
 }
 
-/* ============ 报头信息栏 Masthead meta ============
- * 老报纸刊头的日期行：左日期 · 右版次与期号，中间细线分隔。
- */
+/* ============ 头部信息栏 Header meta ============ */
 .mast-meta {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-top: 14rpx;
-  padding-top: 12rpx;
-  border-top: 1rpx solid var(--paper-line);
-  font-size: 20rpx;
-  letter-spacing: var(--ls-meta);
-  color: var(--warm);
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
 }
 .mast-meta-l { display: flex; align-items: center; gap: 10rpx; }
 .mast-meta-r { display: flex; align-items: center; gap: 10rpx; color: var(--ink-3); }
@@ -1186,12 +1177,12 @@ view, text, scroll-view, input { box-sizing: border-box; }
   letter-spacing: 1rpx;
 }
 
-/* ============ 头版头条 Front page lead ============
- * 报纸头版：眉题 + 超大衬线标题 + 导语 + 来源行，底部双线收口。
- */
+/* ============ 头版头条 Front page lead · 焦点卡 ============ */
 .front {
-  padding: 34rpx 0 30rpx;
-  border-bottom: var(--rule-double);
+  padding: 30rpx 28rpx 32rpx;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
 .front-kicker {
   display: flex;
@@ -1200,10 +1191,13 @@ view, text, scroll-view, input { box-sizing: border-box; }
   margin-bottom: 20rpx;
 }
 .front-kicker-t {
-  font-size: 20rpx;
+  font-size: var(--fs-meta);
   font-weight: 700;
-  letter-spacing: 5rpx;
-  color: var(--rust);
+  letter-spacing: 1rpx;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+  padding: 4rpx 12rpx;
 }
 .front-kicker-line {
   flex: 1;
@@ -1247,21 +1241,19 @@ view, text, scroll-view, input { box-sizing: border-box; }
 }
 .front-dot { color: var(--paper-line); }
 
-/* 头版配图占位：纯 CSS 纸面压印，不依赖图片 */
+/* 头版配图占位：浅灰渐变块 + 中心刊徽，不依赖图片 */
 .front-plate {
   position: relative;
-  height: 220rpx;
+  height: 260rpx;
   margin-bottom: 26rpx;
-  background: var(--card);
-  border: 1rpx solid var(--paper-line);
+  background: linear-gradient(135deg, #EDEFF2 0%, #E4E7EB 100%);
+  border-radius: 14rpx;
   overflow: hidden;
 }
-/* 压印纹理：斜向细线 + 中心刊徽 */
 .front-plate::before {
   content: '';
   position: absolute;
   inset: 0;
-  
 }
 .front-plate::after {
   content: '';
@@ -1314,9 +1306,10 @@ view, text, scroll-view, input { box-sizing: border-box; }
   justify-content: space-between;
   gap: 16rpx;
   margin-top: 24rpx;
-  padding: 18rpx 24rpx;
-  background: var(--paper);
-  border-left: 5rpx solid var(--accent);
+  padding: 22rpx 24rpx;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
 }
 .day-l { display: flex; flex-direction: column; gap: 6rpx; min-width: 0; }
 .day-date {
@@ -1350,20 +1343,18 @@ view, text, scroll-view, input { box-sizing: border-box; }
 }
 
 .key-card {
-  width: calc(50% - 6rpx);
+  width: calc(50% - 8rpx);
   box-sizing: border-box;
-  padding: 20rpx 18rpx 18rpx;
+  padding: 26rpx 24rpx 22rpx;
   background: var(--card);
-  border: 1rpx solid var(--paper-line);
-  border-left: 4rpx solid var(--accent);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
 }
 
-.key-card:active { background: var(--paper); }
+.key-card:active { opacity: 0.9; }
 
 .key-card.on {
-  border-left-color: var(--rust);
-  background: var(--rust-soft);
+  background: var(--accent-soft);
 }
 
 .key-k {
@@ -1401,9 +1392,9 @@ view, text, scroll-view, input { box-sizing: border-box; }
   justify-content: space-between;
   gap: 12rpx;
   margin-top: 34rpx;
-  padding: 18rpx 20rpx;
+  padding: 20rpx 24rpx;
   background: var(--accent-soft);
-  border-left: 4rpx solid var(--accent);
+  border-radius: var(--radius);
 }
 
 .flt-strip-l { flex: 1; min-width: 0; }

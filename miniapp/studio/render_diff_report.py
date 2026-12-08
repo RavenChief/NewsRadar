@@ -18,14 +18,14 @@ OUT = STUDIO / "diff-report.html"
 LEVEL_ZH = {"高": "high", "中": "mid", "低": "low"}
 
 CSS = """
-:root{--bg:#F7F3EC;--card:#FFFDF8;--ink:#24211D;--ink2:#6E665A;--ink3:#A79E8F;
---line:rgba(36,33,29,.14);--accent:#B45309;--rust:#9A3412;--paper:#EBE4D8;--paperline:#D8CDBB;
---warm:#8B7355;--serif:"Songti SC","STSong","Noto Serif SC",Georgia,serif;
+:root{--bg:#F4F5F7;--card:#FFFFFF;--ink:#1B1B1F;--ink2:#5E6169;--ink3:#9A9DA6;
+--line:#ECEEF1;--accent:#C1440E;--rust:#C1440E;--paper:#F4F5F7;--paperline:#ECEEF1;
+--warm:#8B8F99;--serif:-apple-system,"PingFang SC","Helvetica Neue",sans-serif;
 --sans:-apple-system,"PingFang SC","Helvetica Neue",sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
 margin:0 auto;padding:44px 30px 90px}
-.mast{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:18px 0 16px;margin-bottom:6px}
+.mast{border-bottom:1px solid var(--line);padding:18px 0 16px;margin-bottom:6px}
 .mast h1{font-family:var(--serif);font-size:40px;margin:0 0 10px;letter-spacing:-.6px}
 .mast .kicker{font-size:12px;letter-spacing:4px;color:var(--rust);font-weight:700;margin-bottom:12px}
 .mast .sub{font-size:13px;color:var(--ink2);line-height:1.8}

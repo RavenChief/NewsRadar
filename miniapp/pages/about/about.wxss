@@ -1,9 +1,9 @@
 /* 关于页：暖纸品牌卡 + 编号条款，本页特有 */
 .brand-card {
   margin-top: 40rpx;
-  background: var(--paper);
-  border: 1rpx solid var(--paper-line);
+  background: var(--card);
   border-radius: var(--radius);
+  box-shadow: var(--shadow);
   padding: 40rpx 40rpx 36rpx;
 }
 .brand-name {

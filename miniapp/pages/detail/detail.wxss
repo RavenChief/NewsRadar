@@ -34,10 +34,8 @@
 .art-figure-img {
   display: block;
   width: 100%;
-  border-radius: 2rpx;
-  border: 1rpx solid var(--paper-line);
-  background: var(--paper);
-  filter: saturate(0.92) contrast(1.02);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
 }
 .art-figure-cap {
   display: block;
