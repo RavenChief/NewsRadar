@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """合并 RSS 与列表两路结果，去重后抓取正文摘要，产出统一日报。"""
-import argparse, gzip, html as htmllib, json, os, re, ssl, sys, time, unicodedata
+import argparse, gzip, http.client, html as htmllib, json, os, re, ssl, sys, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse, quote
 from urllib.error import HTTPError, URLError
@@ -12,6 +12,25 @@ from newsradar_core import configure_proxy
 # ========== 代理配置 ==========
 # 设环境变量让 urllib / subprocess 都走 GeLink
 GEPROXY = os.environ.get("GEPROXY", "http://127.0.0.1:17890")
+
+# 抓取阶段需要吞掉的网络异常。
+#
+# 为什么不能只写 (HTTPError, URLError, TimeoutError, ssl.SSLError)：
+# 代理/远端在读完响应头前直接断开时，urllib3 之外的标准库路径抛的是
+# http.client.RemoteDisconnected，它的继承链是
+#   RemoteDisconnected → ConnectionResetError → OSError → BadStatusLine → HTTPException
+# 既不是 URLError 也不是 HTTPError，漏掉它会让单条 URL 的失败冒出线程池，
+# 直接终止整个 merge_fetch 步骤（历史上就是这样中断了整条流水线）。
+# ConnectionError/SSLError 都是 OSError 子类，HTTPException 覆盖
+# BadStatusLine/IncompleteRead 等协议层异常，两类一起写才能兜住。
+NETWORK_ERRORS = (
+    HTTPError,
+    URLError,
+    TimeoutError,
+    ssl.SSLError,
+    OSError,                 # ConnectionResetError / RemoteDisconnected / ConnectionError
+    http.client.HTTPException,  # BadStatusLine / IncompleteRead / RemoteDisconnected
+)
 
 
 def configure_network():
@@ -104,7 +123,7 @@ def fetch_bytes(url, timeout=15):
                     try: raw = gzip.decompress(raw)
                     except: pass
                 return raw, (r.headers.get_content_charset() or "")
-        except (HTTPError, URLError, TimeoutError, ssl.SSLError):
+        except NETWORK_ERRORS:
             time.sleep(0.8)
     return b"", ""
 
@@ -163,7 +182,12 @@ def fetch_archive(url, timeout=20):
 def fetch_with_retry(url, body_threshold=200):
     """最多 5 次尝试：
     A(Chrome+BPC headers) → B(Safari) → C(Windows) → D(Google Cache) → E(archive.org)。
-    返回 (raw_bytes, charset, body, status, attempts)"""
+    返回 (raw_bytes, charset, body, status, attempts)
+
+    本函数是**故障隔离边界**：单条 URL 任何策略抛出的任何异常都在这里被吸收，
+    降级为“本条抓取失败”，绝不向上冒泡。它跑在 ThreadPoolExecutor 里，
+    一个异常逃出去就会让 pool.map 整体失败，进而终止整个 merge_fetch 步骤。
+    """
     attempts = [
         (lambda: fetch_bytes(url), 15),
         (lambda: fetch_bytes_alt(url, 1), 15),
@@ -175,9 +199,16 @@ def fetch_with_retry(url, body_threshold=200):
     last_body, last_status = "", ""
     for idx, (fn, to) in enumerate(attempts, 1):
         time.sleep(0.6 if idx > 1 else 0)
-        raw, cs = fn()
-        html = decode(raw, cs)
-        body, status = parse_body(html)
+        try:
+            raw, cs = fn()
+            html = decode(raw, cs)
+            body, status = parse_body(html)
+        except NETWORK_ERRORS:
+            continue
+        except Exception as error:  # noqa: BLE001 - 解析层意外错误同样只应影响本条
+            print(f"    [warn] 抓取异常 {url[:80]}：{type(error).__name__}: {error}",
+                  file=sys.stderr)
+            continue
         last_body, last_status = body, status
         if body and len(body) >= body_threshold and not PAYWALL.search(body):
             return raw, cs, body, status, idx
@@ -325,9 +356,19 @@ def main():
 
         return it, body, status, attempts
 
+    def safe_work(it):
+        """work 的兜底包装：单条条目的任何异常都降级为“抓取失败”，
+        不让一条 URL 拖垮整个线程池（pool.map 遇到异常会整体中止）。"""
+        try:
+            return work(it)
+        except Exception as error:  # noqa: BLE001 - 单条失败不应终止整批
+            print(f"    [warn] 条目处理失败 {it.get('url', '')[:80]}："
+                  f"{type(error).__name__}: {error}", file=sys.stderr)
+            return it, "", f"处理异常({type(error).__name__})", 0
+
     done = 0
     with ThreadPoolExecutor(a.workers) as pool:
-        for it, body, status, attempts in pool.map(work, picked):
+        for it, body, status, attempts in pool.map(safe_work, picked):
             it["body"], it["body_status"] = body, status
             it["fetch_attempts"] = attempts  # 0 = 跳过
             done += 1

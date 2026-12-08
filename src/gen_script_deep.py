@@ -5,14 +5,14 @@
 替代 gen_script.py（本地 7B），用 DeepSeek V3 写有观点、有深度的评论。
 """
 import argparse, json, os, re, sys, time
-from urllib.request import Request, urlopen
 
 from newsradar_core import load_env_file
+from writing_agent.llm import build_client
 
-# ========== DeepSeek API ==========
-DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY", "")
-DEEPSEEK_URL = "https://api.deepseek.com/v1/chat/completions"
-DEEPSEEK_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-chat")
+# ========== 统一模型接入 ==========
+# 模型选型的唯一真源是 writing_agent.llm（NEWSRADAR_MODEL，默认 space-bunny），
+# 通道由 NEWSRADAR_LLM_PROVIDER 决定（默认 WorkBuddy 云服务网关）。
+# 本文件不再持有任何具体厂商的 key 或 endpoint。
 
 # ========== 深度评论 Prompt ==========
 SYSTEM_PROMPT = """你是一个写新闻评论的自媒体人，风格融合了半佛仙人的商业洞察、九边的社会观察、听风的蚕的军事评书、兽楼处的人物故事——有网感、接地气、有幽默感，但每句话都有事实依据。
@@ -268,32 +268,24 @@ SCRIPT_PROMPT = """请为以下新闻事件写一条深度评论。
 现在写。只输出评论正文，不要标题、不要分节标题、不要任何标注。"""
 
 
-def _call_deepseek(system, user, timeout=120):
-    """调用 DeepSeek API。"""
-    key = os.environ.get("DEEPSEEK_API_KEY")
-    if not key:
-        raise RuntimeError("缺少 DEEPSEEK_API_KEY 环境变量")
-    body = json.dumps({
-        "model": DEEPSEEK_MODEL,
-        "messages": [
-            {"role": "system", "content": system},
-            {"role": "user", "content": user},
-        ],
-        "temperature": 0.7,
-        "max_tokens": 2000,
-    }).encode()
+_LLM_CLIENT = None
 
-    req = Request(DEEPSEEK_URL, data=body, headers={
-        "Content-Type": "application/json",
-        "Authorization": f"Bearer {key}",
-    })
-    t0 = time.time()
-    with urlopen(req, timeout=timeout) as r:
-        resp = json.loads(r.read().decode())
-    text = resp["choices"][0]["message"]["content"].strip()
-    usage = resp.get("usage", {})
-    print(f"    DeepSeek {time.time()-t0:.0f}s → {len(text)} 字 · tokens={usage.get('total_tokens', '?')}", file=sys.stderr)
-    return text
+
+def _llm_client():
+    """懒加载统一模型客户端。
+
+    模型由 ``NEWSRADAR_MODEL`` 决定（默认 ``space-bunny``，即用户在
+    WorkBuddy 里选中的那一个），通道由 ``NEWSRADAR_LLM_PROVIDER`` 决定。
+    """
+    global _LLM_CLIENT
+    if _LLM_CLIENT is None:
+        _LLM_CLIENT = build_client()
+    return _LLM_CLIENT
+
+
+def _call_deepseek(system, user):
+    """调用统一接入层的大模型（保留旧函数名以兼容既有调用方）。"""
+    return _llm_client().call(system, user)
 
 
 def extract_key_facts(body):
@@ -397,6 +389,17 @@ def build_diff_block(c):
     return "\n".join(lines) if lines else "(差异分析无显著内容)"
 
 
+def _score_hint(it):
+    """把上游的编辑评分与理由带进提示词，让模型知道排名依据。"""
+    score = it.get("editorial_score")
+    if not isinstance(score, (int, float)):
+        return ""
+    reason = (it.get("selection_reason") or "").strip()
+    if reason:
+        return f"（编辑评分 {score:g}：{reason[:40]}）"
+    return f"（编辑评分 {score:g}）"
+
+
 def pick_interesting_topics(all_items, top_n=8):
     """从全部新闻里挑出最有趣的话题，用 DeepSeek 评分。优先有真图的源 + 中国相关性。"""
     # 已验证可下载真图的源
@@ -445,26 +448,32 @@ def pick_interesting_topics(all_items, top_n=8):
         return ("object", id(it))
 
     scored = []
-    for it in all_items:
+    for position, it in enumerate(all_items):
         title = it.get("title_zh") or it.get("title", "")
         summary = it.get("summary_zh") or ""
         text = title + summary
-        score = sum(1 for s in INTEREST_SIGNALS if s in text)
+        crude = sum(1 for s in INTEREST_SIGNALS if s in text)
         # 中国相关性加 5 分权重（最重要）
-        score += sum(5 for s in CHINA_SIGNALS if s in text)
+        crude += sum(5 for s in CHINA_SIGNALS if s in text)
         # 有真图的源加 3 分权重
         if it.get("source", "") in IMAGE_SOURCES:
-            score += 3
-        scored.append((score, it))
-    scored.sort(key=lambda x: -x[0])
+            crude += 3
+        # 调用方给出的编辑评分是主排序依据，这里的粗筛分只作次要信号。
+        # 旧实现直接用粗筛分重排，等于把上游排好的编辑评分整个丢掉 ——
+        # 于是体育、娱乐、生活软文这类低价值条目被重新挤回候选池。
+        editorial = it.get("editorial_score")
+        if not isinstance(editorial, (int, float)):
+            editorial = None
+        scored.append((editorial, crude, position, it))
+    scored.sort(key=lambda row: (-(row[0] or 0), -row[1], row[2]))
     candidates = []
     seen = set()
-    for _, it in scored:
+    for _, crude, _, it in scored:
         key = item_key(it)
         if key in seen:
             continue
         seen.add(key)
-        candidates.append((_, it))
+        candidates.append((crude, it))
         if len(candidates) >= max(30, top_n):
             break
 
@@ -483,7 +492,9 @@ def pick_interesting_topics(all_items, top_n=8):
 
     # 让 DeepSeek 从候选里挑最有趣的
     topics_text = "\n".join(
-        f"{i+1}. [{'📸' if it.get('source','') in IMAGE_SOURCES else '  '}] [{it.get('source','')}] {(it.get('title_zh') or it.get('title',''))[:60]}"
+        f"{i+1}. [{'📸' if it.get('source','') in IMAGE_SOURCES else '  '}]"
+        f" [{it.get('source','')}] {(it.get('title_zh') or it.get('title',''))[:60]}"
+        f"{_score_hint(it)}"
         for i, (_, it) in enumerate(candidates)
     )
     pick_prompt = f"""以下是从今天的新闻里预筛出的话题。请从中挑出最能让中国普通读者感兴趣的 {top_n} 个。
@@ -503,6 +514,7 @@ def pick_interesting_topics(all_items, top_n=8):
 【不要挑的】
 - 跟中国普通人完全无关的纯外国新闻（如烘焙大赛、泰坦尼克号）
 - 太专业/太技术的话题（除非有重大人物或争议）
+- 体育赛事、娱乐八卦、生活软文、榜单评测、教程促销、天气预报
 
 {topics_text}
 
@@ -512,7 +524,7 @@ def pick_interesting_topics(all_items, top_n=8):
     try:
         result = _call_deepseek(
             "你是一个中国新闻编辑，擅长从国际新闻里挑出对中国普通读者最有影响、最相关的话题。优先选跟中国相关、对普通人有影响的话题。",
-            pick_prompt, timeout=30
+            pick_prompt,
         )
         idxs = [int(x.strip()) - 1 for x in result.strip().split(",") if x.strip().isdigit()]
         picks = [candidates[i][1] for i in idxs if 0 <= i < len(candidates)]

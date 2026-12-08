@@ -1,20 +1,92 @@
-"""兼容别名（Alias）：写作链历史 import 路径。
+"""NewsRadar 采集与分析脚本共享的纯工具与本地 Ollama 调用。"""
+import json
+import math
+import os
+import re
+from pathlib import Path
+from urllib.request import Request, urlopen
 
-架构说明（工具/动作层 ADR-001）：
-  写作链（writing_agent、build_daily、gen_script_deep、merge_fetch）历史上
-  从顶层模块 ``newsradar_core`` 导入 Ollama / 代理 / 环境变量工具。
-  该模块曾与 ``newsreader.core`` 是完全相同的两份拷贝（重复实现坏味道）。
+OLLAMA_GENERATE_URL = "http://127.0.0.1:11434/api/generate"
+OLLAMA_EMBED_URL = "http://127.0.0.1:11434/api/embeddings"
 
-  本文件把 ``newsradar_core`` 直接绑定到 ``newsreader.core`` 模块对象：
-  1. 唯一真源（Single Source of Truth）——实现只存在于 newsreader.core；
-  2. 写作链既有 ``from newsradar_core import ...`` 零改动；
-  3. 历史测试对 ``newsradar_core.urlopen`` 等模块属性的 mock 完全兼容；
-  4. 打包只需内置一份实现。
+DEFAULT_PROXY = "http://127.0.0.1:17890"
 
-新代码请直接 ``from newsreader.core import ...``。
-"""
-import sys
 
-from newsreader import core as _core
+def nums(text):
+    return set(re.findall(r"\d+(?:\.\d+)?", text))
 
-sys.modules[__name__] = _core
+
+class UnionFind:
+    def __init__(self, size):
+        self.parent = list(range(size))
+
+    def find(self, x):
+        while self.parent[x] != x:
+            self.parent[x] = self.parent[self.parent[x]]
+            x = self.parent[x]
+        return x
+
+    def union(self, a, b):
+        root_a, root_b = self.find(a), self.find(b)
+        if root_a != root_b:
+            self.parent[root_b] = root_a
+
+
+def configure_proxy(proxy=DEFAULT_PROXY, *, lowercase=False, bypass_local=False):
+    os.environ.setdefault("HTTP_PROXY", proxy)
+    os.environ.setdefault("HTTPS_PROXY", proxy)
+    if lowercase:
+        os.environ.setdefault("http_proxy", proxy)
+        os.environ.setdefault("https_proxy", proxy)
+    if bypass_local:
+        os.environ.setdefault("NO_PROXY", "localhost,127.0.0.1")
+        os.environ.setdefault("no_proxy", "localhost,127.0.0.1")
+
+
+def load_env_file(path=".env"):
+    """把 .env 中尚未设置的变量补充到环境变量；不打印、不覆盖已有值。"""
+    env_path = Path(path)
+    if not env_path.is_file():
+        return
+    for line in env_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        if key.startswith("export "):
+            key = key[len("export "):].strip()
+        value = value.strip().strip("'\"")
+        if key and key not in os.environ:
+            os.environ[key] = value
+
+
+def ollama_generate(
+    prompt,
+    model,
+    *,
+    temperature=0,
+    num_predict=512,
+    timeout=120,
+    url=OLLAMA_GENERATE_URL,
+):
+    body = json.dumps(
+        {
+            "model": model,
+            "prompt": prompt,
+            "stream": False,
+            "options": {"temperature": temperature, "num_predict": num_predict},
+        }
+    ).encode()
+    request = Request(url, data=body, headers={"Content-Type": "application/json"})
+    with urlopen(request, timeout=timeout) as response:
+        return json.loads(response.read().decode())["response"].strip()
+
+
+def ollama_embed(text, model, timeout=60, url=OLLAMA_EMBED_URL):
+    body = json.dumps({"model": model, "prompt": text}).encode()
+    request = Request(url, data=body, headers={"Content-Type": "application/json"})
+    with urlopen(request, timeout=timeout) as response:
+        vector = json.loads(response.read().decode())["embedding"]
+    norm = math.sqrt(sum(value * value for value in vector)) or 1.0
+    return [value / norm for value in vector]

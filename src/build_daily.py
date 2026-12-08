@@ -380,6 +380,23 @@ def render_html(
     hotspot_scripts = [(None, s) for s in scripts[:5]]
     multi_clusters = [c for c in clusters if len(c.get("sources", [])) > 1]
 
+    # 当日没有已审评论稿时整块不渲染 —— 只蒸发一个空标题会留下
+    # “01 今日深度评论”下面一片空白的坏版式。
+    if hotspot_scripts:
+        hotspot_section = f'''<!-- 深度评论（折叠式，一次展开一个） -->
+<section class="sec">
+  <div class="sec-head">
+    <div class="no">01</div>
+    <h2>今日深度评论</h2>
+    <div class="desc">点击任一卡片展开完整评论，每次只显示一个</div>
+  </div>
+  <div class="hs-grid">
+{chr(10).join(build_hotspot_card(i, c, s) for i,(c,s) in enumerate(hotspot_scripts))}
+  </div>
+</section>'''
+    else:
+        hotspot_section = ""
+
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -670,16 +687,7 @@ def render_html(
 </div>
 
 <!-- 深度评论（折叠式，一次展开一个） -->
-<section class="sec">
-  <div class="sec-head">
-    <div class="no">01</div>
-    <h2>今日深度评论</h2>
-    <div class="desc">点击任一卡片展开完整评论，每次只显示一个</div>
-  </div>
-  <div class="hs-grid">
-{chr(10).join(build_hotspot_card(i, c, s) for i,(c,s) in enumerate(hotspot_scripts))}
-  </div>
-</section>
+{hotspot_section}
 
 <!-- 多源事件独立区块 -->
 {build_cluster_section(clusters, zh_map, cat_map, source_zh, summary_map)}
