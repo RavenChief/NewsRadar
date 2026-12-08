@@ -14,8 +14,8 @@
 
 本模块把这些收敛成一层：
 
-* **模型选型唯一真源**：``NEWSRADAR_MODEL``，默认 ``space-bunny``
-  （即用户在 WorkBuddy 里选中的那一个）。换模型只改这一个值，全项目立即生效，
+* **模型选型唯一真源**：``NEWSRADAR_MODEL``，默认 ``gemini-3.5-flash-lite``
+  （即用户在 WorkBuddy「自定义」里选中的那一个）。换模型只改这一个值，全项目立即生效，
   不存在"某个文件还留着旧模型"的情况。
 * **Provider 可插拔**：
 
@@ -37,7 +37,7 @@
 变量                            含义
 =============================  ================================================
 ``NEWSRADAR_LLM_PROVIDER``      ``workbuddy``（默认）/ ``openai`` / ``ollama``
-``NEWSRADAR_MODEL``             模型 id，默认 ``space-bunny``
+``NEWSRADAR_MODEL``             模型 id，默认 ``gemini-3.5-flash-lite``
 ``NEWSRADAR_BASE_URL``          网关地址
 ``NEWSRADAR_PUBLISHABLE_KEY``   WorkBuddy 网关的 publishableKey
 ``NEWSRADAR_API_KEY``           OpenAI 兼容端点的 API Key
@@ -103,22 +103,19 @@ __all__ = [
 ]
 
 
-DEFAULT_MODEL = "qwen3.8-flash-next"
-"""默认模型：用户在 WorkBuddy 里选中的那一个。
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
+"""默认模型：用户在 WorkBuddy「自定义」里选中的那一个。
 
 换模型 = 改 ``NEWSRADAR_MODEL``（或 ``load_llm_config(model=...)``），
-不需要动任何业务代码。
+不需要动任何业务代码。注意 ``NEWSRADAR_PROVIDERS`` 非空时回退链优先，
+换主通道需同步改链首项。
 """
 
 WORKBUDDY_LLM_PATH = "/.cloud/llm/chat/completions"
 """WorkBuddy 云服务的 LLM 数据面路径。"""
 
 REASONING_EFFORTS = ("low", "medium", "high", "xhigh", "max")
-"""推理档位。空间兔的思考 token 单独计费，档位越低越省。
-
-注意：``space-bunny`` 的 ``canDisableThinking`` 为 false —— 思考关不掉，
-最低只能降到 ``low``。
-"""
+"""推理档位。各模型对思考链的支持不同：不支持关闭思考的模型最低只能降到 ``low``。"""
 
 OLLAMA_DEFAULT_BASE_URL = "http://127.0.0.1:11434"
 

@@ -7,6 +7,13 @@ __pycache__/
 *.pyc
 dist/
 news-daily-*/
+logs/
+
+# 采集/聚类流水线生成物（可由脚本重建）
+clusters*.json
+daily-digest*.json
+rss-digest*.json
+list-digest*.json
 
 # 生成物 / 临时备份（可由 studio 脚本重建）
 miniapp/studio/diff-report.html
