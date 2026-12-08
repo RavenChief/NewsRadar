@@ -1,0 +1,88 @@
+<view class="page flt-page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">FILTER</text>
+      <text class="intro-title">筛选</text>
+      <text class="intro-desc">地区、分类、来源、时效可多选叠加。选完点底部「应用筛选」，回到今日首页看结果。</text>
+      <text class="flt-from" wx:if="{{fromCategory}}">已锁定：{{fromCategory}}</text>
+    </view>
+
+    <view class="flt-block">
+      <view class="flt-h">
+        <text class="flt-h-t">地区</text>
+        <text class="flt-h-n">{{regions.length}} 项</text>
+      </view>
+      <view class="flt-chips">
+        <view class="chip {{item.on ? 'on' : ''}}" wx:for="{{regions}}" wx:key="name"
+              data-k="regions" data-v="{{item.name}}" bindtap="toggle">
+          <text>{{item.name}}</text>
+          <text class="chip-n">{{item.count}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="flt-block">
+      <view class="flt-h">
+        <text class="flt-h-t">分类</text>
+        <text class="flt-h-n">{{categories.length}} 类</text>
+      </view>
+      <view class="flt-chips">
+        <view class="chip {{item.on ? 'on' : ''}}" wx:for="{{categories}}" wx:key="name"
+              data-k="categories" data-v="{{item.name}}" bindtap="toggle">
+          <text>{{item.name}}</text>
+          <text class="chip-n">{{item.count}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="flt-block">
+      <view class="flt-h">
+        <text class="flt-h-t">时效</text>
+        <text class="flt-h-n">按发布时间</text>
+      </view>
+      <view class="flt-chips">
+        <view class="chip {{item.on ? 'on' : ''}}" wx:for="{{freshKeys}}" wx:key="key"
+              data-k="fresh" data-v="{{item.key}}" bindtap="toggle">
+          <text>{{item.label}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="flt-block">
+      <view class="flt-h">
+        <text class="flt-h-t">报道面</text>
+        <text class="flt-h-n">单条维度</text>
+      </view>
+      <view class="flt-chips">
+        <view class="chip {{multi ? 'on' : ''}}" bindtap="toggleMulti">
+          <text>只看多家报道</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="flt-block">
+      <view class="flt-h">
+        <text class="flt-h-t">来源</text>
+        <text class="flt-h-n">供稿最多的 {{sources.length}} 家</text>
+      </view>
+      <view class="flt-chips">
+        <view class="chip {{item.on ? 'on' : ''}}" wx:for="{{sources}}" wx:key="name"
+              data-k="sources" data-v="{{item.name}}" bindtap="toggle">
+          <text>{{item.name}}</text>
+          <text class="chip-n">{{item.count}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="flt-bar">
+    <view class="flt-bar-l">
+      <text class="flt-bar-n">{{matchCount}}</text>
+      <text class="flt-bar-t">条符合</text>
+    </view>
+    <view class="flt-bar-r">
+      <view class="flt-btn ghost {{hasAny ? '' : 'dim'}}" bindtap="reset">清除</view>
+      <view class="flt-btn solid {{matchCount ? '' : 'dim'}}" bindtap="apply">应用筛选</view>
+    </view>
+  </view>
+</view>

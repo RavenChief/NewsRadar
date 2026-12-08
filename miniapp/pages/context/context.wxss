@@ -1,0 +1,45 @@
+.scope-note {
+  margin-top: 28rpx;
+  padding: 20rpx 24rpx;
+  border-left: 4rpx solid var(--warm);
+  background: var(--warm-soft);
+  font-size: var(--fs-meta);
+  line-height: 1.6;
+  color: var(--warm);
+}
+.no-tl {
+  margin-top: 20rpx;
+  font-size: var(--fs-body);
+  color: var(--ink-3);
+  font-style: italic;
+}
+.pick-this {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-top: 26rpx;
+  padding-top: 22rpx;
+  border-top: 1rpx solid var(--line);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.pick-dot {
+  width: 30rpx; height: 30rpx;
+  border: 2rpx solid var(--ink-3);
+  border-radius: 50%;
+  position: relative;
+  flex-shrink: 0;
+}
+.pick-dot.on { border-color: var(--accent); }
+.pick-dot.on::after {
+  content: '';
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 14rpx; height: 14rpx;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translate(-50%, -50%);
+}
+.pick-this.on { color: var(--accent); }
+.page { padding-bottom: 220rpx; }

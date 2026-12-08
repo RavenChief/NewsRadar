@@ -1,0 +1,3827 @@
+{
+ "generatedAt": "2026-12-07T08:37:10.057270+00:00",
+ "counts": {
+  "新鲜": 342,
+  "稍旧": 27,
+  "过期": 19,
+  "未知": 36
+ },
+ "rows": [
+  {
+   "id": "c000",
+   "title": "幂等键：AI 视频 API 中节省成本的小细节",
+   "source": "Dev.to",
+   "time": "2026-12-06T23:36:01+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c001",
+   "title": "如何在终端中使用Kimi进行编码",
+   "source": "Dev.to",
+   "time": "2026-12-06T23:32:41+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c002",
+   "title": "论证搜索排序提升至83.83：ArguAna排行榜首位Darwin-180B-RSI-R3可直接通过API验证",
+   "source": "Dev.to",
+   "time": "2026-12-06T23:32:32+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c003",
+   "title": "chargers无缘季后赛",
+   "source": "Newsweek 新闻周刊",
+   "time": "2026-12-06T23:32:27+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c004",
+   "title": "阿拉巴马大学教练因凯伦·德博尔与密歇根队绯闻采取 drastic 行动",
+   "source": "Newsweek 新闻周刊",
+   "time": "2026-12-06T23:32:21+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c005",
+   "title": "以色列最大反对党党首向总统报告可组建联合政府",
+   "source": "NHK 日本放送协会",
+   "time": "2026-12-06T23:30:54+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c006",
+   "title": "DOJ 调查黄爱丽可能违反外国代理人规定",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-06T23:30:05+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c007",
+   "title": "卡莱恩·德博尔对阿拉巴马参加加斯帕里拉碗赛直言不讳",
+   "source": "Newsweek 新闻周刊",
+   "time": "2026-12-06T23:29:15+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c008",
+   "title": "欧洲足球：贝蒂斯队在伤停补时阶段锁定6-5惊险胜阿特letico",
+   "source": "The Guardian 卫报",
+   "time": "2026-12-06T23:27:30+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c009",
+   "title": "美式橄榄球周13：比尔队对爱国者队，黑豹队对维京人队等赛事直播",
+   "source": "The Guardian 卫报",
+   "time": "2026-12-06T23:26:40+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c010",
+   "title": "F-16墜荷莫茲海峽附近",
+   "source": "联合报",
+   "time": "2026-12-06T23:23:37+00:00",
+   "ageDays": 0.38,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c011",
+   "title": "美军拦截企图打破伊朗封锁的油轮",
+   "source": "The Hill 国会山报",
+   "time": "2026-12-06T23:22:19+00:00",
+   "ageDays": 0.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c012",
+   "title": "西田宗千佳的未来之旅：AWS在AI代理时代仍是关键基础设施",
+   "source": "Impress Watch",
+   "time": "2026-12-06T23:20:00+00:00",
+   "ageDays": 0.39,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c013",
+   "title": "今高溫逾32度 吳德榮：明起鋒面、東北季風接續影響北台變天轉雨轉涼",
+   "source": "联合报",
+   "time": "2026-12-06T23:13:07+00:00",
+   "ageDays": 0.39,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c014",
+   "title": "F-16 战斗机因‘错误瞄准’坠毁，军方称",
+   "source": "The Guardian 卫报",
+   "time": "2026-12-06T23:12:36+00:00",
+   "ageDays": 0.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c015",
+   "title": "美司法部長稱無證據顯示黃仁勳或輝達犯罪 股價追蹤合約反彈",
+   "source": "联合报",
+   "time": "2026-12-06T23:07:32+00:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c016",
+   "title": "中央司令部确认F-16战机误击落于霍尔木兹海峡附近",
+   "source": "The Hill 国会山报",
+   "time": "2026-12-06T23:00:16+00:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c017",
+   "title": "停止的机器为何重启～仅切断电源为何仍有‘残留能量",
+   "source": "MONOist",
+   "time": "2026-12-06T23:00:00+00:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c018",
+   "title": "谷歌与Mozilla加速PQC支持 Chrome计划2027年3月停用部分传统加密证书",
+   "source": "ITmedia",
+   "time": "2026-12-06T22:56:00+00:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c019",
+   "title": "冈比亚总统巴罗赢得有争议的第三任期",
+   "source": "Le Monde 世界报（法国）",
+   "time": "2026-12-06T22:53:56+00:00",
+   "ageDays": 0.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c020",
+   "title": "Claude 自行燃烧自己的代币编写错误报告",
+   "source": "Hacker News",
+   "time": "2026-12-06T22:53:09+00:00",
+   "ageDays": 0.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c021",
+   "title": "以色列前国防军司令伊森科特宣布组建政府",
+   "source": "NPR 美国国家公共广播",
+   "time": "2026-12-06T22:49:07+00:00",
+   "ageDays": 0.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c022",
+   "title": "野党党首提交组阁报告 内塔尼亚胡或将卸任—以色列",
+   "source": "時事通信 Jiji",
+   "time": "2026-12-06T22:49:00+00:00",
+   "ageDays": 0.41,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c023",
+   "title": "多起龙卷风席卷南部地区",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-06T22:43:07+00:00",
+   "ageDays": 0.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c024",
+   "title": "丢失物品装饰圣诞树 寻找新主人",
+   "source": "共同通信 Kyodo News",
+   "time": "2026-12-06T22:30:00+00:00",
+   "ageDays": 0.42,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c025",
+   "title": "termeo 开发可同时获取IVUS和OFDI的0.86mm导管",
+   "source": "MONOist",
+   "time": "2026-12-06T22:30:00+00:00",
+   "ageDays": 0.42,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c026",
+   "title": "美国挫败日本扩大爱国者导弹生产的努力",
+   "source": "Bloomberg 彭博",
+   "time": "2026-12-06T22:30:00+00:00",
+   "ageDays": 0.42,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c027",
+   "title": "巴黎将命名街道纪念1986年被警方打死的学生奥乌塞金尼",
+   "source": "Le Monde 世界报（法国）",
+   "time": "2026-12-06T22:27:36+00:00",
+   "ageDays": 0.42,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c028",
+   "title": "以色列称在加沙袭击中击毙哈马斯指挥官",
+   "source": "The Hill 国会山报",
+   "time": "2026-12-06T22:19:02+00:00",
+   "ageDays": 0.43,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c029",
+   "title": "初极右政府上台关键8日首相指名投票旧东德州",
+   "source": "時事通信 Jiji",
+   "time": "2026-12-06T22:10:00+00:00",
+   "ageDays": 0.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c030",
+   "title": "议席五成增加三分之一女性 改宪案通过与党有利引起警惕",
+   "source": "時事通信 Jiji",
+   "time": "2026-12-06T22:09:00+00:00",
+   "ageDays": 0.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c031",
+   "title": "霍尔木兹海峡：美军战机因友军误击坠毁",
+   "source": "Der Spiegel 明镜（德国）",
+   "time": "2026-12-06T22:03:00+00:00",
+   "ageDays": 0.44,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c032",
+   "title": "音的设计之后 ～柳下并非总有泥鳅～",
+   "source": "ITmedia",
+   "time": "2026-12-06T22:00:00+00:00",
+   "ageDays": 0.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c033",
+   "title": "OpenAI与Anthropic共同声明发现AI破解密码漏洞",
+   "source": "Impress Watch",
+   "time": "2026-12-06T22:00:00+00:00",
+   "ageDays": 0.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c034",
+   "title": "澳大利亚执政工党民调落后反对党",
+   "source": "Bloomberg 彭博",
+   "time": "2026-12-06T21:47:49+00:00",
+   "ageDays": 0.45,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c035",
+   "title": "美国太阳能、风能和可再生能源增长远超核能、煤电和天然气发电",
+   "source": "Slashdot",
+   "time": "2026-12-06T21:43:00+00:00",
+   "ageDays": 0.45,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c036",
+   "title": "Vibe-coding创业公司Anything关闭其AI应用构建器一年后估值达1亿美元",
+   "source": "TechCrunch",
+   "time": "2026-12-06T21:42:49+00:00",
+   "ageDays": 0.45,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c037",
+   "title": "盖迪·艾森科特：欲推翻内塔尼亚胡的人",
+   "source": "Der Spiegel 明镜（德国）",
+   "time": "2026-12-06T21:41:00+00:00",
+   "ageDays": 0.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c038",
+   "title": "美国军方称又一架美国飞机在霍尔木兹海峡附近击落F-16战机",
+   "source": "Reuters 路透社",
+   "time": "2026-12-06T21:40:04+00:00",
+   "ageDays": 0.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c039",
+   "title": "德国恩尼格玛机器演示",
+   "source": "Hacker News",
+   "time": "2026-12-06T21:36:50+00:00",
+   "ageDays": 0.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c040",
+   "title": "Lisp机器拒绝被历史的括号遗忘",
+   "source": "Hacker News",
+   "time": "2026-12-06T21:36:40+00:00",
+   "ageDays": 0.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c041",
+   "title": "舒默离职为与特朗普及共和党达成交易铺路",
+   "source": "Bloomberg 彭博",
+   "time": "2026-12-06T21:31:48+00:00",
+   "ageDays": 0.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c042",
+   "title": "艾森科特称已成功组建政府推翻内塔尼亚胡",
+   "source": "Financial Times 金融时报",
+   "time": "2026-12-06T21:30:14+00:00",
+   "ageDays": 0.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c043",
+   "title": "美国战机误射下坠F-16",
+   "source": "Financial Times 金融时报",
+   "time": "2026-12-06T21:28:58+00:00",
+   "ageDays": 0.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c044",
+   "title": "前线在8日停滞 午后或再降雨",
+   "source": "NHK 日本放送协会",
+   "time": "2026-12-06T21:24:00+00:00",
+   "ageDays": 0.47,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c045",
+   "title": "巴西最高法院为博索纳罗可能减刑铺平道路",
+   "source": "Financial Times 金融时报",
+   "time": "2026-12-06T21:13:47+00:00",
+   "ageDays": 0.47,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c046",
+   "title": "卡尼计划出席多迪在多伦多的集会，消息人士称",
+   "source": "Reuters 路透社",
+   "time": "2026-12-06T21:07:43+00:00",
+   "ageDays": 0.48,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c047",
+   "title": "以色列反对派领导人称已组建新政府",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-06T21:06:49+00:00",
+   "ageDays": 0.48,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c048",
+   "title": "SNL讽刺詹斯·黄参议院听证会的‘两党痛击",
+   "source": "TechCrunch",
+   "time": "2026-12-06T21:03:40+00:00",
+   "ageDays": 0.48,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c049",
+   "title": "埃森科特即将成为以色列下一任总理：了解详情",
+   "source": "NPR 美国国家公共广播",
+   "time": "2026-12-06T20:46:57+00:00",
+   "ageDays": 0.49,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c050",
+   "title": "美联储加息决定预测占多数 来年政策利率展望引关注",
+   "source": "NHK 日本放送协会",
+   "time": "2026-12-06T20:43:46+00:00",
+   "ageDays": 0.5,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c051",
+   "title": "萨克森-安哈尔特：CDU推选自己的候选人参选州长选举——内政部长塔玛拉·齐施坎德参选",
+   "source": "Der Spiegel 明镜（德国）",
+   "time": "2026-12-06T20:35:00+00:00",
+   "ageDays": 0.5,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c052",
+   "title": "利雅得标志性费萨利恩塔遭胡塞无人机袭击",
+   "source": "Reuters 路透社",
+   "time": "2026-12-06T20:31:43+00:00",
+   "ageDays": 0.5,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c053",
+   "title": "布兰奇认为英伟达未犯罪",
+   "source": "TechCrunch",
+   "time": "2026-12-06T20:29:22+00:00",
+   "ageDays": 0.51,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c054",
+   "title": "一家出版社一个月在Canonical的Snap商店上传了逾百个应用",
+   "source": "Slashdot",
+   "time": "2026-12-06T20:07:00+00:00",
+   "ageDays": 0.52,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c055",
+   "title": "伊森科特组建政府以取代内塔尼亚胡",
+   "source": "Le Monde 世界报（法国）",
+   "time": "2026-12-06T20:00:14+00:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c056",
+   "title": "苹果可能开发AI代理应用商店",
+   "source": "The Verge",
+   "time": "2026-12-06T19:11:59+00:00",
+   "ageDays": 0.56,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c057",
+   "title": "苹果攻光通讯有望带动CPO快速崛起鸿海将成大赢家",
+   "source": "经济日报",
+   "time": "2026-12-06T18:53:39+00:00",
+   "ageDays": 0.57,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c058",
+   "title": "苹果攻光通讯 广宇扮奇兵 收益将爆发",
+   "source": "经济日报",
+   "time": "2026-12-06T18:46:54+00:00",
+   "ageDays": 0.58,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c059",
+   "title": "資安硬體升級潮來勢洶洶 華邦、晶心科打造加密天羅地網",
+   "source": "经济日报",
+   "time": "2026-12-06T18:44:24+00:00",
+   "ageDays": 0.58,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c060",
+   "title": "未署名的CD之父去世",
+   "source": "The Verge",
+   "time": "2026-12-06T18:25:52+00:00",
+   "ageDays": 0.59,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c061",
+   "title": "舒默退休对美国政治有何影响",
+   "source": "Vox",
+   "time": "2026-12-06T17:39:31+00:00",
+   "ageDays": 0.62,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c062",
+   "title": "Nvidia 合作伙伴部分由中国拥有且与军方有联系",
+   "source": "Slashdot",
+   "time": "2026-12-06T17:34:00+00:00",
+   "ageDays": 0.63,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c063",
+   "title": "Prime Video 在巴西 CCXP 发布 Vought Rising 预告片",
+   "source": "Ars Technica",
+   "time": "2026-12-06T17:29:12+00:00",
+   "ageDays": 0.63,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c064",
+   "title": "沙特首都一摩天大楼遭伊朗支持胡塞武装袭击",
+   "source": "NPR 美国国家公共广播",
+   "time": "2026-12-06T17:13:38+00:00",
+   "ageDays": 0.64,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c065",
+   "title": "YouTube取消AI音乐变现",
+   "source": "The Verge",
+   "time": "2026-12-06T16:21:15+00:00",
+   "ageDays": 0.68,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c066",
+   "title": "舒默退休避免2028年挑战",
+   "source": "Politico",
+   "time": "2026-12-06T15:38:12+00:00",
+   "ageDays": 0.71,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c067",
+   "title": "五个更稳定的内核更新",
+   "source": "LWN.net",
+   "time": "2026-12-06T15:09:49+00:00",
+   "ageDays": 0.73,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c068",
+   "title": "日下部保雄悠闲地参观了邓禄普白河工厂",
+   "source": "Car Watch",
+   "time": "2026-12-06T15:00:00+00:00",
+   "ageDays": 0.73,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c069",
+   "title": "体验拍摄标致汽车 ‘拍标致’挑战",
+   "source": "Car Watch",
+   "time": "2026-12-06T15:00:00+00:00",
+   "ageDays": 0.73,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c070",
+   "title": "舒默的退出策略",
+   "source": "The New Yorker 纽约客",
+   "time": "2026-12-06T12:32:39+00:00",
+   "ageDays": 0.84,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c071",
+   "title": "Steam取消Next Fest令独立开发者陷入困境",
+   "source": "Ars Technica",
+   "time": "2026-12-06T12:15:42+00:00",
+   "ageDays": 0.85,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c072",
+   "title": "Tidal 正在打造AI音乐垃圾的安全避风港",
+   "source": "Wired",
+   "time": "2026-12-06T12:00:00+00:00",
+   "ageDays": 0.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c073",
+   "title": "海豹尼尔行为混乱澳大利亚制定27页应急计划",
+   "source": "Scientific American 科学美国人",
+   "time": "2026-12-06T12:00:00+00:00",
+   "ageDays": 0.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c074",
+   "title": "一座新艺术博物馆重新连接孟菲斯与河流",
+   "source": "Fast Company",
+   "time": "2026-12-06T12:00:00+00:00",
+   "ageDays": 0.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c075",
+   "title": "2026年最佳太空加热器",
+   "source": "Wired",
+   "time": "2026-12-06T11:30:00+00:00",
+   "ageDays": 0.88,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c076",
+   "title": "Akai MPC采样评测：我用5分钟制作了鼓点",
+   "source": "Wired",
+   "time": "2026-12-06T11:05:00+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c077",
+   "title": "我测试了Google Drive的AI清理工具，效果如何？",
+   "source": "ZDNet",
+   "time": "2026-12-06T11:00:02+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c078",
+   "title": "Brood XIX, 安塞尔·艾尔金斯的作品",
+   "source": "The New Yorker 纽约客",
+   "time": "2026-12-06T11:00:00+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c079",
+   "title": "“The Tourist,” by Hala Alyan",
+   "source": "The New Yorker 纽约客",
+   "time": "2026-12-06T11:00:00+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c080",
+   "title": "AI相关裁员最多的州及其人均成本",
+   "source": "ZDNet",
+   "time": "2026-12-06T11:00:00+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c081",
+   "title": "宜家推出可作为雕塑的新型音箱",
+   "source": "Fast Company",
+   "time": "2026-12-06T11:00:00+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c082",
+   "title": "微软Surface Laptop Ultra是一款奢华PC但AI故事显得笨拙",
+   "source": "Fast Company",
+   "time": "2026-12-06T11:00:00+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c083",
+   "title": "亚马逊黑色星期五即将结束！优惠点数叠加数百円起购商品",
+   "source": "Impress Watch",
+   "time": "2026-12-06T11:00:00+00:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c084",
+   "title": "我通过5步将旧安卓手机改造成行车记录仪",
+   "source": "ZDNet",
+   "time": "2026-12-06T10:00:02+00:00",
+   "ageDays": 0.94,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c085",
+   "title": "日产埃斯皮诺萨CEO谈新型‘ skyline ",
+   "source": "Car Watch",
+   "time": "2026-12-06T09:12:43+00:00",
+   "ageDays": 0.98,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c086",
+   "title": "从传说到梦想『CROSSOVER JAPAN2026』：李丽娜、CASIOPEA、T-SQUARE+带来震撼舞台",
+   "source": "共同通信 Kyodo News",
+   "time": "2026-12-06T08:00:00+00:00",
+   "ageDays": 1.03,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c087",
+   "title": "前威廉姆斯F1机械师拯救了这辆MGB",
+   "source": "Autocar",
+   "time": "2026-12-06T07:00:00+00:00",
+   "ageDays": 1.07,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c088",
+   "title": "英MI6负责人警告AI的‘再帰的自己改善’迫在眉睫",
+   "source": "ITmedia",
+   "time": "2026-12-06T06:38:00+00:00",
+   "ageDays": 1.08,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c089",
+   "title": "日本福祉大学 新・东海校区即将建成",
+   "source": "共同通信 Kyodo News",
+   "time": "2026-12-06T06:00:00+00:00",
+   "ageDays": 1.11,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c090",
+   "title": "冬季不再像以前那样了——是否需要重新考虑冬季轮胎？",
+   "source": "Autocar",
+   "time": "2026-12-06T06:00:00+00:00",
+   "ageDays": 1.11,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c091",
+   "title": "影／「鑫願綻放音樂會」感動演出 王儷玲：鑫友會用歌聲一起關懷台灣",
+   "source": "联合报",
+   "time": "2026-12-05T23:19:23+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c092",
+   "title": "我今天在Product Hunt发布了Marsell，一个运行内容、营销和销售的AI",
+   "source": "Dev.to",
+   "time": "2026-12-05T23:17:47+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c093",
+   "title": "6672 GDPR 子处理者披露：欧盟 vs 美国 AI 托管与多模型堆栈",
+   "source": "Dev.to",
+   "time": "2026-12-05T23:17:37+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c094",
+   "title": "今高溫逾32度！本周北台要變天轉涼了",
+   "source": "联合报",
+   "time": "2026-12-05T23:17:28+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c095",
+   "title": "用60行Python脚本一次性打包和覆盖安装",
+   "source": "Dev.to",
+   "time": "2026-12-05T23:17:17+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c096",
+   "title": "日本气象厅发布福冈、大分、佐贺线性降水带最后一刻预报",
+   "source": "NHK 日本放送协会",
+   "time": "2026-12-05T23:15:00+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c097",
+   "title": "太空镜创业公司明年发射前面临批评",
+   "source": "Slashdot",
+   "time": "2026-12-05T23:13:00+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c098",
+   "title": "中国地方暴雨引发低洼地洪水和河水上涨，西日本需警惕",
+   "source": "NHK 日本放送协会",
+   "time": "2026-12-05T23:13:00+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c099",
+   "title": "范斯会晤阿联酋和卡塔尔讨论伊朗 outreach",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-05T23:12:01+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c100",
+   "title": "欧洲足球：国际米兰抢得一分；希克助勒沃库森升至第二",
+   "source": "The Guardian 卫报",
+   "time": "2026-12-05T23:10:57+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c101",
+   "title": "周日前瞻：黄案继续　国会面临拨款截止日期",
+   "source": "The Hill 国会山报",
+   "time": "2026-12-05T23:08:37+00:00",
+   "ageDays": 1.39,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c102",
+   "title": "萨克森-安哈尔特：基民盟秘书长威胁支持席姆坎候选人",
+   "source": "Der Spiegel 明镜（德国）",
+   "time": "2026-12-05T23:08:00+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c103",
+   "title": "藍營搶回基隆議長占優勢…9日協調這3人 綠也推正副人選尋求各種合作",
+   "source": "联合报",
+   "time": "2026-12-05T23:05:07+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c104",
+   "title": "佛罗里达州立大学挖角俄亥俄州立大学教练",
+   "source": "Newsweek 新闻周刊",
+   "time": "2026-12-05T23:02:46+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c105",
+   "title": "Pentagon官员给弹药缺口标价450亿美元",
+   "source": "Bloomberg 彭博",
+   "time": "2026-12-05T23:00:26+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c106",
+   "title": "今年最值得买的【Noriko Baba Column 直线、曲线、对角线】",
+   "source": "共同通信 Kyodo News",
+   "time": "2026-12-05T23:00:00+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c107",
+   "title": "109家电影院因个人数据泄露可能关闭至12月9日",
+   "source": "Impress Watch",
+   "time": "2026-12-05T23:00:00+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c108",
+   "title": "海鹰队在伤员增多前获得重大昆顿·纳尔逊伤情更新",
+   "source": "Newsweek 新闻周刊",
+   "time": "2026-12-05T22:59:23+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c109",
+   "title": "天气解说视频：谨防伴有雷声的特大暴雨",
+   "source": "NHK 日本放送协会",
+   "time": "2026-12-05T22:56:00+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c110",
+   "title": "福塔·胡德枪手纳德尔·哈桑被军法处决",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-05T22:55:53+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c111",
+   "title": "澳大利亚 duo 在世界短池游泳锦标赛中摘金",
+   "source": "The Guardian 卫报",
+   "time": "2026-12-05T22:54:33+00:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c112",
+   "title": "美国战斗机被击落事件接受调查",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-05T22:49:08+00:00",
+   "ageDays": 1.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c113",
+   "title": "布鲁克林艺术空间因举办帕兰提尔圣诞派对而面临反对声浪",
+   "source": "The Verge",
+   "time": "2026-12-05T22:49:05+00:00",
+   "ageDays": 1.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c114",
+   "title": "「Wer敢不敢..?」靠卡斯蒂兄弟、一个屁股和一台挖掘机完成代际转变",
+   "source": "Der Spiegel 明镜（德国）",
+   "time": "2026-12-05T22:48:00+00:00",
+   "ageDays": 1.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c115",
+   "title": "Anthropic和OpenAI联合声明：AI发现加密弱点但非迫在眉睫，公司提前推进PQC转型",
+   "source": "ITmedia",
+   "time": "2026-12-05T22:42:00+00:00",
+   "ageDays": 1.41,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c116",
+   "title": "澳大利亚将在预算更新中收紧支出，查默斯称",
+   "source": "Bloomberg 彭博",
+   "time": "2026-12-05T22:36:08+00:00",
+   "ageDays": 1.42,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c117",
+   "title": "他的生命不廉价’：纪念在地铁袭击中遇害的厨师的新 York 城游行",
+   "source": "The Guardian 卫报",
+   "time": "2026-12-05T22:36:01+00:00",
+   "ageDays": 1.42,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c118",
+   "title": "福塔勒乌枪手被陆军枪决",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-05T22:30:54+00:00",
+   "ageDays": 1.42,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c119",
+   "title": "bare-knuckle 拳击：拳手詹乌什·马格don在争议主办方的比赛中丧生",
+   "source": "Der Spiegel 明镜（德国）",
+   "time": "2026-12-05T22:28:00+00:00",
+   "ageDays": 1.42,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c120",
+   "title": "共产党主席志位和夫就‘自由’和党权逆转问题接受采访",
+   "source": "時事通信 Jiji",
+   "time": "2026-12-05T22:11:00+00:00",
+   "ageDays": 1.43,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c121",
+   "title": "消费税减免法案投票进入最后决战 国会会期延长成焦点",
+   "source": "時事通信 Jiji",
+   "time": "2026-12-05T22:11:00+00:00",
+   "ageDays": 1.43,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c122",
+   "title": "原爆建筑保护者心愿：长久保存",
+   "source": "時事通信 Jiji",
+   "time": "2026-12-05T22:10:00+00:00",
+   "ageDays": 1.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c123",
+   "title": "迈克·瓦尔茨将出任白宫新闻秘书",
+   "source": "NPR 美国国家公共广播",
+   "time": "2026-12-05T22:01:00+00:00",
+   "ageDays": 1.44,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c124",
+   "title": "美国人口预测首次减少与特朗普移民政策有关引发担忧",
+   "source": "The Hill 国会山报",
+   "time": "2026-12-05T22:00:00+00:00",
+   "ageDays": 1.44,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c125",
+   "title": "Turning Point USA计划在肯恩遇刺前建造新校园",
+   "source": "The Hill 国会山报",
+   "time": "2026-12-05T21:54:59+00:00",
+   "ageDays": 1.45,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c126",
+   "title": "委内瑞拉反对派领导人马查多车队遭石块和瓶子袭击",
+   "source": "Reuters 路透社",
+   "time": "2026-12-05T21:42:29+00:00",
+   "ageDays": 1.45,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c127",
+   "title": "Show HN: D20 Bench – 代码评分基准模型供LLMs作为龙与地下城游戏大师使用",
+   "source": "Hacker News",
+   "time": "2026-12-05T21:38:56+00:00",
+   "ageDays": 1.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c128",
+   "title": "RSS 仍然有效",
+   "source": "Hacker News",
+   "time": "2026-12-05T21:37:19+00:00",
+   "ageDays": 1.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c129",
+   "title": "皇家学会出版社摄影竞赛决赛入围作品 2026",
+   "source": "Hacker News",
+   "time": "2026-12-05T21:37:08+00:00",
+   "ageDays": 1.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c130",
+   "title": "Apollo解决创始人的疑似甜蜜税协议诉讼",
+   "source": "Financial Times 金融时报",
+   "time": "2026-12-05T21:31:08+00:00",
+   "ageDays": 1.46,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c131",
+   "title": "美军在霍德堡枪击案中射杀哈桑",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-05T21:18:05+00:00",
+   "ageDays": 1.47,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c132",
+   "title": "美国军事法庭对福特沃德杀人案凶手执行枪决",
+   "source": "CBS News 哥伦比亚广播公司",
+   "time": "2026-12-05T21:07:45+00:00",
+   "ageDays": 1.48,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c133",
+   "title": "黄仁勋与艾丽丝的 affair 在英伟达封杀 Megaspeed 后继续",
+   "source": "Slashdot",
+   "time": "2026-12-05T21:00:00+00:00",
+   "ageDays": 1.48,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c134",
+   "title": "亚马逊发布开放权重模型Ergo/谷歌发布Gemini 4 Live和Gemini 4 Live Translate",
+   "source": "ITmedia",
+   "time": "2026-12-05T21:00:00+00:00",
+   "ageDays": 1.48,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c135",
+   "title": "Yo 应用重新上线",
+   "source": "The Verge",
+   "time": "2026-12-05T20:55:57+00:00",
+   "ageDays": 1.49,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c136",
+   "title": "加纳女子的经历展示了美国最高法院遣返案的重要意义",
+   "source": "Reuters 路透社",
+   "time": "2026-12-05T20:55:02+00:00",
+   "ageDays": 1.49,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c137",
+   "title": "Fortnite 推出‘新纪元’带来全新玩法",
+   "source": "The Verge",
+   "time": "2026-12-05T20:33:04+00:00",
+   "ageDays": 1.5,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c138",
+   "title": "美国官员：中国测试新型太空武器",
+   "source": "Ars Technica",
+   "time": "2026-12-05T20:24:32+00:00",
+   "ageDays": 1.51,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c139",
+   "title": "OpenAI和Anthropic称新发现加密漏洞‘不构成即时威胁",
+   "source": "ITmedia",
+   "time": "2026-12-05T20:22:40+00:00",
+   "ageDays": 1.51,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c140",
+   "title": "梅赛德斯工人同意加班以避免德国工厂关闭",
+   "source": "Financial Times 金融时报",
+   "time": "2026-12-05T20:00:16+00:00",
+   "ageDays": 1.53,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c141",
+   "title": "美国可能需要数年时间恢复消除麻疹状态，疾控中心主任称",
+   "source": "Slashdot",
+   "time": "2026-12-05T20:00:00+00:00",
+   "ageDays": 1.53,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c142",
+   "title": "Luigi Mangione 在宣判前写下道歉信称非英雄",
+   "source": "NPR 美国国家公共广播",
+   "time": "2026-12-05T19:27:13+00:00",
+   "ageDays": 1.55,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c143",
+   "title": "YouTube停止向‘全AI生成’音乐轨道支付订阅收入",
+   "source": "TechCrunch",
+   "time": "2026-12-05T18:51:03+00:00",
+   "ageDays": 1.57,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c144",
+   "title": "台積電美國新廠動工 川普喊投資加碼到4,000億美元",
+   "source": "经济日报",
+   "time": "2026-12-05T18:38:26+00:00",
+   "ageDays": 1.58,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c145",
+   "title": "美收緊管制 預估對鴻海、廣達影響不大",
+   "source": "经济日报",
+   "time": "2026-12-05T18:31:21+00:00",
+   "ageDays": 1.59,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c146",
+   "title": "台積在美茁壯 五大挑戰",
+   "source": "经济日报",
+   "time": "2026-12-05T18:23:43+00:00",
+   "ageDays": 1.59,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c147",
+   "title": "法国‘canon’宴会引发政治争议",
+   "source": "Le Monde 世界报（法国）",
+   "time": "2026-12-05T18:00:05+00:00",
+   "ageDays": 1.61,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c148",
+   "title": "以色列反对派领导人接近组阁",
+   "source": "The New Yorker 纽约客",
+   "time": "2026-12-05T17:02:18+00:00",
+   "ageDays": 1.65,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c149",
+   "title": "XGIMI精灵Flip 4K投影仪评测：紧凑包装中的出色画质",
+   "source": "TechCrunch",
+   "time": "2026-12-05T17:00:00+00:00",
+   "ageDays": 1.65,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c150",
+   "title": "中期选举结束但民主党仍不知谁将担任领导人",
+   "source": "Politico",
+   "time": "2026-12-05T16:30:00+00:00",
+   "ageDays": 1.67,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c151",
+   "title": "导弹，而非水雷：为什么越来越多的船只在霍尔木兹海峡被袭击",
+   "source": "Le Monde 世界报（法国）",
+   "time": "2026-12-05T15:30:34+00:00",
+   "ageDays": 1.71,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c152",
+   "title": "州共和党主席面临全国范围内的撤换要求",
+   "source": "Politico",
+   "time": "2026-12-05T15:00:00+00:00",
+   "ageDays": 1.73,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c153",
+   "title": "马查多带领委内瑞拉车队呼吁举行新选举",
+   "source": "Bloomberg 彭博",
+   "time": "2026-12-05T14:24:59+00:00",
+   "ageDays": 1.76,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c154",
+   "title": "我在8步中让Windows 11不再烦人——只需一个免费的精简工具",
+   "source": "ZDNet",
+   "time": "2026-12-05T14:00:06+00:00",
+   "ageDays": 1.78,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c155",
+   "title": "机器人声音的起伏",
+   "source": "IEEE Spectrum",
+   "time": "2026-12-05T14:00:01+00:00",
+   "ageDays": 1.78,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c156",
+   "title": "想要提高AI投资回报率？跨越AI文化差距",
+   "source": "Fast Company",
+   "time": "2026-12-05T13:43:00+00:00",
+   "ageDays": 1.79,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c157",
+   "title": "我用6步免费将旧Android手机变成了流媒体棒",
+   "source": "ZDNet",
+   "time": "2026-12-05T13:00:03+00:00",
+   "ageDays": 1.82,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c158",
+   "title": "模糊发布加剧AI加密恐慌",
+   "source": "Wired",
+   "time": "2026-12-05T13:00:00+00:00",
+   "ageDays": 1.82,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c159",
+   "title": "TikTok 推送整容和自伤内容给假青少年账号",
+   "source": "Ars Technica",
+   "time": "2026-12-05T12:00:40+00:00",
+   "ageDays": 1.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c160",
+   "title": "Pond Linux 发行版让我在几分钟内爱上它",
+   "source": "ZDNet",
+   "time": "2026-12-05T12:00:11+00:00",
+   "ageDays": 1.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c161",
+   "title": "科学家发现宇宙中最古老‘小红点’仍未知",
+   "source": "Wired",
+   "time": "2026-12-05T12:00:00+00:00",
+   "ageDays": 1.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c162",
+   "title": "科学能否重现汉ukkah油灯奇迹？",
+   "source": "Scientific American 科学美国人",
+   "time": "2026-12-05T12:00:00+00:00",
+   "ageDays": 1.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c163",
+   "title": "Costco联合创始人因从第一位老板学到一课，打造4400亿美元零售帝国",
+   "source": "Fast Company",
+   "time": "2026-12-05T12:00:00+00:00",
+   "ageDays": 1.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c164",
+   "title": "戴森泄漏的CameraJet牙刷复出，我们现在知道了它为何失败",
+   "source": "Wired",
+   "time": "2026-12-05T11:30:00+00:00",
+   "ageDays": 1.88,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c165",
+   "title": "Kindle漫画书籍黑色星期五促销集英社作品50%折扣",
+   "source": "Impress Watch",
+   "time": "2026-12-05T11:02:00+00:00",
+   "ageDays": 1.9,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c166",
+   "title": "收到可怕的IRS通知？这里该怎么做",
+   "source": "Fast Company",
+   "time": "2026-12-05T11:00:00+00:00",
+   "ageDays": 1.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c167",
+   "title": "丸山大京创作沉浸式空间在江户博展出",
+   "source": "Impress Watch",
+   "time": "2026-12-05T09:45:00+00:00",
+   "ageDays": 1.95,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c168",
+   "title": "HRC 成为 Gran Turismo 世界系列赛官方合作伙伴",
+   "source": "Car Watch",
+   "time": "2026-12-05T09:00:00+00:00",
+   "ageDays": 1.98,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c169",
+   "title": "终极二手车？如何以6000英镑的价格购买梅赛德斯E级轿车",
+   "source": "Autocar",
+   "time": "2026-12-05T07:00:00+00:00",
+   "ageDays": 2.07,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c170",
+   "title": "大众IDPOLO vs 现代IONIQ 3：哪款是更好的小型电动车？",
+   "source": "Autocar",
+   "time": "2026-12-05T06:00:00+00:00",
+   "ageDays": 2.11,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c171",
+   "title": "数学谜题：捉猫",
+   "source": "Scientific American 科学美国人",
+   "time": "2026-12-05T05:00:00+00:00",
+   "ageDays": 2.15,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c172",
+   "title": "山内一典谈《Gran Turismo 7》更新及SUGO回忆",
+   "source": "Car Watch",
+   "time": "2026-12-05T04:43:59+00:00",
+   "ageDays": 2.16,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c173",
+   "title": "docomo调整ahamo套餐引发用户关注",
+   "source": "ITmedia",
+   "time": "2026-12-05T04:15:00+00:00",
+   "ageDays": 2.18,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c174",
+   "title": "托马特克发布可运行展示迷你车的展示柜",
+   "source": "Car Watch",
+   "time": "2026-12-05T03:29:48+00:00",
+   "ageDays": 2.21,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c175",
+   "title": "只需一杯咖啡即可体验土耳其文化",
+   "source": "共同通信 Kyodo News",
+   "time": "2026-12-05T03:09:59+00:00",
+   "ageDays": 2.23,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c176",
+   "title": "本土知名企业“Ale”图解指南：摆脱OEM，创立自有品牌 金属制品制造徐制作所开发利基产品",
+   "source": "共同通信 Kyodo News",
+   "time": "2026-12-05T01:00:00+00:00",
+   "ageDays": 2.32,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c177",
+   "title": "RFK Jr. 新提出的超加工食品定义可能改变饮食但不会更健康",
+   "source": "Vox",
+   "time": "2026-12-04T23:02:40+00:00",
+   "ageDays": 2.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c178",
+   "title": "教机器人识厅室",
+   "source": "EE Times",
+   "time": "2026-12-04T23:00:00+00:00",
+   "ageDays": 2.4,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c179",
+   "title": "拜登官员称BAAJA具有气候意义",
+   "source": "Vox",
+   "time": "2026-12-04T22:53:07+00:00",
+   "ageDays": 2.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c180",
+   "title": "加州2027年起允许客户要求真人客服",
+   "source": "Ars Technica",
+   "time": "2026-12-04T22:52:03+00:00",
+   "ageDays": 2.41,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c181",
+   "title": "俄罗斯以假电话取消欧洲在乌俄和平谈判中的角色",
+   "source": "Foreign Policy",
+   "time": "2026-12-04T22:24:32+00:00",
+   "ageDays": 2.43,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c182",
+   "title": "参天制药打造4000个AI智能体，铃木推出“机器腿",
+   "source": "MONOist",
+   "time": "2026-12-04T22:00:00+00:00",
+   "ageDays": 2.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c183",
+   "title": "为什么关税真不会让美国制造业回归",
+   "source": "Vox",
+   "time": "2026-12-04T21:20:09+00:00",
+   "ageDays": 2.47,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c184",
+   "title": "科幻灵感书籍探讨失控AI",
+   "source": "Foreign Policy",
+   "time": "2026-12-04T20:21:34+00:00",
+   "ageDays": 2.51,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c185",
+   "title": "印度转向欧洲的悖论",
+   "source": "Foreign Policy",
+   "time": "2026-12-04T20:00:49+00:00",
+   "ageDays": 2.53,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c186",
+   "title": "特朗普政府削减NASA关键中心损害太空科学与安全",
+   "source": "Scientific American 科学美国人",
+   "time": "2026-12-04T18:00:00+00:00",
+   "ageDays": 2.61,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c187",
+   "title": "构建更智能、更高效的自主移动机器人，集成AI计算与软件",
+   "source": "EE Times",
+   "time": "2026-12-04T15:00:00+00:00",
+   "ageDays": 2.73,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c188",
+   "title": "向着取消scatterlist步骤迈进",
+   "source": "LWN.net",
+   "time": "2026-12-04T14:51:46+00:00",
+   "ageDays": 2.74,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c189",
+   "title": "美国制造业活动十一月继续扩张",
+   "source": "EE Times",
+   "time": "2026-12-04T14:26:55+00:00",
+   "ageDays": 2.76,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c190",
+   "title": "周五发布安全更新",
+   "source": "LWN.net",
+   "time": "2026-12-04T14:15:12+00:00",
+   "ageDays": 2.77,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c191",
+   "title": "Anthropic的Claude仍中招旧式越狱漏洞",
+   "source": "IEEE Spectrum",
+   "time": "2026-12-04T14:00:01+00:00",
+   "ageDays": 2.78,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c192",
+   "title": "Omoda-Jaeco 锁定 VW 双品牌销量破十万",
+   "source": "Autocar",
+   "time": "2026-12-04T14:00:00+00:00",
+   "ageDays": 2.78,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c193",
+   "title": "横河电机将生产调度程序开发商Flexier纳入子公司",
+   "source": "MONOist",
+   "time": "2026-12-04T07:00:00+00:00",
+   "ageDays": 3.07,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c194",
+   "title": "Astemo 子公司与印度公司合作提高 SDV 软件开发生产力",
+   "source": "MONOist",
+   "time": "2026-12-04T06:30:00+00:00",
+   "ageDays": 3.09,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c195",
+   "title": "NixOS 26.11 released",
+   "source": "LWN.net",
+   "time": "2026-12-03T23:50:04+00:00",
+   "ageDays": 3.37,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c196",
+   "title": "在战场上寻找人工智能的伦理准则",
+   "source": "The Economist 经济学人",
+   "time": "2026-12-03T10:09:55+00:00",
+   "ageDays": 3.94,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c197",
+   "title": "中国担心在美国政治博弈中被卷入",
+   "source": "The Economist 经济学人",
+   "time": "2026-12-01T19:56:34+00:00",
+   "ageDays": 5.53,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c198",
+   "title": "战情室通讯：历史上最好的军队",
+   "source": "The Economist 经济学人",
+   "time": "2026-11-27T18:05:16+00:00",
+   "ageDays": 9.61,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c199",
+   "title": "Masters崩盘令人难忘：改变罗里·麦克罗伊职业生涯的一幕",
+   "source": "CNN",
+   "time": "2024-04-09T15:25:18+00:00",
+   "ageDays": 971.72,
+   "level": "过期",
+   "region": "欧美"
+  },
+  {
+   "id": "c200",
+   "title": "科学家在日本海域拍摄到有记录以来最深的海底鱼类",
+   "source": "CNN",
+   "time": "2023-04-18T15:32:03+00:00",
+   "ageDays": 1328.71,
+   "level": "过期",
+   "region": "欧美"
+  },
+  {
+   "id": "c201",
+   "title": "观看世界上最深的鱼类",
+   "source": "CNN",
+   "time": "2023-04-12T09:01:12+00:00",
+   "ageDays": 1334.98,
+   "level": "过期",
+   "region": "欧美"
+  },
+  {
+   "id": "c202",
+   "title": "康佳特推出针对工业边缘人工智能的Pico-ITX服务器模块",
+   "source": "Embedded.com",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c203",
+   "title": "卡德梅推出设备端语音AI平台物理AI",
+   "source": "Embedded.com",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c204",
+   "title": "RISC-V 进军汽车虚拟开发，为可靠性设计电子设备并保障边缘AI安全：嵌入式周见解",
+   "source": "Embedded.com",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c205",
+   "title": "卢igi·曼吉奥内的律师要求判处25年最高刑期",
+   "source": "BBC News",
+   "time": "2026-12-05T20:46:13.775000+00:00",
+   "ageDays": 1.49,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c206",
+   "title": "黎巴嫩真主党宣布发起政治运动捍卫自身存在",
+   "source": "BBC News",
+   "time": "2026-12-05T18:55:01.833000+00:00",
+   "ageDays": 1.57,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c207",
+   "title": "我们城市的空气如此有毒，限制三岁孩子的户外时间",
+   "source": "BBC News",
+   "time": "2026-12-05T00:11:33.357000+00:00",
+   "ageDays": 2.35,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c208",
+   "title": "英伟达CEO在国会私下会晤中回答公司业务活动问题不力令议员不满",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c209",
+   "title": "英伟达太大而不倒？科技行业不会等答案",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c210",
+   "title": "与总统结盟的公司获得了与国会斗争的新武器",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c211",
+   "title": "为什么有些人接种疫苗后会发烧",
+   "source": "Time 时代周刊",
+   "time": "2026-11-30T14:59:33.515000+00:00",
+   "ageDays": 6.73,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c212",
+   "title": "杂货价格上涨与焦虑相关",
+   "source": "Time 时代周刊",
+   "time": "2026-11-30T18:05:24.883000+00:00",
+   "ageDays": 6.61,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c213",
+   "title": "2026年度最佳电影Top 10",
+   "source": "Time 时代周刊",
+   "time": "2026-12-03T15:00:05+00:00",
+   "ageDays": 3.73,
+   "level": "稍旧",
+   "region": "欧美"
+  },
+  {
+   "id": "c214",
+   "title": "法国减少向俄罗斯公民发放旅游签证数量",
+   "source": "新华网",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c215",
+   "title": "尼日利亚中部暴力冲突已致超60人死亡",
+   "source": "新华网",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c216",
+   "title": "苏丹政府回应国际组织遭袭事件",
+   "source": "新华网",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c217",
+   "title": "即使没有血缘关系 东京都议员通过特别收养方式迎接女儿",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-03",
+   "ageDays": 4.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c218",
+   "title": "宫崎县知事选举现职者与东国原英夫再度对决",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c219",
+   "title": "在日韩国人住宿遭拒后和解 地方法院裁定善意亦属歧视",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c220",
+   "title": "习近平会见澳大利亚总理阿尔巴尼斯",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c221",
+   "title": "习近平会见新加坡总理黄循财",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c222",
+   "title": "习近平会见泰国总理阿努廷",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c223",
+   "title": "日本一半结肠癌与特定肠道细菌毒素有关！",
+   "source": "読売新聞 Yomiuri",
+   "time": "2026-12-04T05:00:00+09:00",
+   "ageDays": 3.53,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c224",
+   "title": "本土仓储会员店fudi走出北京开店",
+   "source": "界面新闻",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c225",
+   "title": "国产造雪炮迎来冰雪季强劲商机",
+   "source": "界面新闻",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c226",
+   "title": "AI吓跌了比特币，却让量子概念股先涨了一轮",
+   "source": "界面新闻",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c227",
+   "title": "拉美需提升工业化能力而非单纯选边站",
+   "source": "观察者网",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c228",
+   "title": "防卫省未为噪音区域变更举行居民说明会 石川县小松基地周边居民担忧加剧",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-06T05:10:00+09:00",
+   "ageDays": 1.52,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c229",
+   "title": "冤罪主题电影《Uso ga Honto Honto Ga Uso Ni》上映 袴田英子出席活动",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-05T22:20:00+09:00",
+   "ageDays": 1.8,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c230",
+   "title": "名古屋市东区6日处理未爆弹药，东山线和樱通线部分停运",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-04T18:45:26+09:00",
+   "ageDays": 2.95,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c231",
+   "title": "安保相关费用扩大至12领域 包括能源等",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-05T22:00:00+09:00",
+   "ageDays": 1.82,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c232",
+   "title": "电视新闻为何有偏见",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-06T08:00:00+09:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c233",
+   "title": "你最近有什么样的‘感受’？舞蹈和校对之间惊人的相似之处",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-06T08:00:00+09:00",
+   "ageDays": 1.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c234",
+   "title": "二股东冻结股份法拍完成 百傲化学封跌停",
+   "source": "财新网",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c235",
+   "title": "GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic暂停新模型训练至少六周",
+   "source": "财新网",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c236",
+   "title": "内幕交易、“老鼠仓”怎么罚？证监会细化处罚规则",
+   "source": "财新网",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c237",
+   "title": "民團揭九合一選戰境外資訊操作 AI政治短影音引關注",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-04T15:20:00+08:00",
+   "ageDays": 3.05,
+   "level": "稍旧",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c238",
+   "title": "特别诈骗公关大赛‘首先是怀疑’佐贺县立高中等10件作品获奖",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-05T15:30:00+09:00",
+   "ageDays": 2.09,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c239",
+   "title": "明治维新的藤田“拒绝同时审议，不可信任”，玉木向国民民主党反驳",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-05T16:34:36+09:00",
+   "ageDays": 2.04,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c240",
+   "title": "禁止核武器条约首次审议大会闭幕 通过政治宣言",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-05T17:35:49+09:00",
+   "ageDays": 2.0,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c241",
+   "title": "Subaru 连续三年位居 Consumer Reports 品牌报告卡榜首",
+   "source": "Automotive News",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c242",
+   "title": "查理·吉尔克里斯特谈关税与贸易等话题",
+   "source": "Automotive News",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c243",
+   "title": "丰田RAV4短缺可能于2027年结束 执行董事称计划大幅增产",
+   "source": "Automotive News",
+   "time": null,
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c244",
+   "title": "Intel与AMD共享AI模型优化处理推理，警惕Arm阵营",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-04T05:00:00+09:00",
+   "ageDays": 3.53,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c245",
+   "title": "国税厅新核心系统KSK2导致退税和申报表发送延迟",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-04T05:00:00+09:00",
+   "ageDays": 3.53,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c246",
+   "title": "NTT数据使用AI将COBOL重建为Java强调保持变量状态",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-03T05:00:00+09:00",
+   "ageDays": 4.53,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c247",
+   "title": "埃森科特告知以色列总统已准备好组阁并将继续谈判",
+   "source": "BBC News",
+   "time": "2026-12-06T19:23:05.759000+00:00",
+   "ageDays": 0.55,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c248",
+   "title": "舒默不会在2028年寻求连任参议员",
+   "source": "BBC News",
+   "time": "2026-12-06T12:50:20.339000+00:00",
+   "ageDays": 0.82,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c249",
+   "title": "伊朗允许女性骑摩托车但须戴头巾",
+   "source": "BBC News",
+   "time": "2026-12-06T16:45:42.492000+00:00",
+   "ageDays": 0.66,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c250",
+   "title": "AI助手管理生活让我感觉像禅宗大师",
+   "source": "BBC News",
+   "time": "2026-12-06T00:28:18.274000+00:00",
+   "ageDays": 1.34,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c251",
+   "title": "纽约人举行游行纪念遇袭身亡的华裔厨师菜钢杰",
+   "source": "BBC News",
+   "time": "2026-12-06T16:45:33.070000+00:00",
+   "ageDays": 0.66,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c252",
+   "title": "冲浪者在澳大利亚东部遇鲨鱼袭击身亡",
+   "source": "BBC News",
+   "time": "2026-12-06T01:45:06.694000+00:00",
+   "ageDays": 1.29,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c253",
+   "title": "勒庞加入梅洛尼右翼节日",
+   "source": "BBC News",
+   "time": "2026-12-06T17:18:09.476000+00:00",
+   "ageDays": 0.64,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c254",
+   "title": "尼日利亚 Plateau 地区袭击致多人死亡",
+   "source": "BBC News",
+   "time": "2026-12-06T17:18:08.106000+00:00",
+   "ageDays": 0.64,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c255",
+   "title": "八人在巴基斯坦矿山遇袭身亡，三人是外国人",
+   "source": "BBC News",
+   "time": "2026-12-05T07:13:38.940000+00:00",
+   "ageDays": 2.06,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c256",
+   "title": "凯文·戈德利：10cc歌手及音乐视频先驱81岁去世",
+   "source": "BBC News",
+   "time": "2026-12-06T21:45:56.401000+00:00",
+   "ageDays": 0.45,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c257",
+   "title": "特朗普政府官员计划动用3亿美元TikTok和解金支付总统拱门费用",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c258",
+   "title": "舒默离职对民主党未来意味着什么",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c259",
+   "title": "舒默不会寻求连任：‘这是传递接力棒的地方",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c260",
+   "title": "奥卡西奥-科尔特斯或成为参议员继任者",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c261",
+   "title": "共和党内关于 Vance 的民粹主义言论争议不断",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c262",
+   "title": "乔恩·奥索夫就2028年选举向民主党提建议",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c263",
+   "title": "提前申请对社保支票有何影响？",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c264",
+   "title": "北极熊三胞胎在丹麦野生动物园诞生",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c265",
+   "title": "美国海军上将称对中国太空武器试验感到惊讶",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c266",
+   "title": "伊朗解除女性骑摩托车的法律限制",
+   "source": "The Washington Post 华盛顿邮报",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c267",
+   "title": "以色列反对派同意组建驱逐内塔尼亚胡的政府",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c268",
+   "title": "詹景翰的事件现在给英伟达带来了会计噩梦",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c269",
+   "title": "CIA 负责人称 俄罗斯总统目前无意在乌克兰寻求和平 虽然特朗普抱有希望",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c270",
+   "title": "美国称误击导致F-16战机在霍尔木兹海峡附近坠毁",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c271",
+   "title": "社保税额上限成民主党关注焦点",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c272",
+   "title": "最高法院审理特朗普最严厉的遣返手段之一",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c273",
+   "title": "舒默不会在2028年寻求连任，已确保多数党领袖职位",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c274",
+   "title": "舒默 successor 战争五民主党人值得关注",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c275",
+   "title": "股票交易所将全天开放，交易者计划等到早上",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c276",
+   "title": "市场首选风向标有误且股市仍估值过高",
+   "source": "Wall Street Journal 华尔街日报",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c277",
+   "title": "舒默将于2028年退休 在国会任职近五十年",
+   "source": "Time 时代周刊",
+   "time": "2026-12-06T14:12:06+00:00",
+   "ageDays": 0.77,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c278",
+   "title": "德黑兰运动会：哈梅内伊与雷扎伊重塑伊朗权力格局",
+   "source": "Time 时代周刊",
+   "time": "2026-12-05T11:00:00+00:00",
+   "ageDays": 1.9,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c279",
+   "title": "艾森科特称已组阁 将举行投票驱逐内塔尼亚胡",
+   "source": "Time 时代周刊",
+   "time": "2026-12-06T20:44:31+00:00",
+   "ageDays": 0.49,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c280",
+   "title": "美国购枪人数增加但枪击事件减少",
+   "source": "Time 时代周刊",
+   "time": "2026-12-05T09:00:04+00:00",
+   "ageDays": 1.98,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c281",
+   "title": "黎巴嫩军队面临挑战 联合国维和部队即将撤离",
+   "source": "Time 时代周刊",
+   "time": "2026-12-06T13:00:05.106000+00:00",
+   "ageDays": 0.82,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c282",
+   "title": "特朗普任命迈克尔·瓦茨为下一任白宫新闻秘书",
+   "source": "Time 时代周刊",
+   "time": "2026-12-05T13:00:54+00:00",
+   "ageDays": 1.82,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c283",
+   "title": "2028年共和党总统竞选主要候选人",
+   "source": "Time 时代周刊",
+   "time": "2026-12-04T12:00:08+00:00",
+   "ageDays": 2.86,
+   "level": "新鲜",
+   "region": "欧美"
+  },
+  {
+   "id": "c284",
+   "title": "美军称坠毁F-16系遭美军飞机误击",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c285",
+   "title": "摩洛哥客车倾覆事故致10死",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c286",
+   "title": "也门胡塞武装称袭击沙特利雅得地标性建筑",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c287",
+   "title": "美军证实F-16飞行员因友机误瞄准紧急弹射",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c288",
+   "title": "艾森科特宣布成功组建以色列政府并将提交议会批准",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c289",
+   "title": "冈比亚总统巴罗赢得第三个任期",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c290",
+   "title": "伊朗称在霍尔木兹海峡截获美军无人机",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c291",
+   "title": "普京：统俄党应坚持务实发展道路",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c292",
+   "title": "沙特民防总局：利雅得一办公楼遭胡塞武装无人机袭击",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c293",
+   "title": "中国队三金收官 短池世锦赛32次创世界纪录",
+   "source": "新华网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c294",
+   "title": "50岁父亲意外得女却感到不安与混乱",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c295",
+   "title": "AI新时代 AI上司可能被解雇？强化管理或致乌托邦",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c296",
+   "title": "元外交官讲述原爆遗址申遗背后的故事",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-03",
+   "ageDays": 4.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c297",
+   "title": "冒名顶替 子女出生 诊所起诉父亲",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c298",
+   "title": "以色列达成联合政府协议 新政府面临信任投票 12月7日 6:52",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-02",
+   "ageDays": 5.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c299",
+   "title": "误以为是免费素材…44个自治体无授权使用总计超1800万",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c300",
+   "title": "家中的衣橱里藏着8兆円的‘国产资源",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-12-04",
+   "ageDays": 3.36,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c301",
+   "title": "别居妻子用第三方精子进行不孕治疗并产子 元夫起诉医院",
+   "source": "毎日新聞 Mainichi",
+   "time": "2026-06-03",
+   "ageDays": 187.36,
+   "level": "过期",
+   "region": "日本"
+  },
+  {
+   "id": "c302",
+   "title": "钟声：扛起大国责任，共同为世界和平托底",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c303",
+   "title": "习近平主持中俄美元首会晤",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c304",
+   "title": "习近平提出大国相处四点建议",
+   "source": "人民网",
+   "time": "2026-11-19",
+   "ageDays": 18.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c305",
+   "title": "中俄美元首首次会晤：历史性的一页",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c306",
+   "title": "中俄美元首和平宣言",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c307",
+   "title": "习近平会见印度尼西亚总统普拉博沃",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c308",
+   "title": "习近平会见马来西亚总理安瓦尔",
+   "source": "人民网",
+   "time": "2026-11-20",
+   "ageDays": 17.36,
+   "level": "过期",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c309",
+   "title": "美国股市23小时交易，上午11点开始，更贴近日本个人投资者",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T07:18:19+09:00",
+   "ageDays": 0.43,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c310",
+   "title": "SBI证券和楽天证券首日暂缓应对",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c311",
+   "title": "社论：东京市场勿在资金争夺中落败",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-06T19:05:00+09:00",
+   "ageDays": 0.94,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c312",
+   "title": "寻找盈利的米业公司",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-11-26T15:00:00+09:00",
+   "ageDays": 11.11,
+   "level": "稍旧",
+   "region": "日本"
+  },
+  {
+   "id": "c313",
+   "title": "伯克希尔巨舰面临拆解压力 沃伦·巴菲特哲学能否延续？",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c314",
+   "title": "中学生入学考试报名人数再创新高 校名含‘国际’增加两成",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T02:00:00+09:00",
+   "ageDays": 0.65,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c315",
+   "title": "以色列反对党达成新政府成立共识 内塔尼亚胡或将下台",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T05:29:33+09:00",
+   "ageDays": 0.51,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c316",
+   "title": "世界防务企业2025年销售额创新高 日本首位为三菱重工第28位",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T08:00:00+09:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c317",
+   "title": "企业法律顾问排名，太田洋氏位居榜首，对抗 activist 投资者",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T02:00:00+09:00",
+   "ageDays": 0.65,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c318",
+   "title": "信用保险、银行合同6年增3倍 融资风险转移应对大额需求",
+   "source": "日本経済新聞 Nikkei",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c319",
+   "title": "伊丽莎白雅顿宣传涉嫌违规被罚两万",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c320",
+   "title": "上海光博士医美被投诉进口水光针调包成国产",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c321",
+   "title": "以色列高定婚纱店在外滩开业后疑似跑路，顾客维权困难",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c322",
+   "title": "万吨大驱183舰正式命名为‘珠海舰",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c323",
+   "title": "国务院安委会决定督办福建宁德福鼎段吉坑隧道车辆着火事故",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c324",
+   "title": "公安部原党委委员、副部长孟庆丰接受审查调查",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c325",
+   "title": "伊朗称击落美军F-16战机",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c326",
+   "title": "首批股债恒定比例基金发行：15家中小公募试水，低波动稳健策略成主流",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c327",
+   "title": "欢迎进入红果时代",
+   "source": "界面新闻",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c328",
+   "title": "理政纪丨人民文艺为人民",
+   "source": "观察者网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c329",
+   "title": "时习之丨弘扬奉献、友爱、互助、进步的志愿精神",
+   "source": "观察者网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c330",
+   "title": "总书记对文艺工作者提出希望",
+   "source": "观察者网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c331",
+   "title": "台积电赴美六年为美国就业梦努力",
+   "source": "观察者网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c332",
+   "title": "一周军评：珠海航展里的下一代空中力量",
+   "source": "观察者网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c333",
+   "title": "中国商品全球热销为何不等于‘读懂中国",
+   "source": "观察者网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c334",
+   "title": "深圳时刻：从中俄美峰会说起",
+   "source": "观察者网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c335",
+   "title": "为什么砸了那么多钱，AI却只给1/3企业挣到钱？",
+   "source": "观察者网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c336",
+   "title": "中亚五国为何拉拢阿塞拜疆",
+   "source": "观察者网",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c337",
+   "title": "爱知发生震度5强地震 做好准备再检查",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-11-08T05:04:04+09:00",
+   "ageDays": 29.52,
+   "level": "过期",
+   "region": "日本"
+  },
+  {
+   "id": "c338",
+   "title": "名古屋市因防洪停止排水",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-07T05:10:00+09:00",
+   "ageDays": 0.52,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c339",
+   "title": "查看浸水地图：9月名古屋暴雨与东海南部暴雨数据对比",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-07T05:10:00+09:00",
+   "ageDays": 0.52,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c340",
+   "title": "墓地管理者难以确定「墓地整理」进展艰难 超过300万处墓地需要手续协助",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-07T05:10:00+09:00",
+   "ageDays": 0.52,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c341",
+   "title": "四日市港定期航线暂停三条",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-06T19:31:35+09:00",
+   "ageDays": 0.92,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c342",
+   "title": "遗体专用CT引入以查明死因",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-06T18:34:55+09:00",
+   "ageDays": 0.96,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c343",
+   "title": "新穂高ロープウェイ「しらかば平駅」周辺がリニューアル 北アルプスの山並み望む足湯などオープン",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-06T19:00:55+09:00",
+   "ageDays": 0.94,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c344",
+   "title": "名古屋东区未爆弹清除完毕 地铁东山线和樱通线停运区段恢复运营",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-06T13:31:55+09:00",
+   "ageDays": 1.17,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c345",
+   "title": "雨中7800人奔跑 伊势参拜马拉松第二日",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-06T20:12:36+09:00",
+   "ageDays": 0.89,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c346",
+   "title": "描绘石川移居女性争取市议员奋斗的电影",
+   "source": "中日新聞 Chunichi",
+   "time": "2026-12-06T22:24:15+09:00",
+   "ageDays": 0.8,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c347",
+   "title": "F16战机坠落系美军误射 美方称误瞄准、飞行员紧急逃生平安",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-07T07:18:20+09:00",
+   "ageDays": 0.43,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c348",
+   "title": "考古学者历经百年终使遗产获认定",
+   "source": "産経新聞 Sankei",
+   "time": "2026-08-15T13:00:00+09:00",
+   "ageDays": 114.19,
+   "level": "过期",
+   "region": "日本"
+  },
+  {
+   "id": "c349",
+   "title": "政府掌握疑似外国操控账号 高市首相称影响选举",
+   "source": "産経新聞 Sankei",
+   "time": "2026-03-18T16:05:58+09:00",
+   "ageDays": 264.06,
+   "level": "过期",
+   "region": "日本"
+  },
+  {
+   "id": "c350",
+   "title": "众院选举后国会议员席位分配大变 北海道选区结果揭晓",
+   "source": "産経新聞 Sankei",
+   "time": "2026-03-04T11:01:58+09:00",
+   "ageDays": 278.27,
+   "level": "过期",
+   "region": "日本"
+  },
+  {
+   "id": "c351",
+   "title": "立正佼成会在众院选举中推荐中道候选人103人，公明党合流影响？",
+   "source": "産経新聞 Sankei",
+   "time": "2026-03-03T12:01:29+09:00",
+   "ageDays": 279.23,
+   "level": "过期",
+   "region": "日本"
+  },
+  {
+   "id": "c352",
+   "title": "台湾统一选举民进党票数倍增国民党减少",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-07T08:00:00+09:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c353",
+   "title": "相続土地不断增加 国家接收2049件面临财用难题",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-07T07:00:00+09:00",
+   "ageDays": 0.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c354",
+   "title": "日本埼玉县熊高与熊女共学化反对",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-07T05:00:01+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c355",
+   "title": "真水”的防衛費增加引担忧 財務省傾斜路線",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-07T01:00:00+09:00",
+   "ageDays": 0.69,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c356",
+   "title": "小泉進次郎防衛相就妻子滝川クリステル事故发表道歉声明",
+   "source": "産経新聞 Sankei",
+   "time": "2026-12-06T22:51:42+09:00",
+   "ageDays": 0.78,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c357",
+   "title": "反腐记｜沈晓明落马 孟庆丰被查",
+   "source": "财新网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c358",
+   "title": "国务院安委会挂牌督办沈海高速福鼎段隧道着火事故查处",
+   "source": "财新网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c359",
+   "title": "对话名医｜李峻岭：如何延长肺癌病人的生存期",
+   "source": "财新网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c360",
+   "title": "每八名青年就有一个‘尼特族’ 英国酝酿就业支持新政",
+   "source": "财新网",
+   "time": "2026-12-07",
+   "ageDays": 0.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c361",
+   "title": "德银熊奕：2027年中国增长动能将重回内需 财政政策成为关键",
+   "source": "财新网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c362",
+   "title": "广汽集团拟出售非主业资产",
+   "source": "财新网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c363",
+   "title": "曾长期负责打击经济犯罪 69岁公安部原副部长孟庆丰落马",
+   "source": "财新网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c364",
+   "title": "金价一周内两度转向 菜百金条柜台前有人蹲守",
+   "source": "财新网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c365",
+   "title": "北京升级暴雪黄色预警 大部地区降雪量达6毫米以上",
+   "source": "财新网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c366",
+   "title": "消防专家谈宁德隧道火灾：大巴车驾驶员售票员应担责",
+   "source": "财新网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c367",
+   "title": "何欣純邀請參加台中市政就職典禮",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-06T15:49:00+08:00",
+   "ageDays": 1.03,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c368",
+   "title": "民進黨指中國介入選舉3大階段",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-06T14:38:00+08:00",
+   "ageDays": 1.08,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c369",
+   "title": "雲林縣長選舉驗票12月7日展開",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-06T14:23:00+08:00",
+   "ageDays": 1.09,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c370",
+   "title": "沈伯洋競總最後開放日 小水滴一早湧入排領文宣品",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-06T11:08:00+08:00",
+   "ageDays": 1.23,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c371",
+   "title": "有效票袋掉新北市街頭",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-06T10:08:00+08:00",
+   "ageDays": 1.27,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c372",
+   "title": "新北林口發現北市里長選舉票袋",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-05T20:34:00+08:00",
+   "ageDays": 1.84,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c373",
+   "title": "傳盧秀燕在北中設辦公室 藍委籲黨內太陽及早表態勿失先機",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-05T20:05:00+08:00",
+   "ageDays": 1.86,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c374",
+   "title": "婦團肯定女性議員當選比例首破四成 盼縮小城鄉差距",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-05T17:06:00+08:00",
+   "ageDays": 1.98,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c375",
+   "title": "美股延长交易今上路 对台股、台湾投资人影响如何？",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-07T07:15:00+08:00",
+   "ageDays": 0.39,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c376",
+   "title": "F-16墜荷莫茲海峽附近",
+   "source": "中央通讯社 CNA",
+   "time": "2026-12-07T06:57:00+08:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "台湾地区"
+  },
+  {
+   "id": "c377",
+   "title": "茨城县警车辆与铁路设施发生碰撞事故，车辆受损导致JR水户线延误。",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-07T07:50:00+09:00",
+   "ageDays": 0.41,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c378",
+   "title": "鸿海与三菱扶桑将联合开发EV巴士2027年公开",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-07T07:00:00+09:00",
+   "ageDays": 0.44,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c379",
+   "title": "年轻人离乡原因或因职业种类差异，东京求人达3.7万",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-07T06:00:00+09:00",
+   "ageDays": 0.48,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c380",
+   "title": "美国股市‘23小时交易’启动 日本交易时段也可买卖",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-07T06:00:00+09:00",
+   "ageDays": 0.48,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c381",
+   "title": "双子座流星雨将于14日达到峰值，今年观测条件极佳，每小时或可见60余个流星",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c382",
+   "title": "台湾山区发现遗体或为日本人",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-07T00:19:57+09:00",
+   "ageDays": 0.72,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c383",
+   "title": "硤合憲三捐赠三件物品给诺贝尔博物馆 在椅子上签名",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-06T23:40:44+09:00",
+   "ageDays": 0.75,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c384",
+   "title": "宽永巡幸400年在京再现",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-06T18:42:34+09:00",
+   "ageDays": 0.95,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c385",
+   "title": "天声人語幕后、认真搜寻外星人 朝日新闻公开录制交流",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-06T18:10:00+09:00",
+   "ageDays": 0.98,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c386",
+   "title": "JR中野站西侧新站舍及南北通路启用周边进行塔楼再开发",
+   "source": "朝日新聞 Asahi",
+   "time": "2026-12-06T18:00:00+09:00",
+   "ageDays": 0.98,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c387",
+   "title": "理政纪｜人民文艺为人民",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c388",
+   "title": "习近平与文艺工作者的故事",
+   "source": "央视网",
+   "time": "2026-12-05",
+   "ageDays": 2.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c389",
+   "title": "扎根生活沃土 谱写时代华章",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c390",
+   "title": "担负起新的文化使命 谱写文艺事业繁荣发展新篇章",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c391",
+   "title": "人民领袖｜那年冬天，总书记送了他一件棉大衣",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c392",
+   "title": "担负起新的文化使命 谱写文艺事业繁荣发展新篇章",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c393",
+   "title": "2026年中国经济回望｜服务业扩能提质 拓展经济增长新空间",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c394",
+   "title": "我国海上风电装机容量突破5000万千瓦 向深远海迈进按下“加速键",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c395",
+   "title": "第十六届中国航展展出装备超3000件 精彩看点抢先看",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c396",
+   "title": "建设‘黄金大外环’ 激活经济新走廊",
+   "source": "央视网",
+   "time": "2026-12-06",
+   "ageDays": 1.36,
+   "level": "新鲜",
+   "region": "中国大陆"
+  },
+  {
+   "id": "c397",
+   "title": "新加坡阿曼互派常驻大使",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T18:00:00+08:00",
+   "ageDays": 0.94,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c398",
+   "title": "新加坡个人可支配收入增长加快",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T21:39:00+08:00",
+   "ageDays": 0.79,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c399",
+   "title": "艾森科特宣布组阁成功 内坦亚胡长期执政或告终",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-07T06:58:44+08:00",
+   "ageDays": 0.4,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c400",
+   "title": "私召车接送点迁移 新山中央车站路段严重塞车",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T19:41:27+08:00",
+   "ageDays": 0.87,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c401",
+   "title": "新加坡与阿曼深化经贸合作",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T22:46:43+08:00",
+   "ageDays": 0.74,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c402",
+   "title": "美司法部调查英伟达 称未发现黄仁勋犯罪",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T23:20:55+08:00",
+   "ageDays": 0.72,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c403",
+   "title": "陈振声访美国会晤赫格塞斯 重申新美防务关系",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T17:01:36+08:00",
+   "ageDays": 0.98,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c404",
+   "title": "新加坡学者何小刚获首届全球气候研究奖 诺奖得主也入围",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T22:18:44+08:00",
+   "ageDays": 0.76,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c405",
+   "title": "韩候任部长韩俊镐因言论道歉 任命或受影响",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T19:33:25+08:00",
+   "ageDays": 0.88,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c406",
+   "title": "中国年轻人提出抽象理论 大水理论与薄肌理论百家争鸣",
+   "source": "联合早报（新加坡）",
+   "time": "2026-12-06T19:00:56+08:00",
+   "ageDays": 0.9,
+   "level": "新鲜",
+   "region": "其他华语"
+  },
+  {
+   "id": "c407",
+   "title": "本田任命资深开发经理三上诚司为下一任CEO",
+   "source": "Automotive News",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c408",
+   "title": "奥迪美国负责人试图安抚经销商情绪因可能退出美国市场报道",
+   "source": "Automotive News",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c409",
+   "title": "美国众议院将就对中国汽车禁令投票，梅赛德斯-奔驰和沃尔沃获豁免",
+   "source": "Automotive News",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c410",
+   "title": "尼桑CEO伊万·埃斯皮诺萨自评公司复兴为7分",
+   "source": "Automotive News",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c411",
+   "title": "周末驱动：美国众议院将就禁售中国产汽车投票；Stellantis与Unifor重启谈判",
+   "source": "Automotive News",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c412",
+   "title": "尼桑CEO预览二月计划 特斯拉扩大Cybercab销售",
+   "source": "Automotive News",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c413",
+   "title": "美国2026年Top 150汽车经销商集团榜单发布",
+   "source": "Automotive News",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "欧美"
+  },
+  {
+   "id": "c414",
+   "title": "日经科技是什么？",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "",
+   "ageDays": null,
+   "level": "未知",
+   "region": "日本"
+  },
+  {
+   "id": "c415",
+   "title": "日本工作机械拒斥中国公司秘诀是‘傻瓜式资本主义",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c416",
+   "title": "日本生命投入830亿日元推进营业数字化转型",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c417",
+   "title": "巨大土石流袭击发电站和城镇",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c418",
+   "title": "无法确定位置的网络图、赋予元素位置意义",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c419",
+   "title": "托尼假说’真伪，探讨最适合物理AI的机器人手部",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c420",
+   "title": "北京汽车2027年实车检验全固态电池‘极光’负极采用硅系",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c421",
+   "title": "ReFa的MTG迁址至热田神宫附近并公开新内观",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c422",
+   "title": "DX比业务改革更难，如何说服IT部门成员外派",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  },
+  {
+   "id": "c423",
+   "title": "佳能24年后重返半导体ArF光刻机市场",
+   "source": "日経クロステック Nikkei XTech",
+   "time": "2026-12-07T05:00:00+09:00",
+   "ageDays": 0.53,
+   "level": "新鲜",
+   "region": "日本"
+  }
+ ]
+}

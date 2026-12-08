@@ -1,0 +1,138 @@
+/* 折叠页：密度最高的读法 —— 一行一条标题，展开后才给摘要 */
+.cp-page { padding-bottom: 120rpx; }
+
+.cp-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18rpx 0;
+  border-top: var(--rule);
+  border-bottom: var(--hairline);
+}
+
+.cp-tools-n {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}
+
+.cp-tools-btn {
+  padding: 10rpx 20rpx;
+  font-size: 22rpx;
+  color: var(--accent);
+  border: 1rpx solid var(--accent);
+  border-radius: var(--radius-sm);
+}
+
+.cp-tools-btn:active { background: var(--accent-soft); }
+
+.cp-row {
+  padding: 20rpx 0 18rpx;
+  border-bottom: var(--hairline);
+}
+
+.cp-row:active { background: rgba(0, 0, 0, .02); }
+
+.cp-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 14rpx;
+}
+
+.cp-no {
+  flex: none;
+  width: 44rpx;
+  font-family: var(--serif);
+  font-size: 21rpx;
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+  padding-top: 4rpx;
+}
+
+.cp-tt {
+  flex: 1;
+  min-width: 0;
+  font-size: 27rpx;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.cp-mark {
+  flex: none;
+  width: 0;
+  height: 0;
+  margin-top: 12rpx;
+  border-left: 9rpx solid var(--ink-3);
+  border-top: 6rpx solid transparent;
+  border-bottom: 6rpx solid transparent;
+  transition: transform .18s;
+}
+
+.cp-mark.up {
+  transform: rotate(90deg);
+  border-left-color: var(--accent);
+}
+
+.cp-meta {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  margin: 8rpx 0 0 58rpx;
+  font-size: 19rpx;
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+  flex-wrap: wrap;
+}
+
+.cp-src { color: var(--warm); font-weight: 600; }
+.cp-sep { color: var(--paper-line); }
+
+.cp-body {
+  margin: 16rpx 0 4rpx 58rpx;
+  padding-left: 18rpx;
+  border-left: 2rpx solid var(--accent-soft);
+}
+
+.cp-sum {
+  display: block;
+  font-size: 24rpx;
+  line-height: var(--lh-body);
+  color: var(--ink-2);
+}
+
+.cp-acts {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 16rpx;
+}
+
+.cp-act {
+  padding: 10rpx 20rpx;
+  font-size: 21rpx;
+  color: var(--accent);
+  border: 1rpx solid var(--paper-line);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+}
+
+.cp-act:active { background: var(--accent-soft); }
+
+.cp-more {
+  margin: 32rpx 0 8rpx;
+  padding: 22rpx;
+  text-align: center;
+  font-size: 23rpx;
+  color: var(--ink-2);
+  border: 1rpx solid var(--paper-line);
+  background: var(--card);
+}
+
+.cp-more:active { background: var(--paper); }
+
+.cp-end {
+  margin: 32rpx 0 8rpx;
+  text-align: center;
+  font-size: 20rpx;
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}

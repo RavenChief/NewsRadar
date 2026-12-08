@@ -1,0 +1,52 @@
+<view class="page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">STEP 03 · BACKGROUND</text>
+      <text class="intro-title">理脉络</text>
+      <text class="intro-desc">写作链不设时间上限地检索了历史报道，只保留能读到正文的材料。读完这 5 条的背景，选出 1 条写深度评论。</text>
+    </view>
+
+    <view class="steps">
+      <view class="step done"><text class="step-n">✓</text><text class="step-t">读概览</text></view>
+      <view class="step done"><text class="step-n">✓</text><text class="step-t">选 5 题</text></view>
+      <view class="step on"><text class="step-n">5</text><text class="step-t">理脉络</text></view>
+      <view class="step"><text class="step-n">1</text><text class="step-t">深评</text></view>
+    </view>
+
+    <view class="scope-note">{{coverage}}</view>
+
+    <view class="slist-card {{item.final ? 'on' : ''}}" wx:for="{{topics}}" wx:key="topicId"
+          data-id="{{item.topicId}}" bindtap="pick">
+      <view class="slist-top">
+        <text class="slist-no">{{item.no}}</text>
+        <text class="slist-flag">{{item.sourceCount}} 家报道 · {{item.eligibleCount}} 条有效背景</text>
+      </view>
+      <text class="slist-title">{{item.title}}</text>
+      <text class="slist-meta">候选题号 {{item.candidateNo}} · 点按选它写深评</text>
+
+      <view class="tl" wx:if="{{item.timeline.length}}">
+        <view class="tl-item" wx:for="{{item.timeline}}" wx:for-item="ev" wx:key="url">
+          <text class="tl-date">{{ev.date}}</text>
+          <text class="tl-src">{{ev.source}} · 背景资料</text>
+          <text class="tl-title">{{ev.title}}</text>
+          <text class="tl-excerpt">{{ev.excerpt}}</text>
+        </view>
+      </view>
+      <view class="no-tl" wx:else>未找到可用的历史正文，不编造脉络。</view>
+
+      <view class="pick-this {{item.final ? 'on' : ''}}">
+        <view class="pick-dot {{item.final ? 'on' : ''}}"></view>
+        <text>{{item.final ? '已选它写深评' : '选它写深评'}}</text>
+      </view>
+    </view>
+
+    <view class="footnote">脉络来自 NewsRadar 写作链 history 输出 · 不主动限制时间</view>
+  </view>
+
+  <view class="action-bar">
+    <view class="action-btn {{finalId ? '' : 'disabled'}}" bindtap="next">
+      {{finalId ? '读这一篇深度评论' : '请先在上方选 1 条'}}
+    </view>
+    <text class="action-hint">只为你选中的一条写作、审校，其余不凑数</text>
+  </view>
+</view>

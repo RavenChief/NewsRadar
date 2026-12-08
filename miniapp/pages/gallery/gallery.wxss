@@ -1,0 +1,154 @@
+/* 图文页：大图卡片流，图片按 3:2 裁切，压一层油墨标记 */
+.ga-page { padding-bottom: 120rpx; }
+
+.ga-scroll {
+  margin: 8rpx 0 28rpx;
+  white-space: nowrap;
+}
+
+.ga-chips {
+  display: inline-flex;
+  gap: 12rpx;
+  padding: 4rpx 0;
+}
+
+.ga-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8rpx;
+  padding: 12rpx 20rpx;
+  font-size: 23rpx;
+  line-height: 1;
+  color: var(--ink-2);
+  background: var(--card);
+  border: 1rpx solid var(--paper-line);
+  border-radius: var(--radius-sm);
+}
+
+.ga-chip.on {
+  color: var(--on-dark);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.ga-chip-n {
+  font-size: 19rpx;
+  color: var(--ink-3);
+}
+
+.ga-chip.on .ga-chip-n { color: var(--on-dark-sub); }
+
+.ga-card {
+  margin-bottom: 44rpx;
+  background: var(--card);
+  border: 1rpx solid var(--paper-line);
+}
+
+.ga-card:active { background: var(--paper); }
+
+.ga-figure {
+  position: relative;
+  width: 100%;
+  height: 400rpx;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.ga-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* 底部压一层极淡墨色，让白色序号在亮图上也能读 */
+.ga-figure::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 120rpx;
+  background: linear-gradient(to top, rgba(38, 43, 49, .38), rgba(38, 43, 49, 0));
+  pointer-events: none;
+}
+
+.ga-no {
+  position: absolute;
+  left: 20rpx;
+  bottom: 14rpx;
+  font-family: var(--serif);
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: 1rpx;
+  text-shadow: 0 2rpx 8rpx rgba(0, 0, 0, .35);
+}
+
+.ga-body { padding: 24rpx 24rpx 20rpx; }
+
+.ga-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10rpx;
+  font-size: 19rpx;
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}
+
+.ga-tag {
+  padding: 4rpx 10rpx;
+  font-size: 18rpx;
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.ga-src { color: var(--warm); font-weight: 600; }
+.ga-sep { color: var(--paper-line); }
+
+.ga-title {
+  display: block;
+  margin-top: 14rpx;
+  font-family: var(--serif);
+  font-size: 32rpx;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: var(--ls-title);
+  color: var(--ink);
+}
+
+.ga-sum {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: var(--lh-body);
+  color: var(--ink-2);
+}
+
+.ga-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18rpx;
+  padding-top: 14rpx;
+  border-top: var(--hairline);
+}
+
+.ga-heat {
+  font-size: 19rpx;
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}
+
+.ga-origin {
+  font-size: 20rpx;
+  color: var(--accent);
+  padding: 4rpx 0 4rpx 16rpx;
+}
+
+.ga-empty {
+  padding: 80rpx 0;
+  text-align: center;
+  font-size: 23rpx;
+  color: var(--ink-3);
+}

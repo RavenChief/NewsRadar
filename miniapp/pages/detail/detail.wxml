@@ -1,0 +1,71 @@
+<view class="page" wx:if="{{item}}">
+  <!-- 文章头部 -->
+  <view class="article-head">
+    <view class="article-kicker">
+      <text class="kicker-source">{{item.sources[0] || item.source}}</text>
+      <text class="kicker-dot" wx:if="{{item.multi}}">·</text>
+      <text class="kicker-multi" wx:if="{{item.multi}}">{{item.heat}} 家媒体报道</text>
+      <text class="kicker-dot" wx:if="{{item.freshLabel}}">·</text>
+      <text class="front-time" wx:if="{{item.freshLabel}}">{{item.freshLabel}}</text>
+    </view>
+    <text class="article-title">{{item.title}}</text>
+    <text class="article-en" wx:if="{{item.titleEn}}">{{item.titleEn}}</text>
+    <view class="article-tags" wx:if="{{item.category || item.keywords.length}}">
+      <text class="rtag hot" wx:if="{{item.category === '地缘政治与战争'}}">地缘政治</text>
+      <text class="rtag" wx:if="{{item.category && item.category !== '地缘政治与战争'}}">{{item.category}}</text>
+      <text class="rtag" wx:if="{{item.region}}">{{item.region}}</text>
+    </view>
+    <view class="article-rule"></view>
+  </view>
+
+  <view class="container">
+    <!-- 头图：取自源网页 og:image，非生成图；无图则整块省略 -->
+    <view class="art-figure" wx:if="{{item.image}}">
+      <image class="art-figure-img" src="{{item.image}}" mode="widthFix" lazy-load="true" />
+      <text class="art-figure-cap">图 / {{item.sources[0] || item.source}}</text>
+    </view>
+
+    <!-- 摘要（编辑部导语） -->
+    <view class="lede" wx:if="{{item.summary}}">
+      <text class="lede-quote">“</text>
+      <text class="lede-text">{{item.summary}}</text>
+    </view>
+
+    <!-- 关键词 -->
+    <view class="kw-tags" wx:if="{{item.keywords.length}}">
+      <text class="kw-tag" wx:for="{{item.keywords}}" wx:key="*this">{{item}}</text>
+    </view>
+
+    <view class="save-row" bindtap="toggleSave">
+      <view class="bm {{saved ? 'on' : ''}}"></view>
+      <text>{{saved ? '已加入收藏' : '收藏这条热点'}}</text>
+    </view>
+
+    <!-- 主行动：打开新闻源原文 -->
+    <view class="read-origin" wx:if="{{primaryUrl}}" bindtap="openPrimary">
+      <text class="read-origin-t">阅读原文</text>
+      <text class="read-origin-s">{{item.sources[0]}}</text>
+      <view class="arrow-glyph"></view>
+    </view>
+
+    <!-- 来源报道 -->
+    <view class="sec-label">
+      <text class="sec-label-t">来源报道</text>
+      <view class="sec-label-line"></view>
+      <text class="sec-label-n">{{links.length}} 条</text>
+    </view>
+    <view class="source-list">
+      <view class="source-card {{link.url ? '' : 'no-link'}}" wx:for="{{links}}" wx:for-item="link" wx:key="index"
+            data-url="{{link.url}}" bindtap="openSource">
+        <view class="source-top">
+          <text class="source-name">{{link.source}}</text>
+          <text class="source-copy" wx:if="{{link.url}}">打开原文<view class="arrow-glyph"></view></text>
+          <text class="source-copy" wx:else>暂无直链</text>
+        </view>
+        <text class="source-title" wx:if="{{link.title}}">{{link.title}}</text>
+      </view>
+    </view>
+
+    <view class="footnote">点按任意来源即复制原文链接 · NewsRadar</view>
+  </view>
+</view>

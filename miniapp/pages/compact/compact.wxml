@@ -1,0 +1,42 @@
+<view class="page cp-page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">HEADLINES ONLY</text>
+      <text class="intro-title">折叠</text>
+      <text class="intro-desc">全站 {{total}} 条只留标题：点一条就地展开摘要，再点收起。想直读全文就进详情。</text>
+    </view>
+
+    <view class="cp-tools">
+      <text class="cp-tools-n">已显示 {{shown}} / {{total}}</text>
+      <view class="cp-tools-btn" bindtap="toggleAll">{{allOpen ? '全部收起' : '全部展开'}}</view>
+    </view>
+
+    <view class="cp-list">
+      <view class="cp-row {{item.open ? 'open' : ''}}" wx:for="{{rows}}" wx:key="id"
+            data-id="{{item.id}}" bindtap="toggle">
+        <view class="cp-line">
+          <text class="cp-no">{{item.no}}</text>
+          <text class="cp-tt">{{item.title}}</text>
+          <view class="cp-mark {{item.open ? 'up' : ''}}"></view>
+        </view>
+        <view class="cp-meta">
+          <text class="cp-src">{{item.source}}</text>
+          <text class="cp-sep">|</text>
+          <text>{{item.region}}</text>
+          <text class="cp-sep" wx:if="{{item.freshLabel}}">|</text>
+          <text wx:if="{{item.freshLabel}}">{{item.freshLabel}}</text>
+        </view>
+        <view class="cp-body" wx:if="{{item.open}}">
+          <text class="cp-sum">{{item.summary}}</text>
+          <view class="cp-acts">
+            <view class="cp-act" catchtap="goDetail" data-id="{{item.id}}">进详情</view>
+            <view class="cp-act" catchtap="copyOrigin" data-url="{{item.url}}">复制原文</view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="cp-more" wx:if="{{!finished}}" bindtap="loadMore">载入更多（剩余 {{total - shown}} 条）</view>
+    <view class="cp-end" wx:else>已到末条 · 共 {{total}} 条</view>
+  </view>
+</view>

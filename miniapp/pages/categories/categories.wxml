@@ -1,0 +1,47 @@
+<view class="page ct-page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">BY SECTION</text>
+      <text class="intro-title">分类显示</text>
+      <text class="intro-desc">{{kinds}} 个分类 · {{total}} 条。点分类名展开该类前 8 条，或直接看这一类全部。</text>
+    </view>
+
+    <view class="ct-tools">
+      <text class="ct-tools-n">按条数排序</text>
+      <view class="ct-tools-btn" bindtap="toggleAll">全部展开 / 收起</view>
+    </view>
+
+    <view class="ct-block {{item.open ? 'open' : ''}}" wx:for="{{cats}}" wx:key="name">
+      <view class="ct-head" data-name="{{item.name}}" bindtap="toggle">
+        <view class="ct-rule"></view>
+        <view class="ct-head-txt">
+          <text class="ct-name">{{item.name}}</text>
+          <text class="ct-count">{{item.count}} 条 · {{item.sourceCount}} 家来源</text>
+        </view>
+        <view class="ct-mark {{item.open ? 'up' : ''}}"></view>
+      </view>
+
+      <view class="ct-list" wx:if="{{item.open}}">
+        <view class="ct-item" wx:for="{{item.preview}}" wx:for-item="row" wx:key="id"
+              data-id="{{row.id}}" bindtap="goDetail">
+          <text class="ct-no">{{row.no}}</text>
+          <view class="ct-item-body">
+            <text class="ct-tt">{{row.title}}</text>
+            <text class="ct-meta">{{row.source}} · {{row.region}}</text>
+          </view>
+        </view>
+        <view class="ct-more">
+          <view class="ct-act" catchtap="seeAll" data-name="{{item.name}}">
+            看全部 {{item.count}} 条
+          </view>
+          <view class="ct-act ghost" catchtap="goFilter" data-name="{{item.name}}">叠加筛选</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="ct-foot" bindtap="goFilter">
+      <text>打开筛选页，按地区 / 时效 / 来源再收窄</text>
+      <view class="arrow-glyph"></view>
+    </view>
+  </view>
+</view>

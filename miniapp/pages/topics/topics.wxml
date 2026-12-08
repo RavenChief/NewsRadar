@@ -1,0 +1,60 @@
+<view class="page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">STEP 02 · SHORTLIST</text>
+      <text class="intro-title">先选题</text>
+      <text class="intro-desc">编辑从 {{date}} 的 {{ov.totalItems}} 条新闻里，按中国读者相关性与信息价值挑出 {{candidates.length}} 个候选。请你勾选恰好 5 个，再做下一步。</text>
+    </view>
+
+    <!-- 今日状态：每天重新出题，此处标明日期与阶段 -->
+    <view class="day-strip">
+      <view class="day-l">
+        <text class="day-date">{{date}}</text>
+        <text class="day-stage">{{stageLabel}}</text>
+      </view>
+      <text class="day-run" wx:if="{{runId}}">{{runId}}</text>
+    </view>
+
+    <view class="steps">
+      <view class="step done"><text class="step-n">✓</text><text class="step-t">读概览</text></view>
+      <view class="step on"><text class="step-n">20</text><text class="step-t">选 5 题</text></view>
+      <view class="step"><text class="step-n">5</text><text class="step-t">理脉络</text></view>
+      <view class="step"><text class="step-n">1</text><text class="step-t">深评</text></view>
+    </view>
+
+    <view class="pick-bar">
+      <text class="pick-count">已选 <text class="pick-n">{{picked.length}}</text> / 5</text>
+      <text class="pick-reset" bindtap="reset">清空</text>
+    </view>
+
+    <view class="sec-label">
+      <text class="sec-label-t">候选选题</text>
+      <view class="sec-label-line"></view>
+      <text class="sec-label-n">{{candidates.length}} 条</text>
+    </view>
+
+    <view class="cand {{item.on ? 'on' : ''}}" wx:for="{{candidates}}" wx:key="topicId"
+          data-id="{{item.topicId}}" bindtap="toggle">
+      <view class="cand-check"></view>
+      <view class="cand-body">
+        <view class="cand-meta">
+          <text class="cand-no">{{item.no}}</text>
+          <text class="cand-tag" wx:if="{{item.multi}}">{{item.sourceCount}} 家报道</text>
+          <text class="cand-tag plain" wx:else>单源</text>
+        </view>
+        <text class="cand-title">{{item.title}}</text>
+        <text class="cand-summary">{{item.summary}}</text>
+        <text class="cand-reason">选题理由 · {{item.reason}}</text>
+      </view>
+    </view>
+
+    <view class="footnote">候选与理由来自 NewsRadar 写作链的真实 propose 输出</view>
+  </view>
+
+  <view class="action-bar">
+    <view class="action-btn {{picked.length === 5 ? '' : 'disabled'}}" bindtap="next">
+      {{picked.length === 5 ? '去理清这 5 条的来龙去脉' : '请选满 5 条'}}
+    </view>
+    <text class="action-hint">真实编辑流程：20 → 5 → 1，每次只写一篇深度评论</text>
+  </view>
+</view>

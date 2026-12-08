@@ -1,0 +1,76 @@
+/* 频道页：科技 / 地缘政治 */
+.ch-head {
+  padding: 40rpx var(--gap) 34rpx;
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(0deg, rgba(122,98,71,.04) 0, rgba(122,98,71,.04) 1px, transparent 1px, transparent 5px);
+  border-bottom: var(--rule-double);
+}
+.ch-kicker {
+  display: block;
+  font-size: 20rpx;
+  letter-spacing: 4rpx;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+.ch-title {
+  display: block;
+  margin-top: 12rpx;
+  font-family: var(--serif);
+  font-size: 46rpx;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.ch-meta {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-top: 14rpx;
+  font-size: var(--fs-meta);
+  color: var(--warm);
+}
+.ch-dot { color: var(--paper-line); }
+
+/* 跳转卡 */
+.jump-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28rpx;
+  padding: 28rpx 30rpx;
+  background: var(--ink);
+  border-radius: var(--radius);
+}
+.jump-l { display: flex; flex-direction: column; }
+.jump-t {
+  font-family: var(--serif);
+  font-size: 32rpx;
+  font-weight: 700;
+  color: var(--on-dark);
+}
+.jump-d {
+  margin-top: 8rpx;
+  font-size: var(--fs-meta);
+  color: var(--on-dark-sub);
+}
+/* 纯 CSS 箭头 */
+.jump-arrow {
+  width: 18rpx;
+  height: 18rpx;
+  border-top: 3rpx solid var(--on-dark);
+  border-right: 3rpx solid var(--on-dark);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+.jump-card:active { opacity: .88; }
+
+/* 报纸头版左侧标记 */
+.paper-mark {
+  flex-shrink: 0;
+  width: 4rpx;
+  align-self: stretch;
+  background: var(--accent);
+  margin-top: 4rpx;
+  margin-bottom: 4rpx;
+}

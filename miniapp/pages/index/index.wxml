@@ -1,0 +1,259 @@
+<view class="page">
+  <!-- 老报纸双线报头 -->
+  <view class="masthead">
+    <view class="mast-row">
+      <view class="mast-brand">
+        <view class="radar-mark"></view>
+        <text class="mast-name">NewsRadar</text>
+      </view>
+      <view class="mast-save" bindtap="goSaved">
+        <text>收藏</text>
+        <text class="mast-save-n">{{savedCount}}</text>
+      </view>
+    </view>
+    <view class="mast-sub">
+      <view class="mast-tick"></view>
+      <text>THE DAILY BRIEF</text>
+      <text class="mast-dot">·</text>
+      <text>{{date}}</text>
+    </view>
+    <view class="mast-meta">
+      <view class="mast-meta-l">
+        <text>每日新闻热点</text>
+        <text class="mast-dot">·</text>
+        <text>{{ov.totalSources}} 家信源</text>
+      </view>
+      <view class="mast-meta-r">
+        <text>NO.{{issueNo}}</text>
+        <text class="mast-dot">·</text>
+        <text class="mast-ed">今日头版</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="container">
+    <!-- 今日一览 -->
+    <view class="data-panel">
+      <text class="dp-eyebrow">TODAY AT A GLANCE · 今日一览</text>
+      <view class="dp-grid">
+        <view class="dp-cell">
+          <text class="dp-num">{{ov.totalItems}}</text>
+          <text class="dp-label">采集新闻</text>
+        </view>
+        <view class="dp-cell">
+          <text class="dp-num">{{ov.totalSources}}</text>
+          <text class="dp-label">来源报纸</text>
+        </view>
+        <view class="dp-cell">
+          <text class="dp-num">{{ov.totalClusters}}</text>
+          <text class="dp-label">聚类事件</text>
+        </view>
+      </view>
+      <text class="dp-note">来自 {{ov.totalSources}} 家报纸；其中 {{ov.multiSourceCount}} 条事件被多家同时报道。信源包括 {{sourceNames}}。</text>
+    </view>
+
+    <!-- 功能键：每个键都打开一个独立页面 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">功能键</text>
+        <text class="sec-en">Quick Views</text>
+      </view>
+      <text class="sec-n">点开即新页面</text>
+    </view>
+    <view class="key-grid">
+      <view class="key-card {{filterActive ? 'on' : ''}}" bindtap="goFilter">
+        <text class="key-k">FILTER</text>
+        <text class="key-t">筛选</text>
+        <text class="key-n">{{filterActive ? filterLabel : all.length + ' 条可筛'}}</text>
+      </view>
+      <view class="key-card" bindtap="goCompact">
+        <text class="key-k">HEADLINES</text>
+        <text class="key-t">折叠</text>
+        <text class="key-n">{{all.length}} 条标题</text>
+      </view>
+      <view class="key-card" bindtap="goGallery">
+        <text class="key-k">IN PICTURES</text>
+        <text class="key-t">图片</text>
+        <text class="key-n">{{imageCount ? imageCount + ' 条带封面' : '本期暂无封面'}}</text>
+      </view>
+      <view class="key-card" bindtap="goCategories">
+        <text class="key-k">SECTIONS</text>
+        <text class="key-t">分类</text>
+        <text class="key-n">{{groups.length}} 类分组</text>
+      </view>
+    </view>
+
+    <!-- 频道入口：科技 / 地缘政治 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">频道</text>
+        <text class="sec-en">Channels</text>
+      </view>
+    </view>
+    <view class="ch-grid">
+      <view class="ch-card" bindtap="goTech">
+        <text class="ch-card-k">TECH</text>
+        <text class="ch-card-t">科技</text>
+        <text class="ch-card-n">{{chStats.tech}} 条 · {{chStats.techSources}} 家</text>
+        <view class="ch-card-kw" wx:for="{{techKeywords}}" wx:key="word">{{item}}</view>
+      </view>
+      <view class="ch-card" bindtap="goGeo">
+        <text class="ch-card-k">GEO</text>
+        <text class="ch-card-t">地缘政治</text>
+        <text class="ch-card-n">{{chStats.geo}} 条 · {{chStats.geoSources}} 家</text>
+        <view class="ch-card-kw" wx:for="{{geoTags}}" wx:key="*this">{{item}}</view>
+      </view>
+    </view>
+
+    <!-- 头版头条 -->
+    <block wx:if="{{lead}}">
+      <view class="front" data-id="{{lead.id}}" bindtap="goDetail">
+        <view class="front-plate">
+          <view class="front-plate-mark"></view>
+          <text class="front-plate-cap">NEWSRADAR · FRONT PAGE</text>
+        </view>
+        <view class="front-kicker">
+          <text class="front-kicker-t">头条</text>
+          <view class="front-kicker-line"></view>
+          <text class="front-kicker-c">{{lead.category || '今日焦点'}}</text>
+        </view>
+        <text class="front-title">{{lead.title}}</text>
+        <text class="front-sum">{{lead.summary}}</text>
+        <view class="front-meta">
+          <text class="front-src">{{lead.sources[0]}}</text>
+          <text class="front-dot">·</text>
+          <text>{{lead.region}}</text>
+          <text class="front-dot" wx:if="{{lead.multi}}">·</text>
+          <text wx:if="{{lead.multi}}">{{lead.heat}} 家媒体报道</text>
+          <text class="front-dot" wx:if="{{lead.freshLabel}}">·</text>
+          <text class="front-time" wx:if="{{lead.freshLabel}}">{{lead.freshLabel}}</text>
+        </view>
+      </view>
+    </block>
+
+    <!-- 今日最热 20 条（后台勾选） -->
+    <block wx:if="{{hot.items.length}}">
+      <view class="sec-head">
+        <view>
+          <text class="sec-name">今日最热 20 条</text>
+          <text class="sec-en">Most Read</text>
+        </view>
+        <text class="sec-n">{{hot.items.length}} 条</text>
+      </view>
+      <view class="nrow" wx:for="{{hot.items}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+        <text class="nrow-idx">{{item.no}}</text>
+        <view class="nrow-body">
+          <text class="nrow-title">{{item.title}}</text>
+          <text class="nrow-sum">{{item.summary}}</text>
+          <view class="nrow-meta">
+            <text class="rtag hot" wx:if="{{item.category === '地缘政治与战争'}}">地缘</text>
+            <text class="rtag" wx:if="{{item.category === '科技'}}">科技</text>
+            <text class="nrow-src">{{item.sources[0]}}</text>
+            <text class="nrow-sep">|</text>
+            <text>{{item.region}}</text>
+            <text class="nrow-origin" wx:if="{{item.url}}" catchtap="copyOrigin"
+                  data-url="{{item.url}}">原文</text>
+          </view>
+        </view>
+        <!-- 封面图取源网页 og:image，非生成图；无图条目自动省略 -->
+        <image class="nrow-thumb" wx:if="{{item.image}}" src="{{item.image}}"
+               mode="aspectFill" lazy-load="true" />
+      </view>
+    </block>
+
+    <!-- 分类分组：不再平铺，按类型分栏 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">分类速览</text>
+        <text class="sec-en">By Section</text>
+      </view>
+      <text class="sec-n">{{groups.length}} 类</text>
+    </view>
+
+    <view class="cat-group" wx:for="{{groups}}" wx:key="name">
+      <view class="cat-head">
+        <view class="cat-rule"></view>
+        <text class="cat-name">{{item.name}}</text>
+        <text class="cat-count">{{item.count}} 条 · {{item.sourceCount}} 家</text>
+      </view>
+      <view class="nrow" wx:for="{{item.top}}" wx:for-item="row" wx:key="id"
+            data-id="{{row.id}}" bindtap="goDetail">
+        <text class="nrow-idx">{{index + 1}}</text>
+        <view class="nrow-body">
+          <text class="nrow-title">{{row.title}}</text>
+          <text class="nrow-sum">{{row.summary}}</text>
+          <view class="nrow-meta">
+            <text class="nrow-src">{{row.source}}</text>
+            <text class="nrow-sep">|</text>
+            <text>{{row.region}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 当前筛选（从「筛选」页应用后回显） -->
+    <view class="flt-strip" wx:if="{{filterActive}}">
+      <view class="flt-strip-l">
+        <text class="flt-strip-t">已筛选 · {{filterLabel}}</text>
+        <text class="flt-strip-n">{{items.length}} 条命中</text>
+      </view>
+      <view class="flt-strip-btns">
+        <text class="flt-strip-x" bindtap="goFilter">改条件</text>
+        <text class="flt-strip-x" bindtap="clearFilter">清除</text>
+      </view>
+    </view>
+
+    <!-- 搜索 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">{{query ? '搜索结果' : (filterActive ? '筛选结果' : '全部热点')}}</text>
+        <text class="sec-en">All Stories</text>
+      </view>
+      <text class="sec-n">{{items.length}} 条</text>
+    </view>
+
+    <view class="search">
+      <view class="search-glyph"></view>
+      <input class="search-input" placeholder="搜索标题、摘要或来源" placeholder-class="search-ph"
+             confirm-type="search" bindinput="onSearch" value="{{query}}" />
+      <view class="search-clear" wx:if="{{query}}" bindtap="clearSearch"><view class="x-glyph"></view></view>
+    </view>
+
+    <view class="news-list">
+      <view class="news-item" wx:for="{{items}}" wx:key="id"
+            data-id="{{item.id}}" bindtap="goDetail">
+        <text class="ni-index">{{item.no}}</text>
+        <view class="ni-body">
+          <view class="ni-meta">
+            <text class="ni-source">{{item.sources[0]}}</text>
+            <text class="ni-region">{{item.region}}</text>
+          </view>
+          <text class="ni-title">{{item.title}}</text>
+          <text class="ni-summary">{{item.summary}}</text>
+          <view class="ni-time-row" wx:if="{{item.freshLabel}}">
+            <text class="ni-time">{{item.freshLabel}}</text>
+          </view>
+          <view class="ni-foot">
+            <text class="ni-multi" wx:if="{{item.multi}}">{{item.heat}} 家媒体报道</text>
+          </view>
+        </view>
+        <view class="ni-save" data-id="{{item.id}}" catchtap="toggleSave">
+          <view class="bm {{item.saved ? 'on' : ''}}"></view>
+        </view>
+      </view>
+    </view>
+
+    <view class="empty" wx:if="{{items.length === 0 && !lead}}">
+      <view class="empty-mark"></view>
+      <text class="empty-title">没有匹配的热点</text>
+      <text class="empty-desc">换个关键词试试</text>
+    </view>
+
+    <view class="util-nav">
+      <view class="util-link" bindtap="goCategory"><text>按地区浏览</text><view class="arrow-glyph"></view></view>
+      <view class="util-link" bindtap="goAbout"><text>关于 NewsRadar</text><view class="arrow-glyph"></view></view>
+    </view>
+
+    <view class="footnote">NewsRadar · {{ov.totalItems}} 条采集 · {{ov.totalSources}} 家信源 · {{date}}</view>
+  </view>
+</view>

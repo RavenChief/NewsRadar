@@ -1,0 +1,42 @@
+<view class="page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">BROWSE BY REGION</text>
+      <text class="intro-title">按地区浏览</text>
+      <text class="intro-desc">全球 {{items.length}} 条热点，按报道地区筛选。</text>
+    </view>
+
+    <scroll-view class="region-scroll" scroll-x>
+      <view class="region-tabs">
+        <view class="region-tab {{active === item.name ? 'active' : ''}}"
+              wx:for="{{regions}}" wx:key="name"
+              data-name="{{item.name}}" bindtap="pick">
+          <text>{{item.name}}</text>
+          <text class="region-count">{{item.count}}</text>
+        </view>
+      </view>
+    </scroll-view>
+
+    <view class="sec-label">
+      <text class="sec-label-t">{{active}} · 热点</text>
+      <view class="sec-label-line"></view>
+      <text class="sec-label-n">{{items.length}} 条</text>
+    </view>
+
+    <view class="news-list">
+      <view class="news-item" wx:for="{{items}}" wx:key="id"
+            data-id="{{item.id}}" bindtap="goDetail">
+        <text class="ni-index">{{item.no}}</text>
+        <view class="ni-body">
+          <view class="ni-meta">
+            <text class="ni-source">{{item.sources[0]}}</text>
+            <text class="ni-region">{{item.region}}</text>
+          </view>
+          <text class="ni-title">{{item.title}}</text>
+          <text class="ni-summary">{{item.summary}}</text>
+        </view>
+        <view class="arrow-cell"><view class="arrow-glyph"></view></view>
+      </view>
+    </view>
+  </view>
+</view>

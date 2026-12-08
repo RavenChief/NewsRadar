@@ -1,0 +1,78 @@
+<view class="page">
+  <view class="ch-head">
+    <text class="ch-kicker">GEO · 地缘政治</text>
+    <text class="ch-title">地缘政治频道</text>
+    <view class="ch-meta">
+      <text>{{geo.total}} 条报道</text>
+      <text class="ch-dot">·</text>
+      <text>{{geo.sourceCount}} 家信源</text>
+    </view>
+  </view>
+
+  <view class="container">
+    <!-- 亚洲视角单列：每家报纸都有中国或亚洲频道 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">中国 · 亚洲视角</text>
+        <text class="sec-en">China &amp; Asia</text>
+      </view>
+      <text class="sec-n">{{geo.asia.total}} 条 / {{geo.asia.sourceCount}} 家</text>
+    </view>
+
+    <scroll-view class="paper-rail" scroll-x enable-flex>
+      <view class="paper" wx:for="{{geo.asia.heads}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+        <text class="paper-name">{{item.source}}</text>
+        <text class="paper-region">{{item.region}}</text>
+        <view class="paper-rule"></view>
+        <text class="paper-title">{{item.title}}</text>
+        <text class="paper-sum">{{item.summary}}</text>
+      </view>
+    </scroll-view>
+
+    <!-- 战争与冲突议题 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">战争与冲突</text>
+        <text class="sec-en">Wars &amp; Conflicts</text>
+      </view>
+      <text class="sec-n">{{warList.length}} 条</text>
+    </view>
+
+    <view class="nrow" wx:for="{{warList}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <text class="nrow-idx">{{index + 1}}</text>
+      <view class="nrow-body">
+        <text class="nrow-title">{{item.title}}</text>
+        <text class="nrow-sum">{{item.summary}}</text>
+        <view class="nrow-meta">
+          <text class="rtag hot" wx:if="{{item.warScore > 0}}">冲突</text>
+          <text class="nrow-src">{{item.source}}</text>
+          <text class="nrow-sep">|</text>
+          <text>{{item.region}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 全部地缘报道 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">全部地缘报道</text>
+        <text class="sec-en">All Geopolitics</text>
+      </view>
+      <text class="sec-n">{{list.length}} 条</text>
+    </view>
+
+    <view class="nrow" wx:for="{{list}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <text class="nrow-idx">{{index + 1}}</text>
+      <view class="nrow-body">
+        <text class="nrow-title">{{item.title}}</text>
+        <text class="nrow-sum">{{item.summary}}</text>
+        <view class="nrow-meta">
+          <text class="rtag">{{item.region}}</text>
+          <text class="nrow-src">{{item.source}}</text>
+          <text class="nrow-sep">|</text>
+          <text>{{item.time}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

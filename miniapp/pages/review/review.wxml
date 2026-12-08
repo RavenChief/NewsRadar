@@ -1,0 +1,44 @@
+<view class="page" wx:if="{{ready}}">
+  <view class="container">
+    <!-- 真实成稿：你选的正是终选题 -->
+    <block wx:if="{{hasScript}}">
+      <view class="review-head">
+        <text class="review-kicker">FINAL · 今日深度评论</text>
+        <text class="review-title">{{commentary.title}}</text>
+        <view class="review-rule"></view>
+        <text class="review-meta">信源：{{sourceText}} · {{commentary.wordCount}} 字 · {{commentary.date}}</text>
+      </view>
+      <view class="review-body">
+        <text class="review-para" wx:for="{{commentary.paragraphs}}" wx:key="index">{{item}}</text>
+      </view>
+      <view class="done-note">
+        <view class="done-mark">✓</view>
+        <view>
+          <text class="done-t">20 → 5 → 1 流程完成</text>
+          <text class="done-d">这篇评论经过事实核查、主编审校与人工批准后发布。</text>
+        </view>
+      </view>
+    </block>
+
+    <!-- 你选的不是终选题：诚实说明本次未写这篇 -->
+    <block wx:else>
+      <view class="review-head">
+        <text class="review-kicker">SHORTLIST · 你的选择</text>
+        <text class="review-title">{{pickedTitle}}</text>
+        <view class="review-rule"></view>
+        <text class="review-meta">来龙去脉已理清 · 本次未生成深度评论</text>
+      </view>
+      <view class="pending-card">
+        <text class="pending-t">为什么没有这篇评论？</text>
+        <text class="pending-p">NewsRadar 的真实流程是 20 选 5、5 选 1，每天只为一篇写深度评论。本次运行最终选中的是《{{finalTitle}}》，其余四题完成了脉络梳理但未进入写作。</text>
+        <text class="pending-p">系统不会为未选题目编造评论。你可以回到脉络页改选终选题，或阅读今日真实成稿。</text>
+      </view>
+      <view class="alt-actions">
+        <view class="alt-btn primary" bindtap="readFinal">读今日成稿</view>
+        <view class="alt-btn" bindtap="backContext">返回改选</view>
+      </view>
+    </block>
+
+    <view class="footnote">NewsRadar · 20 → 5 → 1 分阶段写作 · {{date}}</view>
+  </view>
+</view>

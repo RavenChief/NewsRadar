@@ -1,0 +1,3 @@
+/* 收藏页：仅页首特有样式由全局 .intro 提供，箭头单元格为本页特有 */
+.arrow-cell { display: flex; align-items: center; padding: 30rpx 4rpx 0 8rpx; color: var(--ink-3); }
+.empty-btn { width: 400rpx; margin-top: 52rpx; }

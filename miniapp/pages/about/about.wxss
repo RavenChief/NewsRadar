@@ -1,0 +1,54 @@
+/* 关于页：暖纸品牌卡 + 编号条款，本页特有 */
+.brand-card {
+  margin-top: 40rpx;
+  background: var(--paper);
+  border: 1rpx solid var(--paper-line);
+  border-radius: var(--radius);
+  padding: 40rpx 40rpx 36rpx;
+}
+.brand-name {
+  display: block;
+  font-family: var(--serif);
+  font-size: 44rpx;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.brand-slogan {
+  display: block;
+  margin-top: 16rpx;
+  font-family: var(--serif);
+  font-size: 30rpx;
+  line-height: 1.6;
+  color: var(--warm);
+}
+.brand-rule { width: 64rpx; height: 6rpx; background: var(--accent); margin-top: 32rpx; border-radius: 3rpx; }
+.brand-stats { display: flex; margin-top: 36rpx; padding-top: 32rpx; border-top: 1rpx solid var(--paper-line); }
+.bs { flex: 1; display: flex; flex-direction: column; }
+.bs-num {
+  font-family: var(--serif);
+  font-size: 40rpx;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.bs-num.bs-date { font-size: 26rpx; letter-spacing: -1rpx; }
+.bs-label { margin-top: 8rpx; font-size: var(--fs-meta); color: var(--warm); }
+
+/* 编号条款 */
+.prose { display: flex; flex-direction: column; }
+.para { display: flex; align-items: flex-start; gap: 24rpx; padding: 26rpx 0; border-bottom: 1px solid var(--line); }
+.para-n {
+  font-family: var(--serif);
+  font-size: 26rpx;
+  font-weight: 700;
+  color: var(--accent);
+  flex-shrink: 0;
+  line-height: 1.6;
+}
+.para-t {
+  flex: 1;
+  font-size: 27rpx;
+  color: var(--ink-2);
+  line-height: 1.6;
+}

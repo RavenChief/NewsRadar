@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">ABOUT NEWSRADAR</text>
+      <text class="intro-title">关于</text>
+    </view>
+
+    <!-- 暖纸品牌卡（与首页报头呼应） -->
+    <view class="brand-card">
+      <view class="mast-brand">
+        <view class="radar-mark"></view>
+        <text class="brand-name">NewsRadar</text>
+      </view>
+      <text class="brand-slogan">每日新闻热点，<br/>一眼看懂世界在发生什么。</text>
+      <view class="brand-rule"></view>
+      <view class="brand-stats">
+        <view class="bs"><text class="bs-num">{{count}}</text><text class="bs-label">采集新闻</text></view>
+        <view class="bs"><text class="bs-num">{{sourceCount}}</text><text class="bs-label">来源报纸</text></view>
+        <view class="bs"><text class="bs-num">{{clusterCount}}</text><text class="bs-label">聚类事件</text></view>
+      </view>
+    </view>
+
+    <view class="sec-label">
+      <text class="sec-label-t">这个小程序</text>
+      <view class="sec-label-line"></view>
+    </view>
+    <view class="prose">
+      <view class="para"><text class="para-n">01</text><text class="para-t">每天从 {{count}} 条新闻、{{sourceCount}} 家报纸采集聚类，多源报道合并为同一事件。</text></view>
+      <view class="para"><text class="para-n">02</text><text class="para-t">选题流程：从 20 个候选中选 5 个，理清各自来龙去脉，再选 1 个写深度评论。</text></view>
+      <view class="para"><text class="para-n">03</text><text class="para-t">评论经过事实核查、主编审校与人工批准；未选题目不编造评论。</text></view>
+      <view class="para"><text class="para-n">04</text><text class="para-t">热点支持搜索、分类浏览与收藏；内容全部本机展示，不联网、不收集个人信息。</text></view>
+    </view>
+
+    <view class="footnote">NewsRadar · 数据日期 {{date}}</view>
+  </view>
+</view>

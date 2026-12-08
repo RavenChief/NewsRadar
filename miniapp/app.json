@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/tech/tech",
+    "pages/geo/geo",
+    "pages/papers/papers",
+    "pages/topics/topics",
+    "pages/context/context",
+    "pages/review/review",
+    "pages/category/category",
+    "pages/saved/saved",
+    "pages/about/about",
+    "pages/detail/detail",
+    "pages/filter/filter",
+    "pages/compact/compact",
+    "pages/gallery/gallery",
+    "pages/categories/categories"
+  ],
+  "window": {
+    "navigationBarTitleText": "NewsRadar",
+    "navigationBarBackgroundColor": "#EFEDE6",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#EFEDE6",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": false
+  },
+  "tabBar": {
+    "color": "#9B9DA0",
+    "selectedColor": "#1A1B1D",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "今日" },
+      { "pagePath": "pages/topics/topics", "text": "选题" },
+      { "pagePath": "pages/context/context", "text": "脉络" },
+      { "pagePath": "pages/review/review", "text": "深评" },
+      { "pagePath": "pages/saved/saved", "text": "收藏" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

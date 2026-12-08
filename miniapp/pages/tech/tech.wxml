@@ -1,0 +1,86 @@
+<view class="page">
+  <!-- 频道头：仿报纸版头 -->
+  <view class="ch-head">
+    <text class="ch-kicker">TECH · 科技</text>
+    <text class="ch-title">科技频道</text>
+    <view class="ch-meta">
+      <text>{{tech.total}} 条报道</text>
+      <text class="ch-dot">·</text>
+      <text>{{tech.sourceCount}} 家科技信源</text>
+    </view>
+  </view>
+
+  <view class="container">
+    <!-- 5 个最热词条 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">今日热词</text>
+        <text class="sec-en">Top Keywords</text>
+      </view>
+      <text class="sec-n">{{tech.keywords.length}} 条</text>
+    </view>
+
+    <view class="kw-list">
+      <view class="kw" wx:for="{{tech.keywords}}" wx:key="word" bindtap="onKeyword" data-word="{{item.word}}">
+        <text class="kw-no">{{index + 1}}</text>
+        <view class="kw-body">
+          <text class="kw-word">{{item.word}}</text>
+          <text class="kw-meta">{{item.count}} 条相关报道 · {{item.sources}} 家信源提及</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 跳转各报纸头条 -->
+    <view class="jump-card" bindtap="goPapers">
+      <view class="jump-l">
+        <text class="jump-t">各报纸头条</text>
+        <text class="jump-d">{{paperCount}} 家来源的今日头版 · 按地区分栏</text>
+      </view>
+      <view class="jump-arrow"></view>
+    </view>
+
+    <!-- 科技信源头条 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">信源头条</text>
+        <text class="sec-en">Front Pages</text>
+      </view>
+      <text class="sec-n">{{tech.heads.length}} 家</text>
+    </view>
+  </view>
+
+  <!-- 横向报纸架 -->
+  <scroll-view class="paper-rail" scroll-x enable-flex>
+    <view class="paper" wx:for="{{tech.heads}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <text class="paper-name">{{item.source}}</text>
+      <text class="paper-region">{{item.region}}</text>
+      <view class="paper-rule"></view>
+      <text class="paper-title">{{item.title}}</text>
+      <text class="paper-sum">{{item.summary}}</text>
+    </view>
+  </scroll-view>
+
+  <view class="container">
+    <!-- 全部科技报道 -->
+    <view class="sec-head">
+      <view>
+        <text class="sec-name">全部报道</text>
+        <text class="sec-en">All Reports</text>
+      </view>
+      <text class="sec-n">{{tech.total}} 条</text>
+    </view>
+
+    <view class="nrow" wx:for="{{list}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <text class="nrow-idx">{{index + 1}}</text>
+      <view class="nrow-body">
+        <text class="nrow-title">{{item.title}}</text>
+        <text class="nrow-sum">{{item.summary}}</text>
+        <view class="nrow-meta">
+          <text class="nrow-src">{{item.source}}</text>
+          <text class="nrow-sep">|</text>
+          <text>{{item.time}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

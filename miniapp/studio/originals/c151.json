@@ -1,0 +1,27 @@
+{
+ "id": "c151",
+ "title": "导弹，而非水雷：为什么越来越多的船只在霍尔木兹海峡被袭击",
+ "articles": [
+  {
+   "source": "Le Monde 世界报（法国）",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/05/missiles-not-mines-why-more-and-more-ships-are-being-attacked-in-the-strait-of-hormuz_6796006_4.html",
+   "rssTitle": "导弹，而非水雷：为什么越来越多的船只在霍尔木兹海峡被袭击",
+   "title": "Missiles, not mines: Why more and more ships are being attacked in the Strait of Hormuz",
+   "lang": "en",
+   "words": 368,
+   "text": "The liquefied petroleum gas tanker 'Tara Gas,' sailing under the Panamanian flag, was set ablaze in the Strait of Hormuz, off the coast of Oman, November 17, 2026. SOCIAL MEDIA FOOTAGE VIA REUTERS Over the past few weeks, tensions between United States and Iranian forces have reached their highest levels since the summer, more than nine months after hostilities began at the end of February. As the US questions the feasibility of reengaging in a campaign of massive airstrikes, the confrontation has continued in a more-or-less covert manner, with commercial vessels attempting to cross the Strait of Hormuz under US protection increasingly targeted.\n\nTehran has attributed the incidents to naval mines. But according to Le Monde 's information and a growing consensus among military analysts, they've not in reality been caused by mining activity. Though Iran has played on the fears of mines in order to deter any crossing of the strait outside the channel located in its territorial waters, direct attacks using drones and missiles appear to be better substantiated.\n\nBetween late October and mid-November alone, Iranian authorities and the Islamic Revolutionary Guard Corps – which holds sway over the strategic chokepoint – attributed more than 20 maritime incidents to mine explosions. These claims have continued at a steady pace in recent days. On Thursday, December 3, the Revolutionary Guards once again asserted that a tanker had exploded and caught fire after striking a mine while traveling along the southern route of the Strait of Hormuz.\n\nUpdate your payment information to keep your subscription running.\n\nUpdate your payment information to renew your subscription.\n\nUpdate your payment information to renew your subscription.\n\nUpdate your payment information to renew your subscription.\n\nPlease contact our customer service team to resolve your issue.\n\nPlease contact our customer service team to resolve your issue.\n\nUpdate your address to renew your subscription.\n\nUpdate your address to renew your subscription.\n\nYour subscription is paused until #suspension_date#.\n\nTo reactivate your subscription before this date, please contact our customer service.\n\nThe content of this website is the work of over 530 journalists who deliver high-quality, reliable and comprehensive news and innovative online services every day. This work is supported by additional revenue from advertising and subscriptions."
+  }
+ ],
+ "failed": [
+  {
+   "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+   "source": "The Hill 国会山报",
+   "err": "HTTPError: HTTP Error 403: Forbidden"
+  }
+ ],
+ "image": {
+  "local": "/assets/hot20/c151.jpg",
+  "bytes": 35899,
+  "from": "https://img.lemde.fr/2026/12/04/120/0/1941/1294/1440/960/60/0/42c98bd_ftp-1-4nq4jurx6bys-2026-12-04t070040z-160646057-rc2xyoafse9y-rtrmadp-3-iran-crisis-oman-attacks.JPG"
+ }
+}

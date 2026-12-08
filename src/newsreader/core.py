@@ -1,0 +1,92 @@
+"""NewsRadar 采集与分析脚本共享的纯工具与本地 Ollama 调用。"""
+import json
+import math
+import os
+import re
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+OLLAMA_GENERATE_URL = "http://127.0.0.1:11434/api/generate"
+OLLAMA_EMBED_URL = "http://127.0.0.1:11434/api/embeddings"
+
+DEFAULT_PROXY = "http://127.0.0.1:17890"
+
+
+def nums(text):
+    return set(re.findall(r"\d+(?:\.\d+)?", text))
+
+
+class UnionFind:
+    def __init__(self, size):
+        self.parent = list(range(size))
+
+    def find(self, x):
+        while self.parent[x] != x:
+            self.parent[x] = self.parent[self.parent[x]]
+            x = self.parent[x]
+        return x
+
+    def union(self, a, b):
+        root_a, root_b = self.find(a), self.find(b)
+        if root_a != root_b:
+            self.parent[root_b] = root_a
+
+
+def configure_proxy(proxy=DEFAULT_PROXY, *, lowercase=False, bypass_local=False):
+    os.environ.setdefault("HTTP_PROXY", proxy)
+    os.environ.setdefault("HTTPS_PROXY", proxy)
+    if lowercase:
+        os.environ.setdefault("http_proxy", proxy)
+        os.environ.setdefault("https_proxy", proxy)
+    if bypass_local:
+        os.environ.setdefault("NO_PROXY", "localhost,127.0.0.1")
+        os.environ.setdefault("no_proxy", "localhost,127.0.0.1")
+
+
+def load_env_file(path=".env"):
+    """把 .env 中尚未设置的变量补充到环境变量；不打印、不覆盖已有值。"""
+    env_path = Path(path)
+    if not env_path.is_file():
+        return
+    for line in env_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        if key.startswith("export "):
+            key = key[len("export "):].strip()
+        value = value.strip().strip("'\"")
+        if key and key not in os.environ:
+            os.environ[key] = value
+
+
+def ollama_generate(
+    prompt,
+    model,
+    *,
+    temperature=0,
+    num_predict=512,
+    timeout=120,
+    url=OLLAMA_GENERATE_URL,
+):
+    body = json.dumps(
+        {
+            "model": model,
+            "prompt": prompt,
+            "stream": False,
+            "options": {"temperature": temperature, "num_predict": num_predict},
+        }
+    ).encode()
+    request = Request(url, data=body, headers={"Content-Type": "application/json"})
+    with urlopen(request, timeout=timeout) as response:
+        return json.loads(response.read().decode())["response"].strip()
+
+
+def ollama_embed(text, model, timeout=60, url=OLLAMA_EMBED_URL):
+    body = json.dumps({"model": model, "prompt": text}).encode()
+    request = Request(url, data=body, headers={"Content-Type": "application/json"})
+    with urlopen(request, timeout=timeout) as response:
+        vector = json.loads(response.read().decode())["embedding"]
+    norm = math.sqrt(sum(value * value for value in vector)) or 1.0
+    return [value / norm for value in vector]

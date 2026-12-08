@@ -1,0 +1,45 @@
+<view class="page ga-page">
+  <view class="container">
+    <view class="intro">
+      <text class="eyebrow">IN PICTURES</text>
+      <text class="intro-title">图文</text>
+      <text class="intro-desc">{{total}} 条带封面的报道。封面取自源网页 og:image，不是生成图；无图条目不在此页。</text>
+    </view>
+
+    <scroll-view class="ga-scroll" scroll-x>
+      <view class="ga-chips">
+        <view class="ga-chip {{active === item.name ? 'on' : ''}}" wx:for="{{chips}}" wx:key="name"
+              data-name="{{item.name}}" bindtap="pick">
+          <text>{{item.name}}</text>
+          <text class="ga-chip-n">{{item.count}}</text>
+        </view>
+      </view>
+    </scroll-view>
+
+    <view class="ga-card" wx:for="{{cards}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+      <view class="ga-figure">
+        <image class="ga-img" src="{{item.image}}" mode="aspectFill" lazy-load="true"
+               data-id="{{item.id}}" binderror="onImgError" />
+        <text class="ga-no">{{item.no}}</text>
+      </view>
+      <view class="ga-body">
+        <view class="ga-meta">
+          <text class="ga-tag">{{item.category}}</text>
+          <text class="ga-src">{{item.source}}</text>
+          <text class="ga-sep" wx:if="{{item.region}}">|</text>
+          <text wx:if="{{item.region}}">{{item.region}}</text>
+        </view>
+        <text class="ga-title">{{item.title}}</text>
+        <text class="ga-sum" wx:if="{{item.summary}}">{{item.summary}}</text>
+        <view class="ga-foot">
+          <text class="ga-heat">{{item.sourceCount}} 家媒体报道</text>
+          <text class="ga-origin" catchtap="copyOrigin" data-url="{{item.url}}">复制原文</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="ga-empty" wx:if="{{!cards.length}}">
+      <text>这个分类下没有带封面的条目</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,25 @@
+/* 分类页：页头与横滑筛选为本页特有，列表复用全局设计系统 */
+.region-scroll { margin-top: 28rpx; width: 100%; }
+.region-tabs { display: flex; gap: 14rpx; padding: 4rpx 0 12rpx; }
+.region-tab {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  flex-shrink: 0;
+  padding: 16rpx 28rpx;
+  border-radius: 999rpx;
+  background: var(--card);
+  border: 1rpx solid var(--line);
+  font-size: 26rpx;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.region-tab.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+.region-count {
+  font-size: var(--fs-meta);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+}
+.region-tab.active .region-count { color: rgba(255, 255, 255, 0.7); }
+
+.arrow-cell { display: flex; align-items: center; padding: 30rpx 4rpx 0 8rpx; color: var(--ink-3); }

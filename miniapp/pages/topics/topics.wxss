@@ -1,0 +1,13 @@
+.pick-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28rpx;
+  padding: 20rpx 24rpx;
+  border-radius: var(--radius-sm);
+  background: var(--warm-soft);
+}
+.pick-count { font-size: 27rpx; color: var(--ink-2); }
+.pick-n { font-family: var(--serif); font-size: 34rpx; font-weight: 700; color: var(--accent); }
+.pick-reset { font-size: var(--fs-meta); color: var(--warm); padding: 8rpx 12rpx; }
+.page { padding-bottom: 220rpx; }

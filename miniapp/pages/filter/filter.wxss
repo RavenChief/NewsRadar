@@ -1,0 +1,136 @@
+/* 筛选页：纸底 + 油墨勾选片；勾中时反白（与报头沉色一致） */
+.flt-page { padding-bottom: 220rpx; }
+
+.flt-from {
+  display: inline-block;
+  margin-top: 16rpx;
+  padding: 6rpx 16rpx;
+  font-size: var(--fs-meta);
+  letter-spacing: var(--ls-meta);
+  color: var(--warm);
+  background: var(--warm-soft);
+  border-left: 3rpx solid var(--warm);
+}
+
+.flt-block {
+  margin-top: 40rpx;
+  padding-top: 24rpx;
+  border-top: var(--hairline);
+}
+
+.flt-h {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.flt-h-t {
+  font-family: var(--serif);
+  font-size: 28rpx;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: var(--ls-title);
+}
+
+.flt-h-n {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}
+
+.flt-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14rpx;
+}
+
+.chip {
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+  padding: 14rpx 20rpx;
+  font-size: 24rpx;
+  line-height: 1;
+  color: var(--ink-2);
+  background: var(--card);
+  border: 1rpx solid var(--paper-line);
+  border-radius: var(--radius-sm);
+  transition: background .15s, color .15s, border-color .15s;
+}
+
+.chip:active { background: var(--paper); }
+
+.chip.on {
+  color: var(--on-dark);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.chip-n {
+  font-size: 19rpx;
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}
+
+.chip.on .chip-n { color: var(--on-dark-sub); }
+
+/* 底部操作条 */
+.flt-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22rpx var(--gap) calc(22rpx + env(safe-area-inset-bottom));
+  background: var(--card);
+  border-top: var(--hairline);
+  box-shadow: 0 -6rpx 24rpx rgba(38, 43, 49, 0.06);
+}
+
+.flt-bar-l {
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+}
+
+.flt-bar-n {
+  font-family: var(--serif);
+  font-size: 40rpx;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.flt-bar-t {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}
+
+.flt-bar-r {
+  display: flex;
+  gap: 14rpx;
+}
+
+.flt-btn {
+  padding: 18rpx 28rpx;
+  font-size: 25rpx;
+  letter-spacing: 1rpx;
+  border-radius: var(--radius-sm);
+}
+
+.flt-btn.ghost {
+  color: var(--ink-2);
+  border: 1rpx solid var(--paper-line);
+  background: transparent;
+}
+
+.flt-btn.solid {
+  color: var(--on-dark);
+  background: var(--accent);
+}
+
+.flt-btn.dim { opacity: .38; }

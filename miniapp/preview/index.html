@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NewsRadar · 小程序预览</title>
+<style>
+:root { --bg:#EFEDE6; --ink:#262B31; --paper-line:#C9C6BA; }
+* { box-sizing:border-box; }
+body { margin:0; padding:40px 32px 64px; background:#DAD8D0;
+  font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+.page-head { max-width:1560px; margin:0 auto 30px; }
+.page-head h1 { font-family:"Songti SC",Georgia,serif; font-size:34px; margin:0 0 8px; color:#262B31; }
+.page-head p { margin:0; color:#6A7078; font-size:14px; line-height:1.7; }
+.frames { max-width:1560px; margin:0 auto; display:flex; gap:26px; flex-wrap:wrap; }
+.frame { flex:0 0 auto; }
+.frame-label { font-size:13px; color:#6A7078; margin-bottom:12px; letter-spacing:.5px; }
+.phone { width:390px; min-height:844px; background:var(--bg); border-radius:34px; overflow:hidden;
+  border:9px solid #262B31; box-shadow:0 16px 40px rgba(38,43,49,.26); position:relative;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(90,96,104,.038) 0, rgba(90,96,104,.038) 1px, transparent 1px, transparent 5px),
+    radial-gradient(ellipse at 12% 8%, rgba(120,132,142,.075) 0, transparent 38%),
+    radial-gradient(ellipse at 88% 62%, rgba(104,116,126,.06) 0, transparent 42%); }
+.navbar { height:44px; display:flex; align-items:center; justify-content:center; position:relative;
+  background:#E4E2D9; border-bottom:1px solid #C9C6BA; }
+.nb-title { font-family:"Songti SC",Georgia,serif; font-size:16px; font-weight:600; color:#262B31; }
+.nb-back { position:absolute; left:14px; width:10px; height:10px;
+  border-left:2px solid #262B31; border-bottom:2px solid #262B31; transform:rotate(45deg); }
+.nb-caps { position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(38,43,49,.2); }
+.tabbar { position:absolute; left:0; right:0; bottom:0; height:56px; display:flex;
+  background:rgba(248,246,241,.97); border-top:1px solid rgba(38,43,49,.13); }
+.tb-cell { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }
+.tb-dot { width:7px; height:7px; border-radius:50%; background:rgba(38,43,49,.2); }
+.tb-t { font-size:10px; color:#8A9097; }
+.tb-cell.on .tb-dot { background:#1F4E5F; } .tb-cell.on .tb-t { color:#262B31; font-weight:600; }
+.paper-rail { white-space:nowrap; overflow-x:auto; padding:12px 16px 4px; }
+:root{--bg: #EFEDE6;--card: #F8F6F1;--ink: #262B31;--ink-2: #5A6169;--ink-3: #949AA1;--line: rgba(38, 43, 49, 0.14);--accent: #1F4E5F;--accent-soft: rgba(31, 78, 95, 0.09);--paper: #E4E2D9;--paper-line: #C9C6BA;--warm: #7B6A52;--warm-soft: rgba(123, 106, 82, 0.10);--rust: #9C4A2F;--rust-soft: rgba(156, 74, 47, 0.10);--print: rgba(90, 70, 45, 0.035);--on-dark: #FFFFFF;--on-dark-sub: rgba(255, 255, 255, 0.72);--sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;--serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;--fs-lead: 22.88px;--fs-title: 16.64px;--fs-body: 13.52px;--fs-meta: 10.92px;--ls-lead: -0.21px;--ls-title: -0.10px;--ls-body: 0;--ls-meta: 0.31px;--lh-lead: 1.3;--lh-body: 1.72;--radius: 2.08px;--radius-sm: 1.04px;--gap: 17.68px;--gap-lg: 24.96px;--gap-sm: 10.40px;--hairline: 0.52px solid var(--paper-line);--rule: 1.04px solid var(--ink);--rule-double: 2.60px double var(--ink);}
+/* NewsRadar · 静谧油墨设计系统
+ * 令牌为唯一定义源：颜色 / 字号 / 圆角 / 间距只在这里定义，页面不写硬编码色值。
+ * 风格：低饱和纸底 + 冷调油墨字 + 深青蓝主色 + 赭石点缀 + 双线报头。
+ * 配色取向：降低纸底饱和度让长时间阅读不燥；墨色偏冷灰避免泛黄发浊；
+ *           主强调用深青蓝（油墨印刷感）替代大面积朱红，赭石只用于极小面积点缀。
+ * 纹理全部用 CSS repeating-linear-gradient / radial-gradient 绘制，不依赖图片。
+ */
+
+
+view, text, scroll-view, input { box-sizing: border-box; }
+
+.page { min-height: 100vh; padding-bottom: 41.60px; }
+.container { padding: 0 var(--gap); }
+
+/* ============ 报头 Masthead · 老报纸双线报头 ============
+ * 泛黄纸底 + 上下双线（老报纸刊头规则线）+ 朱红雷达 + 衬线刊名。
+ */
+.masthead {
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(0deg, rgba(90,96,104,.035) 0, rgba(90,96,104,.035) 1px, transparent 1px, transparent 5px);
+  padding: 12.48px var(--gap) 11.44px;
+  border-top: 3.12px double var(--ink);
+  border-bottom: 3.12px double var(--ink);
+}
+.mast-row { display: flex; align-items: center; justify-content: space-between; }
+.mast-brand { display: flex; align-items: center; gap: 8.32px; }
+/* 雷达标记：同心环 + 中心点，纯 CSS 几何 */
+.radar-mark {
+  width: 18.72px; height: 18.72px;
+  border: 1.56px solid var(--accent);
+  border-radius: 50%;
+  position: relative;
+  flex-shrink: 0;
+}
+.radar-mark::before {
+  content: '';
+  position: absolute;
+  left: 2.60px; top: 2.60px; right: 2.60px; bottom: 2.60px;
+  border: 1.04px solid var(--accent);
+  border-radius: 50%;
+  opacity: 0.5;
+}
+.radar-mark::after {
+  content: '';
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 5.20px; height: 5.20px;
+  background: var(--accent);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.mast-name {
+  display: block;
+  font-family: var(--serif);
+  font-size: 22.88px;
+  font-weight: 700;
+  letter-spacing: -0.21px;
+  line-height: 1;
+  color: var(--ink);
+}
+.mast-save {
+  display: flex;
+  align-items: center;
+  gap: 5.20px;
+  padding: 5.20px 10.40px;
+  border: 0.52px solid var(--paper-line);
+  border-radius: 519.48px;
+  font-size: var(--fs-meta);
+  color: var(--ink-2);
+  background: rgba(255, 255, 255, 0.35);
+}
+.mast-save:active { background: rgba(255, 255, 255, 0.7); }
+.mast-save-n {
+  font-family: var(--serif);
+  font-size: 12.48px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.mast-sub {
+  display: flex;
+  align-items: center;
+  gap: 6.24px;
+  margin-top: 6.24px;
+  font-size: var(--fs-meta);
+  letter-spacing: 1.04px;
+  color: var(--warm);
+}
+.mast-tick { width: 12.48px; height: 1.56px; background: var(--accent); border-radius: 1.04px; }
+.mast-dot { color: var(--paper-line); }
+
+/* ============ 搜索 ============ */
+.search {
+  display: flex;
+  align-items: center;
+  height: 43.68px;
+  margin-top: 18.72px;
+  padding: 0 13.52px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 0.52px solid var(--line);
+}
+.search-glyph {
+  width: 13.52px; height: 13.52px;
+  border: 1.56px solid var(--ink-3);
+  border-radius: 50%;
+  position: relative;
+  margin-right: 10.40px;
+  flex-shrink: 0;
+}
+.search-glyph::after {
+  content: '';
+  position: absolute;
+  right: -4.68px; bottom: -3.64px;
+  width: 7.80px; height: 1.56px;
+  background: var(--ink-3);
+  border-radius: 1.04px;
+  transform: rotate(45deg);
+}
+.search-input { flex: 1; font-size: 14.04px; color: var(--ink); }
+.search-ph { color: var(--ink-3); }
+.search-clear { padding: 4.16px; margin-left: 4.16px; flex-shrink: 0; }
+.x-glyph { width: 12.48px; height: 12.48px; position: relative; }
+.x-glyph::before, .x-glyph::after {
+  content: '';
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 13.52px; height: 1.56px;
+  background: var(--ink-3);
+  border-radius: 1.04px;
+}
+.x-glyph::before { transform: translate(-50%, -50%) rotate(45deg); }
+.x-glyph::after { transform: translate(-50%, -50%) rotate(-45deg); }
+
+/* ============ 区块标签 ============ */
+.sec-label {
+  display: flex;
+  align-items: center;
+  gap: 8.32px;
+  margin: 22.88px 0 12.48px;
+}
+.sec-label-t {
+  font-size: 13.52px;
+  font-weight: 600;
+  letter-spacing: 0.52px;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.sec-label-line { flex: 1; height: 1px; background: var(--line); }
+.sec-label-n { font-size: var(--fs-meta); color: var(--ink-3); flex-shrink: 0; }
+
+/* ============ 焦点卡 Lead ============ */
+.lead {
+  position: relative;
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 20.80px 18.72px 17.68px 21.84px;
+  overflow: hidden;
+}
+.lead::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 4.16px;
+  background: var(--accent);
+}
+.lead:active { background: #EFE7D8; }
+.lead-meta { display: flex; align-items: center; gap: 7.28px; }
+.lead-source { font-size: var(--fs-meta); font-weight: 600; letter-spacing: 0.52px; color: var(--accent); }
+.lead-multi {
+  font-size: var(--fs-meta);
+  color: var(--ink-2);
+  padding-left: 7.28px;
+  border-left: 0.52px solid var(--line);
+}
+.lead-title {
+  display: block;
+  margin-top: 10.40px;
+  font-family: var(--serif);
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.52px;
+  color: var(--ink);
+}
+.lead-summary {
+  display: block;
+  margin-top: 9.36px;
+  font-size: var(--fs-body);
+  color: var(--ink-2);
+  line-height: 1.65;
+}
+.lead-foot {
+  display: flex;
+  align-items: center;
+  gap: 5.20px;
+  margin-top: 14.56px;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  color: var(--accent);
+}
+.arrow-glyph {
+  display: inline-block;
+  width: 6.76px; height: 6.76px;
+  border-right: 1.56px solid currentColor;
+  border-bottom: 1.56px solid currentColor;
+  transform: rotate(-45deg);
+}
+
+/* ============ 列表项 News item ============ */
+.news-list { display: flex; flex-direction: column; }
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 11.44px;
+  padding: 15.60px 2.08px;
+  border-bottom: 1px solid var(--line);
+}
+.news-item:active { background: rgba(0, 0, 0, 0.02); }
+.ni-index {
+  font-family: var(--serif);
+  font-size: 15.60px;
+  font-weight: 700;
+  color: var(--ink-3);
+  width: 23.92px;
+  flex-shrink: 0;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.ni-body { flex: 1; min-width: 0; }
+.ni-meta { display: flex; align-items: center; gap: 7.28px; }
+.ni-source { font-size: var(--fs-meta); font-weight: 600; color: var(--accent); }
+.ni-region { font-size: var(--fs-meta); color: var(--ink-3); }
+.ni-title {
+  display: block;
+  margin-top: 5.20px;
+  font-family: var(--serif);
+  font-size: var(--fs-title);
+  font-weight: 600;
+  line-height: 1.42;
+  color: var(--ink);
+}
+.ni-summary {
+  display: block;
+  margin-top: 4.16px;
+  font-size: var(--fs-body);
+  color: var(--ink-2);
+  line-height: 1.55;
+}
+.ni-foot { margin-top: 6.24px; }
+.ni-multi {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  display: inline-flex;
+  align-items: center;
+  gap: 4.16px;
+}
+.ni-multi::before {
+  content: '';
+  width: 4.16px; height: 4.16px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* 书签收藏图标（纯 CSS，无字符） */
+.ni-save { padding: 3.12px 2.08px 3.12px 6.24px; flex-shrink: 0; }
+.bm { width: 11.44px; height: 14.56px; position: relative; }
+.bm::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; right: 0; bottom: 4.16px;
+  border: 1.56px solid var(--ink-3);
+  border-bottom: none;
+  border-radius: 1.56px 1.56px 0 0;
+}
+.bm::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 0;
+  border-left: 5.72px solid transparent;
+  border-right: 5.72px solid transparent;
+  border-top: 7.28px solid var(--ink-3);
+}
+.bm.on::before { border-color: var(--accent); background: var(--accent); }
+.bm.on::after { border-top-color: var(--accent); }
+
+/* ============ 页首大标题（分类/收藏/关于） ============ */
+.intro { padding: 27.04px 0 4.16px; }
+.eyebrow {
+  display: block;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  letter-spacing: 1.56px;
+  color: var(--accent);
+}
+.intro-title {
+  display: block;
+  margin-top: 7.28px;
+  font-family: var(--serif);
+  font-size: 27.04px;
+  font-weight: 700;
+  letter-spacing: -0.52px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.intro-desc {
+  display: block;
+  margin-top: 7.28px;
+  font-size: var(--fs-body);
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+/* ============ 通用卡片 / 空态 / 脚注 ============ */
+.card { background-color: var(--card); border-radius: var(--radius); }
+.card-pad { padding: 16.64px; }
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 83.20px 20.80px;
+}
+.empty-mark {
+  width: 37.44px; height: 45.76px;
+  position: relative;
+  opacity: 0.35;
+}
+.empty-mark::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; right: 0; bottom: 9.36px;
+  border: 2.60px solid var(--ink-3);
+  border-bottom: none;
+  border-radius: 3.12px 3.12px 0 0;
+}
+.empty-mark::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 0;
+  border-left: 18.72px solid transparent;
+  border-right: 18.72px solid transparent;
+  border-top: 22.88px solid var(--ink-3);
+}
+.empty-title {
+  margin-top: 14.56px;
+  font-family: var(--serif);
+  font-size: 17.68px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.empty-desc {
+  margin-top: 6.24px;
+  font-size: var(--fs-body);
+  color: var(--ink-3);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 49.92px;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #FFFFFF;
+  font-size: 14.56px;
+  font-weight: 600;
+  letter-spacing: 0.52px;
+}
+.btn-primary:active { opacity: 0.85; }
+
+.footnote {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  text-align: center;
+  padding: 29.12px 0 12.48px;
+  line-height: 1.6;
+}
+
+/* ============ 数据概览面板 Data strip ============ */
+.data-panel {
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(0deg, rgba(90,96,104,.032) 0, rgba(90,96,104,.032) 1px, transparent 1px, transparent 5px);
+  border: 0.52px solid var(--paper-line);
+  border-radius: var(--radius);
+  padding: 15.60px 14.56px 13.52px;
+  margin-top: 14.56px;
+  box-shadow: inset 0 0 0 1.56px rgba(255,255,255,.25);
+}
+.dp-eyebrow {
+  display: block;
+  font-size: var(--fs-meta);
+  letter-spacing: 1.04px;
+  color: var(--warm);
+}
+.dp-grid {
+  display: flex;
+  align-items: flex-end;
+  margin-top: 11.44px;
+}
+.dp-cell { flex: 1; position: relative; padding-left: 13.52px; }
+.dp-cell:first-child { padding-left: 0; }
+.dp-cell + .dp-cell::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 4.16px; bottom: 4.16px;
+  width: 0.52px;
+  background: var(--paper-line);
+}
+.dp-num {
+  display: block;
+  font-family: var(--serif);
+  font-size: 33.28px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.dp-num small { font-size: 13.52px; font-weight: 600; margin-left: 2.08px; color: var(--ink-2); }
+.dp-label {
+  display: block;
+  margin-top: 6.24px;
+  font-size: var(--fs-meta);
+  color: var(--ink-2);
+}
+.dp-note {
+  display: block;
+  margin-top: 11.44px;
+  padding-top: 9.36px;
+  border-top: 0.52px solid var(--paper-line);
+  font-size: var(--fs-meta);
+  line-height: 1.6;
+  color: var(--warm);
+}
+
+/* ============ 工作流进度 Steps ============ */
+.steps {
+  display: flex;
+  align-items: stretch;
+  margin-top: 14.56px;
+  background: var(--card);
+  border: 0.52px solid var(--line);
+  border-radius: var(--radius);
+  padding: 13.52px 10.40px;
+}
+.step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.step + .step::before {
+  content: '';
+  position: absolute;
+  left: -50%;
+  top: 11.44px;
+  width: 100%;
+  height: 0.52px;
+  background: var(--line);
+}
+.step-n {
+  width: 22.88px; height: 22.88px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg);
+  border: 0.52px solid var(--line);
+  font-family: var(--serif);
+  font-size: 12.48px;
+  font-weight: 700;
+  color: var(--ink-3);
+  position: relative;
+  z-index: 1;
+}
+.step.on .step-n { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+.step.done .step-n { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+.step-t { margin-top: 6.24px; font-size: var(--fs-meta); color: var(--ink-2); }
+.step.on .step-t { color: var(--ink); font-weight: 600; }
+
+/* ============ 流程引导卡 ============ */
+.flow-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12.48px;
+  padding: 15.60px 16.64px;
+  border-radius: var(--radius);
+  background: var(--ink);
+}
+.flow-cta-l { display: flex; flex-direction: column; }
+.flow-cta-t { font-family: var(--serif); font-size: 17.68px; font-weight: 700; color: #FFFFFF; }
+.flow-cta-d { margin-top: 4.16px; font-size: var(--fs-meta); color: rgba(255,255,255,.6); }
+.flow-cta-btn {
+  display: flex; align-items: center; gap: 4.16px;
+  padding: 7.28px 11.44px;
+  border-radius: 519.48px;
+  background: var(--accent);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+.flow-cta:active { opacity: .9; }
+
+/* ============ 多源报道 ============ */
+.multi-card {
+  display: block;
+  padding: 13.52px 14.56px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 0.52px solid var(--line);
+  margin-bottom: 8.32px;
+}
+.multi-top { display: flex; align-items: center; gap: 6.24px; }
+.multi-badge {
+  padding: 3.12px 7.28px;
+  border-radius: 519.48px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.multi-title {
+  display: block;
+  margin-top: 7.28px;
+  font-family: var(--serif);
+  font-size: var(--fs-title);
+  font-weight: 600;
+  line-height: 1.42;
+  color: var(--ink);
+}
+.multi-from {
+  display: block;
+  margin-top: 5.20px;
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  line-height: 1.5;
+}
+
+/* ============ 选题行 Candidate ============ */
+.cand {
+  display: flex;
+  align-items: flex-start;
+  gap: 10.40px;
+  padding: 14.56px 2.08px;
+  border-bottom: 1px solid var(--line);
+}
+.cand:active { background: rgba(0,0,0,.02); }
+.cand-check {
+  width: 20.80px; height: 20.80px;
+  border: 1.04px solid var(--ink-3);
+  border-radius: 5.20px;
+  margin-top: 2.08px;
+  flex-shrink: 0;
+  position: relative;
+}
+.cand.on .cand-check { background: var(--accent); border-color: var(--accent); }
+.cand-check::after {
+  content: '';
+  position: absolute;
+  left: 6.24px; top: 3.12px;
+  width: 5.20px; height: 9.36px;
+  border-right: 1.56px solid #FFFFFF;
+  border-bottom: 1.56px solid #FFFFFF;
+  transform: rotate(45deg);
+  opacity: 0;
+}
+.cand.on .cand-check::after { opacity: 1; }
+.cand-body { flex: 1; min-width: 0; }
+.cand-meta { display: flex; align-items: center; gap: 6.24px; }
+.cand-no { font-family: var(--serif); font-size: 12.48px; font-weight: 700; color: var(--ink-3); }
+.cand-tag {
+  font-size: var(--fs-meta);
+  color: var(--accent);
+  font-weight: 600;
+}
+.cand-tag.plain { color: var(--warm); }
+.cand-title {
+  display: block;
+  margin-top: 5.20px;
+  font-family: var(--serif);
+  font-size: 15.60px;
+  font-weight: 600;
+  line-height: 1.42;
+  color: var(--ink);
+}
+.cand-summary {
+  display: block;
+  margin-top: 4.16px;
+  font-size: var(--fs-body);
+  color: var(--ink-2);
+  line-height: 1.55;
+}
+.cand-reason {
+  display: block;
+  margin-top: 6.24px;
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  line-height: 1.5;
+}
+
+/* 底部固定操作条 */
+.action-bar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  padding: 10.40px var(--gap) calc(10.40px + env(safe-area-inset-bottom));
+  background: rgba(246,245,242,.96);
+  border-top: 0.52px solid var(--line);
+  z-index: 10;
+}
+.action-btn {
+  display: flex; align-items: center; justify-content: center;
+  height: 47.84px;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 15.08px;
+  font-weight: 600;
+  letter-spacing: 0.52px;
+}
+.action-btn:active { opacity: .88; }
+.action-btn.disabled { background: var(--ink-3); }
+.action-hint {
+  display: block;
+  text-align: center;
+  margin-top: 6.24px;
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+}
+
+/* ============ 来龙去脉 Timeline ============ */
+.tl {
+  position: relative;
+  padding-left: 17.68px;
+}
+.tl::before {
+  content: '';
+  position: absolute;
+  left: 4.68px; top: 5.20px; bottom: 5.20px;
+  width: 1.04px;
+  background: var(--paper-line);
+}
+.tl-item { position: relative; padding-bottom: 15.60px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-item::before {
+  content: '';
+  position: absolute;
+  left: -15.60px; top: 4.16px;
+  width: 7.28px; height: 7.28px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 1.56px solid var(--accent);
+  z-index: 1;
+}
+.tl-date { font-family: var(--serif); font-size: 12.48px; font-weight: 700; color: var(--accent); }
+.tl-src { margin-left: 7.28px; font-size: var(--fs-meta); color: var(--ink-3); }
+.tl-title {
+  display: block;
+  margin-top: 4.16px;
+  font-size: 14.56px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.tl-excerpt {
+  display: block;
+  margin-top: 4.16px;
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+/* 短名单卡 */
+.slist-card {
+  display: block;
+  padding: 15.60px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 0.52px solid var(--line);
+  margin-top: 10.40px;
+}
+.slist-card.on { border-color: var(--accent); }
+.slist-top { display: flex; align-items: center; gap: 6.24px; }
+.slist-no {
+  font-family: var(--serif);
+  font-size: 11.44px;
+  font-weight: 700;
+  color: #FFFFFF;
+  background: var(--ink);
+  padding: 2.08px 6.24px;
+  border-radius: 3.12px;
+}
+.slist-card.on .slist-no { background: var(--accent); }
+.slist-flag { font-size: var(--fs-meta); color: var(--warm); }
+.slist-title {
+  display: block;
+  margin-top: 7.28px;
+  font-family: var(--serif);
+  font-size: 17.68px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.slist-meta {
+  display: block;
+  margin-top: 6.24px;
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+}
+
+/* ============ 深度评论正文 ============ */
+.review-head { padding: 22.88px 0 4.16px; }
+.review-kicker {
+  font-size: var(--fs-meta);
+  letter-spacing: 1.56px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.review-title {
+  display: block;
+  margin-top: 9.36px;
+  font-family: var(--serif);
+  font-size: 27.04px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.review-rule {
+  width: 41.60px; height: 2.08px;
+  background: var(--accent);
+  border-radius: 1.04px;
+  margin: 14.56px 0 4.16px;
+}
+.review-meta {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  line-height: 1.6;
+}
+.review-body { margin-top: 16.64px; }
+.review-para {
+  display: block;
+  font-size: 15.60px;
+  line-height: 1.95;
+  color: var(--ink);
+  margin-bottom: 15.60px;
+  text-align: justify;
+}
+
+/* ============ 次级导航入口 ============ */
+.util-nav {
+  display: flex;
+  gap: 8.32px;
+  margin-top: 20.80px;
+}
+.util-link {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12.48px 13.52px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 0.52px solid var(--line);
+  font-size: 14.04px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.util-link:active { background: var(--bg); }
+
+/* ============ 栏目头 Section head ============
+ * 老报纸的栏目名：小字全大写 + 细线 + 右侧计数。
+ */
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: var(--gap-lg);
+  padding-bottom: 7.28px;
+  border-bottom: var(--rule);
+}
+.sec-name {
+  font-family: var(--serif);
+  font-size: 17.68px;
+  font-weight: 700;
+  letter-spacing: 0.52px;
+  color: var(--ink);
+}
+.sec-en {
+  display: block;
+  margin-top: 2.08px;
+  font-size: 9.88px;
+  letter-spacing: 1.56px;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.sec-n {
+  font-family: var(--serif);
+  font-size: 12.48px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.sec-more {
+  font-size: var(--fs-meta);
+  color: var(--accent);
+  margin-left: 5.20px;
+}
+
+/* ============ 分类分栏 Category group ============
+ * 每类一个小节：类名 + 条数 + 列表。类间用发丝线分隔，像报纸分栏。
+ */
+.cat-group { margin-top: var(--gap-lg); }
+.cat-head {
+  display: flex;
+  align-items: center;
+  gap: 7.28px;
+  padding-bottom: 8.32px;
+  border-bottom: var(--hairline);
+}
+.cat-rule { width: 3.12px; height: 15.60px; background: var(--accent); border-radius: 1.56px; flex-shrink: 0; }
+.cat-name {
+  font-family: var(--serif);
+  font-size: 16.64px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cat-count {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============ 条目 News row（分栏式） ============
+ * 报纸分栏感：左侧竖线序号 + 右侧标题摘要，条目间发丝线。
+ */
+.nrow {
+  display: flex;
+  gap: 9.36px;
+  padding: 12.48px 0;
+  border-bottom: var(--hairline);
+}
+.nrow:last-child { border-bottom: none; }
+.nrow-idx {
+  flex-shrink: 0;
+  width: 17.68px;
+  font-family: var(--serif);
+  font-size: 12.48px;
+  font-weight: 700;
+  color: var(--paper-line);
+  font-variant-numeric: tabular-nums;
+  padding-top: 2.08px;
+}
+.nrow-body { flex: 1; min-width: 0; }
+.nrow-title {
+  display: block;
+  font-family: var(--serif);
+  font-size: 15.08px;
+  font-weight: 600;
+  line-height: 1.48;
+  letter-spacing: var(--ls-title);
+  color: var(--ink);
+}
+.nrow-sum {
+  display: block;
+  margin-top: 5.20px;
+  font-size: 12.48px;
+  line-height: 1.68;
+  letter-spacing: var(--ls-body);
+  color: var(--ink-2);
+}
+.nrow-meta {
+  display: flex;
+  align-items: center;
+  gap: 5.20px;
+  margin-top: 6.24px;
+  font-size: var(--fs-meta);
+  letter-spacing: var(--ls-meta);
+  color: var(--ink-3);
+}
+.nrow-src { color: var(--warm); font-weight: 600; }
+.nrow-sep { color: var(--paper-line); }
+/* 列表内「原文」直取入口：靠右，与元信息同一行 */
+.nrow-origin {
+  margin-left: auto;
+  flex-shrink: 0;
+  padding: 1.04px 7.28px;
+  border: 0.52px solid var(--accent);
+  border-radius: var(--radius-sm);
+  font-size: 10.92px;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.6;
+}
+.nrow-origin:active { background: var(--accent-soft); }
+
+/* 热20 行尾缩略图：源站 og:image，压成油墨调，不抢标题 */
+.nrow-thumb {
+  flex: 0 0 auto;
+  width: 78.00px;
+  height: 56.16px;
+  border-radius: 1.04px;
+  border: 0.52px solid var(--paper-line);
+  background: var(--paper);
+  filter: saturate(0.9) contrast(1.02);
+}
+/* 有缩略图后元信息行会变窄：允许换行，但每段不拆字 */
+.nrow-meta { flex-wrap: wrap; row-gap: 3.12px; }
+.nrow-meta text { white-space: nowrap; }
+
+/* ============ 热词条 Keyword ============
+ * 老报纸的关键词行：带序号，像索引条目。
+ */
+.kw {
+  display: flex;
+  align-items: center;
+  gap: 8.32px;
+  padding: 11.44px 0;
+  border-bottom: var(--hairline);
+}
+.kw:last-child { border-bottom: none; }
+.kw-no {
+  flex-shrink: 0;
+  font-family: var(--serif);
+  font-size: 15.60px;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.kw-body { flex: 1; min-width: 0; }
+.kw-word {
+  display: block;
+  font-family: var(--serif);
+  font-size: 16.12px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.kw-meta {
+  display: block;
+  margin-top: 3.12px;
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+}
+
+/* ============ 报纸头条 Paper head ============
+ * 每家报纸一格：报纸名 + 头版标题。做成可横向滚动的报纸架。
+ */
+.paper-rail {
+  margin-top: 12.48px;
+  white-space: nowrap;
+}
+.paper {
+  display: inline-block;
+  width: 218.40px;
+  margin-right: 9.36px;
+  padding: 13.52px 13.52px 12.48px;
+  background: var(--card);
+  border: 0.52px solid var(--paper-line);
+  border-top: 2.08px solid var(--ink);
+  border-radius: 2.08px;
+  vertical-align: top;
+  white-space: normal;
+}
+.paper-name {
+  display: block;
+  font-family: var(--serif);
+  font-size: 14.04px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.52px;
+}
+/* 地区：极简色条 + 小字，不再用彩色标签 */
+.paper-region {
+  display: flex;
+  align-items: center;
+  gap: 4.16px;
+  margin-top: 4.16px;
+  font-size: 9.88px;
+  letter-spacing: 1.04px;
+  color: var(--ink-3);
+}
+.paper-region::before {
+  content: '';
+  width: 10.40px;
+  height: 1.56px;
+  background: var(--accent);
+  border-radius: 1.04px;
+  flex-shrink: 0;
+}
+.paper-rule { height: 1.04px; background: var(--paper-line); margin: 8.32px 0 7.28px; }
+.paper-title {
+  display: block;
+  font-family: var(--serif);
+  font-size: 13.52px;
+  font-weight: 600;
+  line-height: 1.52;
+  letter-spacing: var(--ls-title);
+  color: var(--ink);
+}
+.paper-sum {
+  display: block;
+  margin-top: 5.20px;
+  font-size: 11.44px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+/* ============ 区域标签 Region tag ============
+ * 用中性暖棕底 + 左侧色条区分地区，避免彩色标签破坏报纸克制感。
+ */
+.rtag {
+  display: inline-block;
+  padding: 1.56px 6.24px;
+  border-radius: 2.08px;
+  font-size: 9.88px;
+  letter-spacing: 0.52px;
+  background: var(--warm-soft);
+  color: var(--warm);
+  border-left: 1.56px solid var(--paper-line);
+}
+.rtag.hot {
+  background: var(--rust-soft);
+  color: var(--rust);
+  border-left-color: var(--rust);
+}
+
+/* ============ 频道卡 Channel card ============
+ * 首页两大频道入口：像报纸的版面对开，左科技右地缘。
+ */
+.ch-grid {
+  display: flex;
+  gap: 8.32px;
+  margin-top: 12.48px;
+}
+.ch-card {
+  flex: 1;
+  min-width: 0;
+  padding: 13.52px 12.48px 11.44px;
+  background: var(--card);
+  border: 0.52px solid var(--paper-line);
+  border-top: 2.60px solid var(--ink);
+  border-radius: 2.08px;
+}
+.ch-card-k {
+  display: block;
+  font-size: 9.36px;
+  letter-spacing: 2.08px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.ch-card-t {
+  display: block;
+  margin-top: 4.16px;
+  font-family: var(--serif);
+  font-size: 18.72px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.ch-card-n {
+  display: block;
+  margin-top: 3.12px;
+  font-size: 10.40px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.ch-card-kw {
+  display: inline-block;
+  margin-top: 7.28px;
+  margin-right: 4.16px;
+  padding: 2.08px 6.24px;
+  border-radius: 2.08px;
+  background: var(--warm-soft);
+  color: var(--warm);
+  font-size: 9.88px;
+}
+.ch-card:active { background: var(--paper); }
+
+/* ============ 详情页标签 ============ */
+.article-tags {
+  display: flex;
+  align-items: center;
+  gap: 5.20px;
+  margin-top: 10.40px;
+  flex-wrap: wrap;
+}
+.kw-tags {
+  display: flex;
+  align-items: center;
+  gap: 5.20px;
+  margin-top: 11.44px;
+  flex-wrap: wrap;
+}
+.kw-tag {
+  padding: 3.12px 8.32px;
+  border: 0.52px solid var(--paper-line);
+  border-radius: 2.08px;
+  font-size: 10.92px;
+  color: var(--warm);
+  background: var(--card);
+}
+
+/* ============ 报头信息栏 Masthead meta ============
+ * 老报纸刊头的日期行：左日期 · 右版次与期号，中间细线分隔。
+ */
+.mast-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 7.28px;
+  padding-top: 6.24px;
+  border-top: 0.52px solid var(--paper-line);
+  font-size: 10.40px;
+  letter-spacing: var(--ls-meta);
+  color: var(--warm);
+}
+.mast-meta-l { display: flex; align-items: center; gap: 5.20px; }
+.mast-meta-r { display: flex; align-items: center; gap: 5.20px; color: var(--ink-3); }
+.mast-ed {
+  font-family: var(--serif);
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.52px;
+}
+
+/* ============ 头版头条 Front page lead ============
+ * 报纸头版：眉题 + 超大衬线标题 + 导语 + 来源行，底部双线收口。
+ */
+.front {
+  padding: 17.68px 0 15.60px;
+  border-bottom: var(--rule-double);
+}
+.front-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7.28px;
+  margin-bottom: 10.40px;
+}
+.front-kicker-t {
+  font-size: 10.40px;
+  font-weight: 700;
+  letter-spacing: 2.60px;
+  color: var(--rust);
+}
+.front-kicker-line {
+  flex: 1;
+  height: 0.52px;
+  background: var(--paper-line);
+}
+.front-kicker-c {
+  font-size: 10.40px;
+  letter-spacing: 1.04px;
+  color: var(--warm);
+}
+.front-title {
+  display: block;
+  font-family: var(--serif);
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  line-height: var(--lh-lead);
+  letter-spacing: var(--ls-lead);
+  color: var(--ink);
+}
+.front-sum {
+  display: block;
+  margin-top: 10.40px;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-body);
+  color: var(--ink-2);
+}
+.front-meta {
+  display: flex;
+  align-items: center;
+  gap: 6.24px;
+  margin-top: 10.40px;
+  font-size: var(--fs-meta);
+  letter-spacing: var(--ls-meta);
+  color: var(--ink-3);
+}
+.front-src {
+  color: var(--warm);
+  font-weight: 600;
+}
+.front-dot { color: var(--paper-line); }
+
+/* 头版配图占位：纯 CSS 纸面压印，不依赖图片 */
+.front-plate {
+  position: relative;
+  height: 114.40px;
+  margin-bottom: 13.52px;
+  background: var(--card);
+  border: 0.52px solid var(--paper-line);
+  overflow: hidden;
+}
+/* 压印纹理：斜向细线 + 中心刊徽 */
+.front-plate::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(90,96,104,.06) 0, rgba(90,96,104,.06) 1px, transparent 1px, transparent 7px);
+}
+.front-plate::after {
+  content: '';
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 40.56px; height: 40.56px;
+  margin: -20.28px 0 0 -20.28px;
+  border: 1.04px solid var(--paper-line);
+  border-radius: 50%;
+}
+.front-plate-mark {
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 5.20px; height: 5.20px;
+  margin: -2.60px 0 0 -2.60px;
+  background: var(--rust);
+  border-radius: 50%;
+  z-index: 1;
+}
+.front-plate-cap {
+  position: absolute;
+  left: 10.40px; bottom: 8.32px;
+  font-size: 9.88px;
+  letter-spacing: 1.56px;
+  color: var(--paper-line);
+  z-index: 1;
+}
+
+/* ============ 时效标签 ============ */
+.front-time {
+  color: var(--warm);
+  font-variant-numeric: tabular-nums;
+}
+.ni-time-row {
+  margin-top: 4.16px;
+}
+.ni-time {
+  font-size: 10.40px;
+  letter-spacing: 0.31px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============ 今日状态条 Day strip ============
+ * 每日重新出题，此处标明日期与流程阶段，避免用昨天的选题冒充今天。
+ */
+.day-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8.32px;
+  margin-top: 12.48px;
+  padding: 9.36px 12.48px;
+  background: var(--paper);
+  border-left: 2.60px solid var(--accent);
+}
+.day-l { display: flex; flex-direction: column; gap: 3.12px; min-width: 0; }
+.day-date {
+  font-family: var(--serif);
+  font-size: 14.04px;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.day-stage {
+  font-size: 10.92px;
+  color: var(--warm);
+  letter-spacing: 0.21px;
+}
+.day-run {
+  font-size: 9.36px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+/* ============ 功能键 Quick Views（首屏四个入口，每个键跳独立页面） ============
+ * 形态沿用报纸的「栏目票」：左侧一道油墨竖线 + 拉丁小标 + 中文衬线名，
+ * 不做圆角卡片，避免与整体版面语汇冲突。
+ */
+.key-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6.24px;
+  margin-top: 3.12px;
+}
+
+.key-card {
+  width: calc(50% - 3.12px);
+  box-sizing: border-box;
+  padding: 10.40px 9.36px 9.36px;
+  background: var(--card);
+  border: 0.52px solid var(--paper-line);
+  border-left: 2.08px solid var(--accent);
+  border-radius: var(--radius-sm);
+}
+
+.key-card:active { background: var(--paper); }
+
+.key-card.on {
+  border-left-color: var(--rust);
+  background: var(--rust-soft);
+}
+
+.key-k {
+  display: block;
+  font-size: 8.84px;
+  letter-spacing: 1.14px;
+  color: var(--ink-3);
+  text-transform: uppercase;
+}
+
+.key-t {
+  display: block;
+  margin-top: 3.12px;
+  font-family: var(--serif);
+  font-size: 15.60px;
+  font-weight: 700;
+  letter-spacing: var(--ls-title);
+  color: var(--ink);
+}
+
+.key-n {
+  display: block;
+  margin-top: 3.12px;
+  font-size: 9.88px;
+  color: var(--ink-3);
+  letter-spacing: var(--ls-meta);
+}
+
+.key-card.on .key-n { color: var(--rust); }
+
+/* 首页筛选回显条 */
+.flt-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6.24px;
+  margin-top: 17.68px;
+  padding: 9.36px 10.40px;
+  background: var(--accent-soft);
+  border-left: 2.08px solid var(--accent);
+}
+
+.flt-strip-l { flex: 1; min-width: 0; }
+
+.flt-strip-t {
+  display: block;
+  font-size: 11.96px;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flt-strip-n {
+  display: block;
+  margin-top: 2.08px;
+  font-size: 9.88px;
+  color: var(--accent);
+  letter-spacing: var(--ls-meta);
+}
+
+.flt-strip-btns {
+  display: flex;
+  flex: none;
+  gap: 9.36px;
+}
+
+.flt-strip-x {
+  font-size: 10.92px;
+  color: var(--accent);
+  padding: 3.12px 0;
+}
+
+</style></head><body>
+<div class="page-head">
+  <h1>NewsRadar · 微信小程序预览</h1>
+  <p>老报纸质感 · 20 条今日最热 · 154 条分类新闻 ·
+     47 家来源报纸 · 摘要 100% 中文化</p>
+</div>
+<div class="frames"><div class="frame"><div class="frame-label">01 · 今日（概览 · 频道 · 最热 · 分类）</div><div class="phone"><div class="masthead">
+  <div class="mast-row">
+    <div class="mast-brand"><div class="radar-mark"></div><span class="mast-name">NewsRadar</span></div>
+    <div class="mast-save"><span>收藏</span><span class="mast-save-n">0</span></div>
+  </div>
+  <div class="mast-sub"><div class="mast-tick"></div><span>THE DAILY BRIEF</span>
+  <span class="mast-dot">·</span><span>2026-12-07</span></div>
+  <div class="mast-meta">
+    <div class="mast-meta-l"><span>每日新闻热点</span><span class="mast-dot">·</span><span>47 家信源</span></div>
+    <div class="mast-meta-r"><span>NO.20261207</span><span class="mast-dot">·</span><span class="mast-ed">今日头版</span></div>
+  </div>
+</div>
+<div class="container">
+  <div class="data-panel">
+    <span class="dp-eyebrow">TODAY AT A GLANCE · 今日一览</span>
+    <div class="dp-grid">
+      <div class="dp-cell"><span class="dp-num">154</span><span class="dp-label">采集新闻</span></div>
+      <div class="dp-cell"><span class="dp-num">47</span><span class="dp-label">来源报纸</span></div>
+      <div class="dp-cell"><span class="dp-num">122</span><span class="dp-label">聚类事件</span></div>
+    </div>
+  </div>
+  <div class="sec-head"><div><span class="sec-name">频道</span><span class="sec-en">Channels</span></div></div>
+  <div class="ch-grid">
+    <div class="ch-card"><span class="ch-card-k">TECH</span><span class="ch-card-t">科技</span>
+      <span class="ch-card-n">46 条 · 18 家</span>
+      <span class="ch-card-kw">幂等键</span><span class="ch-card-kw">AI</span><span class="ch-card-kw">视频API</span></div>
+    <div class="ch-card"><span class="ch-card-k">GEO</span><span class="ch-card-t">地缘政治</span>
+      <span class="ch-card-n">65 条 · 27 家</span>
+      <span class="ch-card-kw">战争</span><span class="ch-card-kw">军事</span><span class="ch-card-kw">制裁</span></div>
+  </div>
+  <div class="front">
+  <div class="front-plate"><div class="front-plate-mark"></div>
+  <span class="front-plate-cap">NEWSRADAR · FRONT PAGE</span></div>
+  <div class="front-kicker"><span class="front-kicker-t">头条</span>
+  <div class="front-kicker-line"></div>
+  <span class="front-kicker-c">地缘政治与战争</span></div>
+  <span class="front-title">F-16墜荷莫茲海峽附近</span>
+  <span class="front-sum">美国军方：另一美军飞机「错误锁定」。</span>
+  <div class="front-meta"><span class="front-src">联合报</span>
+  <span class="front-dot">·</span><span>台湾地区</span></div>
+</div>
+  <div class="sec-head"><div><span class="sec-name">今日最热 20 条</span><span class="sec-en">Most Read</span></div><span class="sec-n">20 条</span></div>
+  <div class="nrow"><span class="nrow-idx">01</span><div class="nrow-body"><span class="nrow-title">F-16墜荷莫茲海峽附近</span><span class="nrow-sum">美国军方：另一美军飞机「错误锁定」。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div><div class="nrow"><span class="nrow-idx">02</span><div class="nrow-body"><span class="nrow-title">美军称坠毁F-16系遭美军飞机误击</span><span class="nrow-sum">美军称F-16战机在演习中被友军误击坠毁。</span><div class="nrow-meta"><span class="nrow-src">新华网</span><span class="nrow-sep">|</span><span>中国大陆</span></div></div></div><div class="nrow"><span class="nrow-idx">03</span><div class="nrow-body"><span class="nrow-title">也门胡塞武装称袭击沙特利雅得地标性建筑</span><span class="nrow-sum">也门胡塞武装袭击沙特利雅得地标性建筑。</span><div class="nrow-meta"><span class="nrow-src">新华网</span><span class="nrow-sep">|</span><span>中国大陆</span></div></div></div><div class="nrow"><span class="nrow-idx">04</span><div class="nrow-body"><span class="nrow-title">美军证实F-16飞行员因友机误瞄准紧急弹射</span><span class="nrow-sum">美军F-16飞行员因友机错误瞄准紧急弹射。</span><div class="nrow-meta"><span class="nrow-src">新华网</span><span class="nrow-sep">|</span><span>中国大陆</span></div></div></div><div class="nrow"><span class="nrow-idx">05</span><div class="nrow-body"><span class="nrow-title">冈比亚总统巴罗赢得第三个任期</span><span class="nrow-sum">冈比亚总统巴罗成功连任，获得第三个任期。</span><div class="nrow-meta"><span class="nrow-src">新华网</span><span class="nrow-sep">|</span><span>中国大陆</span></div></div></div>
+  <div class="sec-head"><div><span class="sec-name">分类速览</span><span class="sec-en">By Section</span></div><span class="sec-n">8 类</span></div>
+  <div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">地缘政治与战争</span><span class="cat-count">52 条 · 25 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">以色列最大反对党党首向总统报告可组建联合政府</span><span class="nrow-sum">以色列最大反对党党首向总统报告能组建联合政府 。</span><div class="nrow-meta"><span class="nrow-src">NHK 日本放送协会</span><span class="nrow-sep">|</span><span>日本</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">DOJ 调查黄爱丽可能违反外国代理人规定</span><span class="nrow-sum">DOJ 调查黄爱丽可能违反外国代理人规定。</span><div class="nrow-meta"><span class="nrow-src">CBS News 哥伦比亚广播公司</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">F-16墜荷莫茲海峽附近</span><span class="nrow-sum">美国军方：另一美军飞机「错误锁定」。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">科技</span><span class="cat-count">45 条 · 18 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">幂等键：AI 视频 API 中节省成本的小细节</span><span class="nrow-sum">幂等键在 AI 视频 API 中使用，确保重复请求不产生额外费用。</span><div class="nrow-meta"><span class="nrow-src">Dev.to</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">如何在终端中使用Kimi进行编码</span><span class="nrow-sum">Kimi用户在终端中进行编码的方法。</span><div class="nrow-meta"><span class="nrow-src">Dev.to</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">论证搜索排序提升至83.83：ArguAna排行榜首位Darwin-180B-RSI-R3可直接通过API验证</span><span class="nrow-sum">ArguAna排行榜首位的Darwin-180B-RSI-R3在论证搜索排序中提升至83.83，可通过API验证。</span><div class="nrow-meta"><span class="nrow-src">Dev.to</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">其他</span><span class="cat-count">22 条 · 15 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">今高溫逾32度 吳德榮：明起鋒面、東北季風接續影響北台變天轉雨轉涼</span><span class="nrow-sum">吳德榮預報，明日鋒面及東北季風影響北台，天氣轉變，降雨降溫。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">以色列前国防军司令伊森科特宣布组建政府</span><span class="nrow-sum">以色列前国防军司令伊森科特宣布组建政府。</span><div class="nrow-meta"><span class="nrow-src">NPR 美国国家公共广播</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">盖迪·艾森科特：欲推翻内塔尼亚胡的人</span><span class="nrow-sum">盖迪·艾森科特试图推翻本雅明·内塔尼亚胡，其历程通过图片展示。</span><div class="nrow-meta"><span class="nrow-src">Der Spiegel 明镜（德国）</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">财经</span><span class="cat-count">15 条 · 10 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">美司法部長稱無證據顯示黃仁勳或輝達犯罪 股價追蹤合約反彈</span><span class="nrow-sum">美国司法部长称无证据显示黄仁勋或英伟达犯罪，英伟达股价追踪合约反弹。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">美联储加息决定预测占多数 来年政策利率展望引关注</span><span class="nrow-sum">市场预测美联储将加息，关注明年政策利率走向。</span><div class="nrow-meta"><span class="nrow-src">NHK 日本放送协会</span><span class="nrow-sep">|</span><span>日本</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">苹果攻光通讯 广宇扮奇兵 收益将爆发</span><span class="nrow-sum">苹果进军光通讯领域 广宇公司助力 收入预计大幅增长。</span><div class="nrow-meta"><span class="nrow-src">经济日报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div></div>
+</div><div class="tabbar"><div class="tb-cell on"><span class="tb-dot"></span><span class="tb-t">今日</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">选题</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">脉络</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">深评</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">收藏</span></div></div></div></div>
+<div class="frame"><div class="frame-label">02 · 科技频道（5 热词 + 信源头条）</div><div class="phone"><div class="navbar"><span class="nb-back"></span><span class="nb-title">科技频道</span><span class="nb-caps"></span></div>
+<div class="container">
+  <div class="ch-head"><span class="ch-kicker">TECH · 科技</span><span class="ch-title">科技频道</span>
+  <div class="ch-meta"><span>46 条报道</span><span class="ch-dot">·</span><span>18 家科技信源</span></div></div>
+  <div class="sec-head"><div><span class="sec-name">今日热词</span><span class="sec-en">Top Keywords</span></div><span class="sec-n">5 条</span></div>
+  <div class="kw-list"><div class="kw"><span class="kw-no">1</span><div class="kw-body"><span class="kw-word">幂等键</span><span class="kw-meta">1 条相关报道 · 1 家信源提及</span></div></div><div class="kw"><span class="kw-no">2</span><div class="kw-body"><span class="kw-word">AI</span><span class="kw-meta">1 条相关报道 · 1 家信源提及</span></div></div><div class="kw"><span class="kw-no">3</span><div class="kw-body"><span class="kw-word">视频API</span><span class="kw-meta">1 条相关报道 · 1 家信源提及</span></div></div><div class="kw"><span class="kw-no">4</span><div class="kw-body"><span class="kw-word">成本</span><span class="kw-meta">1 条相关报道 · 1 家信源提及</span></div></div><div class="kw"><span class="kw-no">5</span><div class="kw-body"><span class="kw-word">Kimi</span><span class="kw-meta">1 条相关报道 · 1 家信源提及</span></div></div></div>
+  <div class="jump-card"><div class="jump-l"><span class="jump-t">各报纸科技头条</span>
+  <span class="jump-d">18 家科技媒体的今日头版</span></div><div class="jump-arrow"></div></div>
+  <div class="sec-head"><div><span class="sec-name">信源头条</span><span class="sec-en">Front Pages</span></div><span class="sec-n">18 家</span></div>
+</div>
+<div class="paper-rail"><div class="paper"><span class="paper-name">Ars Technica</span><span class="paper-region">欧美</span><div class="paper-rule"></div><span class="paper-title">Prime Video 在巴西 CCXP 发布 Vought Rising 预告片</span><span class="paper-sum">Prime Video 在巴西 CCXP 展会上发布 Vought Rising 预告片。</span></div><div class="paper"><span class="paper-name">Autocar</span><span class="paper-region">欧美</span><div class="paper-rule"></div><span class="paper-title">冬季不再像以前那样了——是否需要重新考虑冬季轮胎？</span><span class="paper-sum">Autocar探讨冬季气候变化是否需要更换冬季轮胎。</span></div><div class="paper"><span class="paper-name">Car Watch</span><span class="paper-region">日本</span><div class="paper-rule"></div><span class="paper-title">日下部保雄悠闲地参观了邓禄普白河工厂</span><span class="paper-sum">日下部保雄参观了邓禄普白河工厂。</span></div><div class="paper"><span class="paper-name">Dev.to</span><span class="paper-region">欧美</span><div class="paper-rule"></div><span class="paper-title">幂等键：AI 视频 API 中节省成本的小细节</span><span class="paper-sum">幂等键在 AI 视频 API 中使用，确保重复请求不产生额外费用。</span></div><div class="paper"><span class="paper-name">Fast Company</span><span class="paper-region">欧美</span><div class="paper-rule"></div><span class="paper-title">宜家推出可作为雕塑的新型音箱</span><span class="paper-sum">宜家推出新音箱产品，兼具音响和雕塑功能。</span></div><div class="paper"><span class="paper-name">Hacker News</span><span class="paper-region">欧美</span><div class="paper-rule"></div><span class="paper-title">Claude 自行燃烧自己的代币编写错误报告</span><span class="paper-sum">Anthropic 的 Claude 自行燃烧代币生成 bug 报告 。</span></div></div>
+<div class="container"><div class="sec-head"><div><span class="sec-name">全部报道</span><span class="sec-en">All Reports</span></div><span class="sec-n">46 条</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">Prime Video 在巴西 CCXP 发布 Vought Rising 预告片</span><span class="nrow-sum">Prime Video 在巴西 CCXP 展会上发布 Vought Rising 预告片。</span><div class="nrow-meta"><span class="nrow-src">Ars Technica</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">冬季不再像以前那样了——是否需要重新考虑冬季轮胎？</span><span class="nrow-sum">Autocar探讨冬季气候变化是否需要更换冬季轮胎。</span><div class="nrow-meta"><span class="nrow-src">Autocar</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">日下部保雄悠闲地参观了邓禄普白河工厂</span><span class="nrow-sum">日下部保雄参观了邓禄普白河工厂。</span><div class="nrow-meta"><span class="nrow-src">Car Watch</span><span class="nrow-sep">|</span><span>日本</span></div></div></div><div class="nrow"><span class="nrow-idx">4</span><div class="nrow-body"><span class="nrow-title">幂等键：AI 视频 API 中节省成本的小细节</span><span class="nrow-sum">幂等键在 AI 视频 API 中使用，确保重复请求不产生额外费用。</span><div class="nrow-meta"><span class="nrow-src">Dev.to</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">5</span><div class="nrow-body"><span class="nrow-title">宜家推出可作为雕塑的新型音箱</span><span class="nrow-sum">宜家推出新音箱产品，兼具音响和雕塑功能。</span><div class="nrow-meta"><span class="nrow-src">Fast Company</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">6</span><div class="nrow-body"><span class="nrow-title">Claude 自行燃烧自己的代币编写错误报告</span><span class="nrow-sum">Anthropic 的 Claude 自行燃烧代币生成 bug 报告 。</span><div class="nrow-meta"><span class="nrow-src">Hacker News</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="tabbar"><div class="tb-cell on"><span class="tb-dot"></span><span class="tb-t">今日</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">选题</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">脉络</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">深评</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">收藏</span></div></div></div></div>
+<div class="frame"><div class="frame-label">03 · 各报纸头条（按地区分栏）</div><div class="phone"><div class="navbar"><span class="nb-back"></span><span class="nb-title">各报纸头条</span><span class="nb-caps"></span></div>
+<div class="container">
+  <div class="ch-head"><span class="ch-kicker">FRONT PAGES · 各报头版</span><span class="ch-title">各报纸头条</span>
+  <div class="ch-meta"><span>47 家报纸</span><span class="ch-dot">·</span><span>47 条头条</span></div></div>
+  <div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">中国大陆</span><span class="cat-count">3 家</span></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">新华网</span><span class="nrow-sep">|</span><span>中国大陆</span></div><span class="nrow-title" style="margin-top:8rpx">美军称坠毁F-16系遭美军飞机误击</span><span class="nrow-sum">美军称F-16战机在演习中被友军误击坠毁。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">观察者网</span><span class="nrow-sep">|</span><span>中国大陆</span></div><span class="nrow-title" style="margin-top:8rpx">台积电赴美六年为美国就业梦努力</span><span class="nrow-sum">台积电赴美六载，致力于创造美国就业机会。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">财新网</span><span class="nrow-sep">|</span><span>中国大陆</span></div><span class="nrow-title" style="margin-top:8rpx">反腐记｜沈晓明落马 孟庆丰被查</span><span class="nrow-sum">新闻讲述了中国反腐行动中，沈晓明和孟庆丰被调查的消息。</span></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">台湾地区</span><span class="cat-count">3 家</span></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">中央通讯社 CNA</span><span class="nrow-sep">|</span><span>台湾地区</span></div><span class="nrow-title" style="margin-top:8rpx">美股延长交易今上路 对台股、台湾投资人影响如何？</span><span class="nrow-sum">美股延长交易今日实施 台股及台湾投资者将受影响。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">经济日报</span><span class="nrow-sep">|</span><span>台湾地区</span></div><span class="nrow-title" style="margin-top:8rpx">苹果攻光通讯有望带动CPO快速崛起鸿海将成大赢家</span><span class="nrow-sum">苹果进军光通讯领域，有望推动CPO技术快速发展，鸿海将成为主要受益者。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div><span class="nrow-title" style="margin-top:8rpx">F-16墜荷莫茲海峽附近</span><span class="nrow-sum">美国军方：另一美军飞机「错误锁定」。</span></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">其他华语</span><span class="cat-count">1 家</span></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">联合早报（新加坡）</span><span class="nrow-sep">|</span><span>其他华语</span></div><span class="nrow-title" style="margin-top:8rpx">艾森科特宣布组阁成功 内坦亚胡长期执政或告终</span><span class="nrow-sum">艾森科特宣布组阁成功 内坦亚胡长期执政可能结束。</span></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">日本</span><span class="cat-count">12 家</span></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">Car Watch</span><span class="nrow-sep">|</span><span>日本</span></div><span class="nrow-title" style="margin-top:8rpx">日下部保雄悠闲地参观了邓禄普白河工厂</span><span class="nrow-sum">日下部保雄参观了邓禄普白河工厂。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">ITmedia</span><span class="nrow-sep">|</span><span>日本</span></div><span class="nrow-title" style="margin-top:8rpx">谷歌与Mozilla加速PQC支持 Chrome计划2027年3月停用部分传统加密证书</span><span class="nrow-sum">谷歌与Mozilla加速推进Web浏览器PQC技术，Chrome计划2027年3月不再信任部分传统加密证书。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">Impress Watch</span><span class="nrow-sep">|</span><span>日本</span></div><span class="nrow-title" style="margin-top:8rpx">西田宗千佳的未来之旅：AWS在AI代理时代仍是关键基础设施</span><span class="nrow-sum">西田宗千佳讨论AI代理时代，强调AWS在CPU、安全和开放模型方面的优势。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">MONOist</span><span class="nrow-sep">|</span><span>日本</span></div><span class="nrow-title" style="margin-top:8rpx">停止的机器为何重启～仅切断电源为何仍有‘残留能量</span><span class="nrow-sum">机器停止后为何重新启动，切断电源为何仍有‘残留能量’？。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">NHK 日本放送协会</span><span class="nrow-sep">|</span><span>日本</span></div><span class="nrow-title" style="margin-top:8rpx">以色列最大反对党党首向总统报告可组建联合政府</span><span class="nrow-sum">以色列最大反对党党首向总统报告能组建联合政府 。</span></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">欧美</span><span class="cat-count">28 家</span></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">Ars Technica</span><span class="nrow-sep">|</span><span>欧美</span></div><span class="nrow-title" style="margin-top:8rpx">Prime Video 在巴西 CCXP 发布 Vought Rising 预告片</span><span class="nrow-sum">Prime Video 在巴西 CCXP 展会上发布 Vought Rising 预告片。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">Autocar</span><span class="nrow-sep">|</span><span>欧美</span></div><span class="nrow-title" style="margin-top:8rpx">前威廉姆斯F1机械师拯救了这辆MGB</span><span class="nrow-sum">前威廉姆斯F1机械师修复了一辆MGB。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">BBC News</span><span class="nrow-sep">|</span><span>欧美</span></div><span class="nrow-title" style="margin-top:8rpx">埃森科特告知以色列总统已准备好组阁并将继续谈判</span><span class="nrow-sum">埃森科特告知以色列总统已准备好组阁并将继续谈判。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">Bloomberg 彭博</span><span class="nrow-sep">|</span><span>欧美</span></div><span class="nrow-title" style="margin-top:8rpx">美国挫败日本扩大爱国者导弹生产的努力</span><span class="nrow-sum">美国阻止了日本扩大爱国者导弹生产计划。</span></div></div><div class="nrow"><div class="paper-mark"></div><div class="nrow-body"><div class="nrow-meta"><span class="nrow-src">CBS News 哥伦比亚广播公司</span><span class="nrow-sep">|</span><span>欧美</span></div><span class="nrow-title" style="margin-top:8rpx">DOJ 调查黄爱丽可能违反外国代理人规定</span><span class="nrow-sum">DOJ 调查黄爱丽可能违反外国代理人规定。</span></div></div></div>
+</div><div class="tabbar"><div class="tb-cell on"><span class="tb-dot"></span><span class="tb-t">今日</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">选题</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">脉络</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">深评</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">收藏</span></div></div></div></div>
+<div class="frame"><div class="frame-label">04 · 地缘政治（中国亚洲视角 + 冲突）</div><div class="phone"><div class="navbar"><span class="nb-back"></span><span class="nb-title">地缘政治</span><span class="nb-caps"></span></div>
+<div class="container">
+  <div class="ch-head"><span class="ch-kicker">GEO · 地缘政治</span><span class="ch-title">地缘政治频道</span>
+  <div class="ch-meta"><span>65 条报道</span><span class="ch-dot">·</span><span>27 家信源</span></div></div>
+  <div class="sec-head"><div><span class="sec-name">中国 · 亚洲视角</span><span class="sec-en">China &amp; Asia</span></div><span class="sec-n">35 条 / 13 家</span></div>
+</div>
+<div class="paper-rail"><div class="paper"><span class="paper-name">NHK 日本放送协会</span><span class="paper-region">日本</span><div class="paper-rule"></div><span class="paper-title">以色列最大反对党党首向总统报告可组建联合政府</span><span class="paper-sum">以色列最大反对党党首向总统报告能组建联合政府 。</span></div><div class="paper"><span class="paper-name">中央通讯社 CNA</span><span class="paper-region">台湾地区</span><div class="paper-rule"></div><span class="paper-title">美股延长交易今上路 对台股、台湾投资人影响如何？</span><span class="paper-sum">美股延长交易今日实施 台股及台湾投资者将受影响。</span></div><div class="paper"><span class="paper-name">新华网</span><span class="paper-region">中国大陆</span><div class="paper-rule"></div><span class="paper-title">艾森科特宣布成功组建以色列政府并将提交议会批准</span><span class="paper-sum">艾森科特成功组建以色列政府并将提交议会批准。</span></div><div class="paper"><span class="paper-name">日本経済新聞 Nikkei</span><span class="paper-region">日本</span><div class="paper-rule"></div><span class="paper-title">以色列反对党达成新政府成立共识 内塔尼亚胡或将下台</span><span class="paper-sum">以色列反对党达成新政权共识 内塔尼亚胡退位。</span></div><div class="paper"><span class="paper-name">日経クロステック Nikkei XTech</span><span class="paper-region">日本</span><div class="paper-rule"></div><span class="paper-title">巨大土石流袭击发电站和城镇</span><span class="paper-sum">100米高土石流侵袭发电站及城镇，造成严重破坏。</span></div><div class="paper"><span class="paper-name">時事通信 Jiji</span><span class="paper-region">日本</span><div class="paper-rule"></div><span class="paper-title">野党党首提交组阁报告 内塔尼亚胡或将卸任—以色列</span><span class="paper-sum">野党党首提交组阁报告 内塔尼亚胡退阵 公布组阁结果。</span></div></div>
+<div class="container">
+  <div class="sec-head"><div><span class="sec-name">战争与冲突</span><span class="sec-en">Wars &amp; Conflicts</span></div><span class="sec-n">52 条</span></div>
+  <div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">以色列最大反对党党首向总统报告可组建联合政府</span><span class="nrow-sum">以色列最大反对党党首向总统报告能组建联合政府 。</span><div class="nrow-meta"><span class="nrow-src">NHK 日本放送协会</span><span class="nrow-sep">|</span><span>日本</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">DOJ 调查黄爱丽可能违反外国代理人规定</span><span class="nrow-sum">DOJ 调查黄爱丽可能违反外国代理人规定。</span><div class="nrow-meta"><span class="nrow-src">CBS News 哥伦比亚广播公司</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">F-16墜荷莫茲海峽附近</span><span class="nrow-sum">美国军方：另一美军飞机「错误锁定」。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div><div class="nrow"><span class="nrow-idx">4</span><div class="nrow-body"><span class="nrow-title">美军拦截企图打破伊朗封锁的油轮</span><span class="nrow-sum">美军拦截伊朗封锁霍尔木兹海峡的油轮。</span><div class="nrow-meta"><span class="nrow-src">The Hill 国会山报</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">5</span><div class="nrow-body"><span class="nrow-title">F-16 战斗机因‘错误瞄准’坠毁，军方称</span><span class="nrow-sum">美国飞机错误瞄准导致 F-16 战斗机坠毁。</span><div class="nrow-meta"><span class="nrow-src">The Guardian 卫报</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">6</span><div class="nrow-body"><span class="nrow-title">中央司令部确认F-16战机误击落于霍尔木兹海峡附近</span><span class="nrow-sum">中央司令部确认F-16战机在霍尔木兹海峡附近误击落。</span><div class="nrow-meta"><span class="nrow-src">The Hill 国会山报</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div>
+</div><div class="tabbar"><div class="tb-cell on"><span class="tb-dot"></span><span class="tb-t">今日</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">选题</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">脉络</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">深评</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">收藏</span></div></div></div></div>
+<div class="frame"><div class="frame-label">05 · 分类清单（8 类速览）</div><div class="phone"><div class="navbar"><span class="nb-back"></span><span class="nb-title">分类清单</span><span class="nb-caps"></span></div>
+<div class="container">
+  <div class="ch-head"><span class="ch-kicker">SECTIONS · 分类</span><span class="ch-title">新闻分类清单</span>
+  <div class="ch-meta"><span>8 类</span><span class="ch-dot">·</span>
+  <span>154 条</span><span class="ch-dot">·</span><span>47 家来源</span></div></div>
+  <div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">地缘政治与战争</span><span class="cat-count">52 条 · 25 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">以色列最大反对党党首向总统报告可组建联合政府</span><span class="nrow-sum">以色列最大反对党党首向总统报告能组建联合政府 。</span><div class="nrow-meta"><span class="nrow-src">NHK 日本放送协会</span><span class="nrow-sep">|</span><span>日本</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">DOJ 调查黄爱丽可能违反外国代理人规定</span><span class="nrow-sum">DOJ 调查黄爱丽可能违反外国代理人规定。</span><div class="nrow-meta"><span class="nrow-src">CBS News 哥伦比亚广播公司</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">F-16墜荷莫茲海峽附近</span><span class="nrow-sum">美国军方：另一美军飞机「错误锁定」。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">科技</span><span class="cat-count">45 条 · 18 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">幂等键：AI 视频 API 中节省成本的小细节</span><span class="nrow-sum">幂等键在 AI 视频 API 中使用，确保重复请求不产生额外费用。</span><div class="nrow-meta"><span class="nrow-src">Dev.to</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">如何在终端中使用Kimi进行编码</span><span class="nrow-sum">Kimi用户在终端中进行编码的方法。</span><div class="nrow-meta"><span class="nrow-src">Dev.to</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">论证搜索排序提升至83.83：ArguAna排行榜首位Darwin-180B-RSI-R3可直接通过API验证</span><span class="nrow-sum">ArguAna排行榜首位的Darwin-180B-RSI-R3在论证搜索排序中提升至83.83，可通过API验证。</span><div class="nrow-meta"><span class="nrow-src">Dev.to</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">其他</span><span class="cat-count">22 条 · 15 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">今高溫逾32度 吳德榮：明起鋒面、東北季風接續影響北台變天轉雨轉涼</span><span class="nrow-sum">吳德榮預報，明日鋒面及東北季風影響北台，天氣轉變，降雨降溫。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">以色列前国防军司令伊森科特宣布组建政府</span><span class="nrow-sum">以色列前国防军司令伊森科特宣布组建政府。</span><div class="nrow-meta"><span class="nrow-src">NPR 美国国家公共广播</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">盖迪·艾森科特：欲推翻内塔尼亚胡的人</span><span class="nrow-sum">盖迪·艾森科特试图推翻本雅明·内塔尼亚胡，其历程通过图片展示。</span><div class="nrow-meta"><span class="nrow-src">Der Spiegel 明镜（德国）</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">财经</span><span class="cat-count">15 条 · 10 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">美司法部長稱無證據顯示黃仁勳或輝達犯罪 股價追蹤合約反彈</span><span class="nrow-sum">美国司法部长称无证据显示黄仁勋或英伟达犯罪，英伟达股价追踪合约反弹。</span><div class="nrow-meta"><span class="nrow-src">联合报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">美联储加息决定预测占多数 来年政策利率展望引关注</span><span class="nrow-sum">市场预测美联储将加息，关注明年政策利率走向。</span><div class="nrow-meta"><span class="nrow-src">NHK 日本放送协会</span><span class="nrow-sep">|</span><span>日本</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">苹果攻光通讯 广宇扮奇兵 收益将爆发</span><span class="nrow-sum">苹果进军光通讯领域 广宇公司助力 收入预计大幅增长。</span><div class="nrow-meta"><span class="nrow-src">经济日报</span><span class="nrow-sep">|</span><span>台湾地区</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">体育</span><span class="cat-count">7 条 · 4 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">chargers无缘季后赛</span><span class="nrow-sum">chargers在第13周输给buccaneers后被淘汰出季后赛。</span><div class="nrow-meta"><span class="nrow-src">Newsweek 新闻周刊</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">阿拉巴马大学教练因凯伦·德博尔与密歇根队绯闻采取 drastic 行动</span><span class="nrow-sum">阿拉巴马大学教练在凯伦·德博尔与密歇根队绯闻中采取 drastic 行动。</span><div class="nrow-meta"><span class="nrow-src">Newsweek 新闻周刊</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">卡莱恩·德博尔对阿拉巴马参加加斯帕里拉碗赛直言不讳</span><span class="nrow-sum">卡莱恩·德博尔对阿拉巴马参加加斯帕里拉碗赛作出直接回应。</span><div class="nrow-meta"><span class="nrow-src">Newsweek 新闻周刊</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">社会与民生</span><span class="cat-count">7 条 · 7 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">丢失物品装饰圣诞树 寻找新主人</span><span class="nrow-sum">日本共同通讯社报道，圣诞树装饰着丢失物品 寻找新主人 。</span><div class="nrow-meta"><span class="nrow-src">共同通信 Kyodo News</span><span class="nrow-sep">|</span><span>日本</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">伊朗允许女性骑摩托车但须戴头巾</span><span class="nrow-sum">伊朗推出一项计划，允许女性骑摩托车，但必须佩戴头巾。</span><div class="nrow-meta"><span class="nrow-src">BBC News</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">伊朗解除女性骑摩托车的法律限制</span><span class="nrow-sum">伊朗结束女性骑摩托车的法律模糊状态。</span><div class="nrow-meta"><span class="nrow-src">The Washington Post 华盛顿邮报</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">文化与生活</span><span class="cat-count">5 条 · 4 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">Tidal 正在打造AI音乐垃圾的安全避风港</span><span class="nrow-sum">Tidal 正在构建安全平台以避免AI生成音乐的低质内容 。</span><div class="nrow-meta"><span class="nrow-src">Wired</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">2</span><div class="nrow-body"><span class="nrow-title">一座新艺术博物馆重新连接孟菲斯与河流</span><span class="nrow-sum">孟菲斯新建艺术博物馆开放，重新连接城市与密西西比河。</span><div class="nrow-meta"><span class="nrow-src">Fast Company</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div><div class="nrow"><span class="nrow-idx">3</span><div class="nrow-body"><span class="nrow-title">Brood XIX, 安塞尔·艾尔金斯的作品</span><span class="nrow-sum">安塞尔·艾尔金斯创作Brood XIX，作品发布。</span><div class="nrow-meta"><span class="nrow-src">The New Yorker 纽约客</span><span class="nrow-sep">|</span><span>欧美</span></div></div></div></div><div class="cat-group"><div class="cat-head"><div class="cat-rule"></div><span class="cat-name">健康</span><span class="cat-count">1 条 · 1 家</span></div><div class="nrow"><span class="nrow-idx">1</span><div class="nrow-body"><span class="nrow-title">对话名医｜李峻岭：如何延长肺癌病人的生存期</span><span class="nrow-sum">李峻岭讨论延长肺癌病人生存期的方法。</span><div class="nrow-meta"><span class="nrow-src">财新网</span><span class="nrow-sep">|</span><span>中国大陆</span></div></div></div></div>
+</div><div class="tabbar"><div class="tb-cell on"><span class="tb-dot"></span><span class="tb-t">今日</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">选题</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">脉络</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">深评</span></div><div class="tb-cell"><span class="tb-dot"></span><span class="tb-t">收藏</span></div></div></div></div></div>
+</body></html>

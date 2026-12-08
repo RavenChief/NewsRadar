@@ -1,0 +1,9 @@
+.env
+build/.venv/
+build/.pyinstaller/
+build/.pyinstaller-cache/
+build/newsreader.spec
+__pycache__/
+*.pyc
+dist/
+news-daily-*/
