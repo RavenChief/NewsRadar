@@ -18,14 +18,13 @@ OUT = STUDIO / "diff-report.html"
 LEVEL_ZH = {"高": "high", "中": "mid", "低": "low"}
 
 CSS = """
-:root{--bg:#EFEDE6;--card:#F8F6F1;--ink:#262B31;--ink2:#5A6169;--ink3:#949AA1;
---line:rgba(38,43,49,.14);--accent:#1F4E5F;--rust:#9C4A2F;--paper:#E4E2D9;--paperline:#C9C6BA;
---warm:#7B6A52;--serif:"Songti SC","STSong","Noto Serif SC",Georgia,serif;
+:root{--bg:#F7F3EC;--card:#FFFDF8;--ink:#24211D;--ink2:#6E665A;--ink3:#A79E8F;
+--line:rgba(36,33,29,.14);--accent:#B45309;--rust:#9A3412;--paper:#EBE4D8;--paperline:#D8CDBB;
+--warm:#8B7355;--serif:"Songti SC","STSong","Noto Serif SC",Georgia,serif;
 --sans:-apple-system,"PingFang SC","Helvetica Neue",sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
-background-image:repeating-linear-gradient(0deg,rgba(90,96,104,.035) 0,rgba(90,96,104,.035) 1px,transparent 1px,transparent 5px)}
-.wrap{max-width:1080px;margin:0 auto;padding:44px 30px 90px}
+margin:0 auto;padding:44px 30px 90px}
 .mast{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:18px 0 16px;margin-bottom:6px}
 .mast h1{font-family:var(--serif);font-size:40px;margin:0 0 10px;letter-spacing:-.6px}
 .mast .kicker{font-size:12px;letter-spacing:4px;color:var(--rust);font-weight:700;margin-bottom:12px}
@@ -43,8 +42,8 @@ padding:16px 20px;margin-bottom:12px;border-radius:2px}
 .issue.high{border-left-color:var(--rust)}
 .issue h3{margin:0 0 8px;font-size:15px;display:flex;align-items:center;gap:10px}
 .issue h3 .lv{font-size:11px;font-weight:600;letter-spacing:1px;padding:2px 8px;border-radius:2px;
-background:rgba(31,78,95,.1);color:var(--accent)}
-.issue.high h3 .lv{background:rgba(156,74,47,.1);color:var(--rust)}
+background:rgba(180,83,9,.1);color:var(--accent)}
+.issue.high h3 .lv{background:rgba(154,52,18,.1);color:var(--rust)}
 .issue p{margin:0 0 8px;font-size:14px;line-height:1.85;color:var(--ink2)}
 .issue p.fix{color:var(--ink);font-size:13px;border-top:1px dashed var(--line);padding-top:9px}
 .issue p.fix b{color:var(--accent);font-weight:600}
@@ -55,7 +54,7 @@ background:rgba(31,78,95,.1);color:var(--accent)}
 .ev .ht h3{margin:0 0 8px;font-family:var(--serif);font-size:19px;line-height:1.4}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-size:11px;color:var(--ink2);border:1px solid var(--line);border-radius:2px;padding:2px 8px;background:#fff}
-.chip.flag{color:var(--rust);border-color:rgba(156,74,47,.35);background:rgba(156,74,47,.06)}
+.chip.flag{color:var(--rust);border-color:rgba(154,52,18,.35);background:rgba(154,52,18,.06)}
 .ev img{width:132px;height:88px;object-fit:cover;border:1px solid var(--paperline);border-radius:2px;flex:0 0 auto}
 .ev .noimg{width:132px;height:88px;border:1px dashed var(--paperline);border-radius:2px;flex:0 0 auto;
 display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--ink3);background:var(--paper)}
@@ -64,7 +63,7 @@ display:flex;align-items:center;justify-content:center;font-size:11px;color:var(
 .ev .bd p{margin:0;font-size:14px;line-height:1.85;color:var(--ink2)}
 .ev ul{margin:2px 0 0;padding-left:18px}
 .ev li{font-size:14px;line-height:1.85;color:var(--ink2);margin-bottom:4px}
-.ev .verdict{margin-top:14px;padding:12px 14px;background:rgba(31,78,95,.06);border-left:2px solid var(--accent);
+.ev .verdict{margin-top:14px;padding:12px 14px;background:rgba(180,83,9,.06);border-left:2px solid var(--accent);
 font-size:14px;line-height:1.8;color:var(--ink)}
 .foot{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3);line-height:1.9}
 """

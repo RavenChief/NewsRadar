@@ -1,7 +1,7 @@
 {
   "navigationBarTitleText": "科技频道",
-  "navigationBarBackgroundColor": "#E4E2D9",
+  "navigationBarBackgroundColor": "#EBE4D8",
   "navigationBarTextStyle": "black",
-  "backgroundColor": "#EFEDE6",
+  "backgroundColor": "#F7F3EC",
   "enablePullDownRefresh": false
 }

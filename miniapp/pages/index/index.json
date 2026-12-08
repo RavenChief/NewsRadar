@@ -1,7 +1,7 @@
 {
   "navigationBarTitleText": "NewsRadar",
-  "navigationBarBackgroundColor": "#1A1B1D",
+  "navigationBarBackgroundColor": "#24211D",
   "navigationBarTextStyle": "white",
-  "backgroundColor": "#EFEDE6",
+  "backgroundColor": "#F7F3EC",
   "usingComponents": {}
 }

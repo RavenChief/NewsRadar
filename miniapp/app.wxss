@@ -1,27 +1,27 @@
-/* NewsRadar · 静谧油墨设计系统
+/* NewsRadar · 砂岩暖调设计系统
  * 令牌为唯一定义源：颜色 / 字号 / 圆角 / 间距只在这里定义，页面不写硬编码色值。
- * 风格：低饱和纸底 + 冷调油墨字 + 深青蓝主色 + 赭石点缀 + 双线报头。
- * 配色取向：降低纸底饱和度让长时间阅读不燥；墨色偏冷灰避免泛黄发浊；
- *           主强调用深青蓝（油墨印刷感）替代大面积朱红，赭石只用于极小面积点缀。
- * 纹理全部用 CSS repeating-linear-gradient / radial-gradient 绘制，不依赖图片。
+ * 风格：砂岩暖调 + 深棕墨字 + 铜橙主色 + 双线报头；纯色平面，无纹理。
+ * 配色取向：明亮暖砂底减少视觉疲劳；深棕墨保证对比度；
+ *           铜橙为主强调，深砖红只用于极小面积点睛。
+ * 纯色平面，不使用任何纸纹或做旧肌理。
  */
 page {
-  /* 静谧油墨色板 */
-  --bg: #EFEDE6;            /* 低饱和纸底：比旧米黄更灰白，久看不燥 */
-  --card: #F8F6F1;          /* 卡片面：极浅暖白，比纸底亮一档 */
-  --ink: #262B31;           /* 冷调油墨：中性深灰，非纯黑非暖黑 */
-  --ink-2: #5A6169;
-  --ink-3: #949AA1;
-  --line: rgba(38, 43, 49, 0.14);
-  --accent: #1F4E5F;        /* 深青蓝：主强调（油墨蓝），替代大面积朱红 */
-  --accent-soft: rgba(31, 78, 95, 0.09);
-  --paper: #E4E2D9;         /* 报头 / 数据面板：一档沉色 */
-  --paper-line: #C9C6BA;
-  --warm: #7B6A52;          /* 赭石：辅助强调，仅小面积 */
-  --warm-soft: rgba(123, 106, 82, 0.10);
-  --rust: #9C4A2F;          /* 砖红：仅用于「头条 / 冲突」等极小面积点睛 */
-  --rust-soft: rgba(156, 74, 47, 0.10);
-  --print: rgba(90, 70, 45, 0.035);  /* 纸张纤维纹颜色 */
+  /* 砂岩暖调色板 */
+  --bg: #F7F3EC;            /* 砂岩底色：明亮暖砂，久看不燥 */
+  --card: #FFFDF8;          /* 卡片面：极浅暖白，比纸底亮一档 */
+  --ink: #24211D;           /* 深棕墨：暖调深色，非纯黑 */
+  --ink-2: #6E665A;
+  --ink-3: #A79E8F;
+  --line: rgba(36,33,29, 0.14);
+  --accent: #B45309;        /* 铜橙：主强调色 */
+  --accent-soft: rgba(180,83,9, 0.09);
+  --paper: #EBE4D8;         /* 报头 / 数据面板：一档沉色 */
+  --paper-line: #D8CDBB;
+  --warm: #8B7355;          /* 暖褐：辅助强调，仅小面积 */
+  --warm-soft: rgba(139,115,85, 0.10);
+  --rust: #9A3412;          /* 深砖红：仅用于「头条 / 冲突」等极小面积点睛 */
+  --rust-soft: rgba(154,52,18, 0.10);
+
   --on-dark: #FFFFFF;
   --on-dark-sub: rgba(255, 255, 255, 0.72);
 
@@ -60,13 +60,9 @@ page {
   --rule: 2rpx solid var(--ink);
   --rule-double: 5rpx double var(--ink);
 
-  /* 老报纸纸纹：细横向纤维 + 竖向压痕 + 两处极淡做旧斑点（低饱和，不泛黄） */
+  /* 纯色平面：不使用纸纹与做旧肌理 */
   background-color: var(--bg);
-  background-image:
-    repeating-linear-gradient(0deg, rgba(90,96,104,.038) 0, rgba(90,96,104,.038) 1px, transparent 1px, transparent 5px),
-    repeating-linear-gradient(90deg, rgba(90,96,104,.026) 0, rgba(90,96,104,.026) 1px, transparent 1px, transparent 9px),
-    radial-gradient(ellipse at 12% 8%, rgba(120,132,142,.075) 0, transparent 38%),
-    radial-gradient(ellipse at 88% 62%, rgba(104,116,126,.06) 0, transparent 42%);
+  
   color: var(--ink);
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
@@ -78,11 +74,11 @@ view, text, scroll-view, input { box-sizing: border-box; }
 .container { padding: 0 var(--gap); }
 
 /* ============ 报头 Masthead · 老报纸双线报头 ============
- * 泛黄纸底 + 上下双线（老报纸刊头规则线）+ 朱红雷达 + 衬线刊名。
+ * 暖砂纸底 + 上下双线（刊头规则线）+ 铜橙雷达 + 衬线刊名。
  */
 .masthead {
   background-color: var(--paper);
-  background-image: repeating-linear-gradient(0deg, rgba(90,96,104,.035) 0, rgba(90,96,104,.035) 1px, transparent 1px, transparent 5px);
+  
   padding: 24rpx var(--gap) 22rpx;
   border-top: 6rpx double var(--ink);
   border-bottom: 6rpx double var(--ink);
@@ -228,7 +224,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
   width: 8rpx;
   background: var(--accent);
 }
-.lead:active { background: #EFE7D8; }
+.lead:active { background: #EDE3D3; }
 .lead-meta { display: flex; align-items: center; gap: 14rpx; }
 .lead-source { font-size: var(--fs-meta); font-weight: 600; letter-spacing: 1rpx; color: var(--accent); }
 .lead-multi {
@@ -448,7 +444,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
 /* ============ 数据概览面板 Data strip ============ */
 .data-panel {
   background-color: var(--paper);
-  background-image: repeating-linear-gradient(0deg, rgba(90,96,104,.032) 0, rgba(90,96,104,.032) 1px, transparent 1px, transparent 5px);
+  
   border: 1rpx solid var(--paper-line);
   border-radius: var(--radius);
   padding: 30rpx 28rpx 26rpx;
@@ -1265,8 +1261,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
   content: '';
   position: absolute;
   inset: 0;
-  background-image:
-    repeating-linear-gradient(45deg, rgba(90,96,104,.06) 0, rgba(90,96,104,.06) 1px, transparent 1px, transparent 7px);
+  
 }
 .front-plate::after {
   content: '';

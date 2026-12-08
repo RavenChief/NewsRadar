@@ -3,42 +3,39 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NewsRadar · 小程序预览</title>
 <style>
-:root { --bg:#EFEDE6; --ink:#262B31; --paper-line:#C9C6BA; }
+:root { --bg:#F7F3EC; --ink:#24211D; --paper-line:#D8CDBB; }
 * { box-sizing:border-box; }
-body { margin:0; padding:40px 32px 64px; background:#DAD8D0;
+body { margin:0; padding:40px 32px 64px; background:#D8CDBB;
   font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
 .page-head { max-width:1560px; margin:0 auto 30px; }
-.page-head h1 { font-family:"Songti SC",Georgia,serif; font-size:34px; margin:0 0 8px; color:#262B31; }
-.page-head p { margin:0; color:#6A7078; font-size:14px; line-height:1.7; }
+.page-head h1 { font-family:"Songti SC",Georgia,serif; font-size:34px; margin:0 0 8px; color:#24211D; }
+.page-head p { margin:0; color:#7C7365; font-size:14px; line-height:1.7; }
 .frames { max-width:1560px; margin:0 auto; display:flex; gap:26px; flex-wrap:wrap; }
 .frame { flex:0 0 auto; }
-.frame-label { font-size:13px; color:#6A7078; margin-bottom:12px; letter-spacing:.5px; }
+.frame-label { font-size:13px; color:#7C7365; margin-bottom:12px; letter-spacing:.5px; }
 .phone { width:390px; min-height:844px; background:var(--bg); border-radius:34px; overflow:hidden;
-  border:9px solid #262B31; box-shadow:0 16px 40px rgba(38,43,49,.26); position:relative;
-  background-image:
-    repeating-linear-gradient(0deg, rgba(90,96,104,.038) 0, rgba(90,96,104,.038) 1px, transparent 1px, transparent 5px),
-    radial-gradient(ellipse at 12% 8%, rgba(120,132,142,.075) 0, transparent 38%),
-    radial-gradient(ellipse at 88% 62%, rgba(104,116,126,.06) 0, transparent 42%); }
+  border:9px solid #24211D; box-shadow:0 16px 40px rgba(36,33,29,.26); position:relative;
+   }
 .navbar { height:44px; display:flex; align-items:center; justify-content:center; position:relative;
-  background:#E4E2D9; border-bottom:1px solid #C9C6BA; }
-.nb-title { font-family:"Songti SC",Georgia,serif; font-size:16px; font-weight:600; color:#262B31; }
+  background:#EBE4D8; border-bottom:1px solid #D8CDBB; }
+.nb-title { font-family:"Songti SC",Georgia,serif; font-size:16px; font-weight:600; color:#24211D; }
 .nb-back { position:absolute; left:14px; width:10px; height:10px;
-  border-left:2px solid #262B31; border-bottom:2px solid #262B31; transform:rotate(45deg); }
-.nb-caps { position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(38,43,49,.2); }
+  border-left:2px solid #24211D; border-bottom:2px solid #24211D; transform:rotate(45deg); }
+.nb-caps { position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(36,33,29,.2); }
 .tabbar { position:absolute; left:0; right:0; bottom:0; height:56px; display:flex;
-  background:rgba(248,246,241,.97); border-top:1px solid rgba(38,43,49,.13); }
+  background:rgba(255,253,248,.97); border-top:1px solid rgba(36,33,29,.13); }
 .tb-cell { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }
-.tb-dot { width:7px; height:7px; border-radius:50%; background:rgba(38,43,49,.2); }
-.tb-t { font-size:10px; color:#8A9097; }
-.tb-cell.on .tb-dot { background:#1F4E5F; } .tb-cell.on .tb-t { color:#262B31; font-weight:600; }
+.tb-dot { width:7px; height:7px; border-radius:50%; background:rgba(36,33,29,.2); }
+.tb-t { font-size:10px; color:#9A9080; }
+.tb-cell.on .tb-dot { background:#B45309; } .tb-cell.on .tb-t { color:#24211D; font-weight:600; }
 .paper-rail { white-space:nowrap; overflow-x:auto; padding:12px 16px 4px; }
-:root{--bg: #EFEDE6;--card: #F8F6F1;--ink: #262B31;--ink-2: #5A6169;--ink-3: #949AA1;--line: rgba(38, 43, 49, 0.14);--accent: #1F4E5F;--accent-soft: rgba(31, 78, 95, 0.09);--paper: #E4E2D9;--paper-line: #C9C6BA;--warm: #7B6A52;--warm-soft: rgba(123, 106, 82, 0.10);--rust: #9C4A2F;--rust-soft: rgba(156, 74, 47, 0.10);--print: rgba(90, 70, 45, 0.035);--on-dark: #FFFFFF;--on-dark-sub: rgba(255, 255, 255, 0.72);--sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;--serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;--fs-lead: 22.88px;--fs-title: 16.64px;--fs-body: 13.52px;--fs-meta: 10.92px;--ls-lead: -0.21px;--ls-title: -0.10px;--ls-body: 0;--ls-meta: 0.31px;--lh-lead: 1.3;--lh-body: 1.72;--radius: 2.08px;--radius-sm: 1.04px;--gap: 17.68px;--gap-lg: 24.96px;--gap-sm: 10.40px;--hairline: 0.52px solid var(--paper-line);--rule: 1.04px solid var(--ink);--rule-double: 2.60px double var(--ink);}
-/* NewsRadar · 静谧油墨设计系统
+:root{--bg: #F7F3EC;--card: #FFFDF8;--ink: #24211D;--ink-2: #6E665A;--ink-3: #A79E8F;--line: rgba(36,33,29, 0.14);--accent: #B45309;--accent-soft: rgba(180,83,9, 0.09);--paper: #EBE4D8;--paper-line: #D8CDBB;--warm: #8B7355;--warm-soft: rgba(139,115,85, 0.10);--rust: #9A3412;--rust-soft: rgba(154,52,18, 0.10);--on-dark: #FFFFFF;--on-dark-sub: rgba(255, 255, 255, 0.72);--sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;--serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;--fs-lead: 22.88px;--fs-title: 16.64px;--fs-body: 13.52px;--fs-meta: 10.92px;--ls-lead: -0.21px;--ls-title: -0.10px;--ls-body: 0;--ls-meta: 0.31px;--lh-lead: 1.3;--lh-body: 1.72;--radius: 2.08px;--radius-sm: 1.04px;--gap: 17.68px;--gap-lg: 24.96px;--gap-sm: 10.40px;--hairline: 0.52px solid var(--paper-line);--rule: 1.04px solid var(--ink);--rule-double: 2.60px double var(--ink);}
+/* NewsRadar · 砂岩暖调设计系统
  * 令牌为唯一定义源：颜色 / 字号 / 圆角 / 间距只在这里定义，页面不写硬编码色值。
- * 风格：低饱和纸底 + 冷调油墨字 + 深青蓝主色 + 赭石点缀 + 双线报头。
- * 配色取向：降低纸底饱和度让长时间阅读不燥；墨色偏冷灰避免泛黄发浊；
- *           主强调用深青蓝（油墨印刷感）替代大面积朱红，赭石只用于极小面积点缀。
- * 纹理全部用 CSS repeating-linear-gradient / radial-gradient 绘制，不依赖图片。
+ * 风格：砂岩暖调 + 深棕墨字 + 铜橙主色 + 双线报头；纯色平面，无纹理。
+ * 配色取向：明亮暖砂底减少视觉疲劳；深棕墨保证对比度；
+ *           铜橙为主强调，深砖红只用于极小面积点睛。
+ * 纯色平面，不使用任何纸纹或做旧肌理。
  */
 
 
@@ -48,11 +45,11 @@ view, text, scroll-view, input { box-sizing: border-box; }
 .container { padding: 0 var(--gap); }
 
 /* ============ 报头 Masthead · 老报纸双线报头 ============
- * 泛黄纸底 + 上下双线（老报纸刊头规则线）+ 朱红雷达 + 衬线刊名。
+ * 暖砂纸底 + 上下双线（刊头规则线）+ 铜橙雷达 + 衬线刊名。
  */
 .masthead {
   background-color: var(--paper);
-  background-image: repeating-linear-gradient(0deg, rgba(90,96,104,.035) 0, rgba(90,96,104,.035) 1px, transparent 1px, transparent 5px);
+  
   padding: 12.48px var(--gap) 11.44px;
   border-top: 3.12px double var(--ink);
   border-bottom: 3.12px double var(--ink);
@@ -198,7 +195,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
   width: 4.16px;
   background: var(--accent);
 }
-.lead:active { background: #EFE7D8; }
+.lead:active { background: #EDE3D3; }
 .lead-meta { display: flex; align-items: center; gap: 7.28px; }
 .lead-source { font-size: var(--fs-meta); font-weight: 600; letter-spacing: 0.52px; color: var(--accent); }
 .lead-multi {
@@ -418,7 +415,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
 /* ============ 数据概览面板 Data strip ============ */
 .data-panel {
   background-color: var(--paper);
-  background-image: repeating-linear-gradient(0deg, rgba(90,96,104,.032) 0, rgba(90,96,104,.032) 1px, transparent 1px, transparent 5px);
+  
   border: 0.52px solid var(--paper-line);
   border-radius: var(--radius);
   padding: 15.60px 14.56px 13.52px;
@@ -1235,8 +1232,7 @@ view, text, scroll-view, input { box-sizing: border-box; }
   content: '';
   position: absolute;
   inset: 0;
-  background-image:
-    repeating-linear-gradient(45deg, rgba(90,96,104,.06) 0, rgba(90,96,104,.06) 1px, transparent 1px, transparent 7px);
+  
 }
 .front-plate::after {
   content: '';

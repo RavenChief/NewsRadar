@@ -2,7 +2,7 @@
 .ch-head {
   padding: 40rpx var(--gap) 34rpx;
   background-color: var(--paper);
-  background-image: repeating-linear-gradient(0deg, rgba(122,98,71,.04) 0, rgba(122,98,71,.04) 1px, transparent 1px, transparent 5px);
+  
   border-bottom: var(--rule-double);
 }
 .ch-kicker {

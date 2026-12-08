@@ -18,15 +18,15 @@
   ],
   "window": {
     "navigationBarTitleText": "NewsRadar",
-    "navigationBarBackgroundColor": "#EFEDE6",
+    "navigationBarBackgroundColor": "#F7F3EC",
     "navigationBarTextStyle": "black",
-    "backgroundColor": "#EFEDE6",
+    "backgroundColor": "#F7F3EC",
     "backgroundTextStyle": "dark",
     "enablePullDownRefresh": false
   },
   "tabBar": {
-    "color": "#9B9DA0",
-    "selectedColor": "#1A1B1D",
+    "color": "#A79E8F",
+    "selectedColor": "#24211D",
     "backgroundColor": "#FFFFFF",
     "borderStyle": "white",
     "list": [

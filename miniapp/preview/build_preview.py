@@ -364,34 +364,31 @@ def main() -> None:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NewsRadar · 小程序预览</title>
 <style>
-:root {{ --bg:#EFEDE6; --ink:#262B31; --paper-line:#C9C6BA; }}
+:root {{ --bg:#F7F3EC; --ink:#24211D; --paper-line:#D8CDBB; }}
 * {{ box-sizing:border-box; }}
-body {{ margin:0; padding:40px 32px 64px; background:#DAD8D0;
+body {{ margin:0; padding:40px 32px 64px; background:#D8CDBB;
   font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif; }}
 .page-head {{ max-width:1560px; margin:0 auto 30px; }}
-.page-head h1 {{ font-family:"Songti SC",Georgia,serif; font-size:34px; margin:0 0 8px; color:#262B31; }}
-.page-head p {{ margin:0; color:#6A7078; font-size:14px; line-height:1.7; }}
+.page-head h1 {{ font-family:"Songti SC",Georgia,serif; font-size:34px; margin:0 0 8px; color:#24211D; }}
+.page-head p {{ margin:0; color:#7C7365; font-size:14px; line-height:1.7; }}
 .frames {{ max-width:1560px; margin:0 auto; display:flex; gap:26px; flex-wrap:wrap; }}
 .frame {{ flex:0 0 auto; }}
-.frame-label {{ font-size:13px; color:#6A7078; margin-bottom:12px; letter-spacing:.5px; }}
+.frame-label {{ font-size:13px; color:#7C7365; margin-bottom:12px; letter-spacing:.5px; }}
 .phone {{ width:390px; min-height:844px; background:var(--bg); border-radius:34px; overflow:hidden;
-  border:9px solid #262B31; box-shadow:0 16px 40px rgba(38,43,49,.26); position:relative;
-  background-image:
-    repeating-linear-gradient(0deg, rgba(90,96,104,.038) 0, rgba(90,96,104,.038) 1px, transparent 1px, transparent 5px),
-    radial-gradient(ellipse at 12% 8%, rgba(120,132,142,.075) 0, transparent 38%),
-    radial-gradient(ellipse at 88% 62%, rgba(104,116,126,.06) 0, transparent 42%); }}
+  border:9px solid #24211D; box-shadow:0 16px 40px rgba(36,33,29,.26); position:relative;
+   }}
 .navbar {{ height:44px; display:flex; align-items:center; justify-content:center; position:relative;
-  background:#E4E2D9; border-bottom:1px solid #C9C6BA; }}
-.nb-title {{ font-family:"Songti SC",Georgia,serif; font-size:16px; font-weight:600; color:#262B31; }}
+  background:#EBE4D8; border-bottom:1px solid #D8CDBB; }}
+.nb-title {{ font-family:"Songti SC",Georgia,serif; font-size:16px; font-weight:600; color:#24211D; }}
 .nb-back {{ position:absolute; left:14px; width:10px; height:10px;
-  border-left:2px solid #262B31; border-bottom:2px solid #262B31; transform:rotate(45deg); }}
-.nb-caps {{ position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(38,43,49,.2); }}
+  border-left:2px solid #24211D; border-bottom:2px solid #24211D; transform:rotate(45deg); }}
+.nb-caps {{ position:absolute; right:14px; width:22px; height:9px; border-radius:5px; background:rgba(36,33,29,.2); }}
 .tabbar {{ position:absolute; left:0; right:0; bottom:0; height:56px; display:flex;
-  background:rgba(248,246,241,.97); border-top:1px solid rgba(38,43,49,.13); }}
+  background:rgba(255,253,248,.97); border-top:1px solid rgba(36,33,29,.13); }}
 .tb-cell {{ flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }}
-.tb-dot {{ width:7px; height:7px; border-radius:50%; background:rgba(38,43,49,.2); }}
-.tb-t {{ font-size:10px; color:#8A9097; }}
-.tb-cell.on .tb-dot {{ background:#1F4E5F; }} .tb-cell.on .tb-t {{ color:#262B31; font-weight:600; }}
+.tb-dot {{ width:7px; height:7px; border-radius:50%; background:rgba(36,33,29,.2); }}
+.tb-t {{ font-size:10px; color:#9A9080; }}
+.tb-cell.on .tb-dot {{ background:#B45309; }} .tb-cell.on .tb-t {{ color:#24211D; font-weight:600; }}
 .paper-rail {{ white-space:nowrap; overflow-x:auto; padding:12px 16px 4px; }}
 {css}
 </style></head><body>

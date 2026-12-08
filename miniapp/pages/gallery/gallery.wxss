@@ -68,7 +68,7 @@
   right: 0;
   bottom: 0;
   height: 120rpx;
-  background: linear-gradient(to top, rgba(38, 43, 49, .38), rgba(38, 43, 49, 0));
+  background: linear-gradient(to top, rgba(36,33,29, .38), rgba(36,33,29, 0));
   pointer-events: none;
 }
 
