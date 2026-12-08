@@ -103,7 +103,7 @@ __all__ = [
 ]
 
 
-DEFAULT_MODEL = "space-bunny"
+DEFAULT_MODEL = "qwen3.8-flash-next"
 """默认模型：用户在 WorkBuddy 里选中的那一个。
 
 换模型 = 改 ``NEWSRADAR_MODEL``（或 ``load_llm_config(model=...)``），
