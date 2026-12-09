@@ -22,3 +22,8 @@ miniapp/studio/content.json.bak.*
 miniapp/hot20-preview.html
 *.bak
 *.tmp
+
+# AI 简报草稿层与发布产物（可由 curate/publish_brief 重建）
+outputs/drafts/
+outputs/ai-brief/
+outputs/publish-log.json
