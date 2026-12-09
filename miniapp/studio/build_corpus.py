@@ -29,7 +29,7 @@ from typing import Any
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = Path("/Users/ericzhang/Raven_projects/temp_20261203_01")
+SRC = ROOT.parent
 OUT = ROOT / "studio" / "corpus.json"
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
@@ -156,6 +156,8 @@ def score(it: dict[str, Any]) -> tuple:
 
 def main() -> int:
     src_zh = load_source_zh()
+    # 采集链生成的中文一句话概述（url → 概述），优先于英文 RSS 摘要。
+    summary_map = load("summary-zh.json") or {}
     items = digest_items() + grouped_items()
 
     # 按归一化 URL 分组
@@ -185,6 +187,8 @@ def main() -> int:
     out: list[dict[str, Any]] = []
     for i, it in enumerate(merged):
         src = it["source"]
+        mapped_summary = summary_map.get(it["url"], "")
+        summary_zh = it.get("summary_zh") or (mapped_summary if has_zh(mapped_summary) else "")
         out.append({
             "id": f"c{i:03d}",
             "url": it["url"],
@@ -196,7 +200,7 @@ def main() -> int:
             "title": it.get("title", ""),
             "title_zh": it.get("title_zh", "") if has_zh(it.get("title_zh", "")) else "",
             "summary": it.get("summary", ""),
-            "summary_zh": it.get("summary", "") if has_zh(it.get("summary", "")) else "",
+            "summary_zh": summary_zh,
             "body": it.get("body", ""),
             "body_status": it.get("body_status", ""),
             "time": it.get("time", ""),
@@ -204,7 +208,7 @@ def main() -> int:
             "also_in": it.get("also_in", []),
             "origin": it.get("origin", ""),
             # 需要 LLM 处理：无中文标题 或 无中文摘要
-            "needs_llm": (not has_zh(it.get("title_zh", ""))) or (not has_zh(it.get("summary", ""))),
+            "needs_llm": (not has_zh(it.get("title_zh", ""))) or (not summary_zh),
         })
 
     sources = sorted({x["source"] for x in out})

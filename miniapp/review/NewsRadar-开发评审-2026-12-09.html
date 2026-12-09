@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NewsRadar 开发评审 · 2026-12-09</title><style>
+:root{
+  --bg:#f4f2ec; --paper:#fffdf8; --ink:#22201c; --ink2:#5d574d;
+  --line:#ddd7c9; --accent:#8c2f24; --accent2:#1f4e5f; --ok:#2f6b3d;
+  --warn:#a4620a; --bad:#a02f24; --code:#f0ece1;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#16150f; --paper:#1e1d17; --ink:#e9e4d8; --ink2:#a8a294;
+    --line:#3a382e; --accent:#e08a7a; --accent2:#7fb8cc; --ok:#7fc99a;
+    --warn:#e0a95c; --bad:#e88d80; --code:#25241d;
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  line-height:1.75; font-size:16px;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 96px}
+header.doc{
+  border-bottom:3px double var(--ink); padding-bottom:20px; margin-bottom:8px;
+}
+.kicker{
+  font-family:"PingFang SC","Helvetica Neue",sans-serif; font-size:12px;
+  letter-spacing:.24em; color:var(--accent); text-transform:uppercase; font-weight:700;
+}
+h1{font-size:34px;margin:10px 0 6px;letter-spacing:.02em;line-height:1.3}
+.sub{color:var(--ink2);font-size:14px;font-family:"PingFang SC",sans-serif}
+.meta{
+  display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;
+  font-family:"PingFang SC",sans-serif;font-size:12px;
+}
+.chip{
+  background:var(--code);border:1px solid var(--line);border-radius:3px;
+  padding:3px 9px;color:var(--ink2);
+}
+.chip b{color:var(--ink);font-weight:600}
+nav.toc{
+  background:var(--paper);border:1px solid var(--line);border-radius:4px;
+  padding:18px 22px;margin:26px 0 40px;
+  font-family:"PingFang SC",sans-serif;font-size:13px;
+}
+nav.toc h4{margin:0 0 10px;font-size:12px;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;font-family:"PingFang SC",sans-serif}
+nav.toc ol{margin:0;padding-left:20px;columns:2;column-gap:32px}
+nav.toc li{margin:3px 0;break-inside:avoid}
+nav.toc a{color:var(--accent2);text-decoration:none}
+nav.toc a:hover{text-decoration:underline}
+section.doc{
+  background:var(--paper);border:1px solid var(--line);border-radius:4px;
+  padding:34px 40px 44px;margin:0 0 40px;
+}
+section.doc > h2{
+  font-size:12px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;
+  font-family:"PingFang SC",sans-serif;border-bottom:1px solid var(--line);
+  padding-bottom:10px;margin:0 0 26px;font-weight:700;
+}
+h2{font-size:26px;margin:34px 0 12px}
+h3{font-size:20px;margin:28px 0 10px;color:var(--accent2)}
+h4{font-size:16px;margin:22px 0 8px}
+p{margin:12px 0}
+hr{border:none;border-top:1px solid var(--line);margin:30px 0}
+blockquote{
+  margin:16px 0;padding:12px 18px;border-left:3px solid var(--accent);
+  background:var(--code);color:var(--ink2);font-size:15px;
+}
+code{
+  background:var(--code);padding:1.5px 6px;border-radius:3px;
+  font-family:"SF Mono",Menlo,monospace;font-size:.87em;
+}
+pre{background:var(--code);padding:16px 18px;border-radius:4px;overflow-x:auto;
+  border:1px solid var(--line)}
+pre code{background:none;padding:0;font-size:12.5px;line-height:1.65}
+.table-wrap{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;
+  font-family:"PingFang SC",sans-serif}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--code) 40%,transparent)}
+ul,ol{padding-left:26px;margin:12px 0}
+li{margin:5px 0}
+a{color:var(--accent2)}
+/* 差异对照 */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.box{border:1px solid var(--line);border-radius:4px;padding:16px 18px;background:var(--code)}
+.box h5{margin:0 0 10px;font-size:13px;font-family:"PingFang SC",sans-serif;
+  letter-spacing:.1em;text-transform:uppercase}
+.box.bad{border-left:3px solid var(--bad)}
+.box.good{border-left:3px solid var(--ok)}
+.box.warn{border-left:3px solid var(--warn)}
+dl.diff{margin:0;font-family:"PingFang SC",sans-serif;font-size:14px}
+dl.diff dt{
+  font-weight:700;color:var(--accent);margin-top:14px;
+  padding-bottom:4px;border-bottom:1px dashed var(--line);
+}
+dl.diff dt:first-child{margin-top:0}
+dl.diff dd{margin:7px 0 0;color:var(--ink2)}
+dl.diff dd b{color:var(--ink)}
+.pill{
+  display:inline-block;font-family:"PingFang SC",sans-serif;font-size:11px;
+  padding:2px 8px;border-radius:10px;font-weight:700;letter-spacing:.04em;
+}
+.pill.bad{background:var(--bad);color:#fff}
+.pill.warn{background:var(--warn);color:#fff}
+.pill.ok{background:var(--ok);color:#fff}
+.pill.info{background:var(--accent2);color:#fff}
+pre.out{
+  background:#14130f;color:#e4dfd2;font-size:12px;line-height:1.6;
+  padding:16px 18px;border-radius:4px;overflow-x:auto;border:1px solid #2a2820;
+}
+footer{
+  margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-family:"PingFang SC",sans-serif;font-size:12px;color:var(--ink2);
+}
+</style></head>
+<body><div class="wrap">
+
+<header class="doc">
+  <div class="kicker">NewsRadar · Development Review</div>
+  <h1>NewsRadar 小程序 · 开发评审</h1>
+  <div class="sub">产品需求文档 + 产品开发文档 · 文档与实现逐项对照 · 自检失败根因</div>
+  <div class="meta">
+    <span class="chip">项目真源 <b>/Users/ericzhang/Documents/Codex/2026-12-08/hao-2/newsradar/miniapp</b></span>
+    <span class="chip">期次 <b>2026-12-09</b></span>
+    <span class="chip">当期 <b>86</b> 条 / <b>33</b> 家</span>
+    <span class="chip">全量语料 <b>308</b> 条</span>
+    <span class="chip">自检 <b>26 / 29</b></span>
+  </div>
+</header>
+
+<nav class="toc">
+  <h4>目录</h4>
+  <ol>
+    <li><a href="#frd">产品需求文档（FRD v1.0）</a></li>
+    <li><a href="#dev">产品开发文档（v1.0）</a></li>
+    <li><a href="#diff">文档 ↔ 实现 差异对照</a></li>
+    <li><a href="#diff2">截图数字逐项对照</a></li>
+    <li><a href="#diff3">文档声明 vs 实际</a></li>
+    <li><a href="#diff4">hot20 数据分歧</a></li>
+    <li><a href="#rootcause">自检 3 项失败根因</a></li>
+    <li><a href="#st">自检原始输出</a></li>
+  </ol>
+</nav>
+
+<section class="doc" id="frd">
+  <h2>一、产品需求文档（功能需求清单 FRD v1.0）</h2>
+  <h1 id="newsradar-小程序-功能需求清单-frd">NewsRadar 小程序 · 功能需求清单（FRD）</h1>
+<div class='table-wrap'><table><thead><tr>
+<th>项</th>
+<th>内容</th>
+</tr></thead><tbody>
+<tr>
+<td>版本</td>
+<td>v1.0</td>
+</tr>
+<tr>
+<td>日期</td>
+<td>2026-12-07</td>
+</tr>
+<tr>
+<td>产品形态</td>
+<td>微信小程序（阅读端） + 本地 Web 后台（内容排版台）</td>
+</tr>
+<tr>
+<td>当前期次</td>
+<td><strong>2026-12-07</strong>（154 条 / 47 家来源 / 8 个分类）</td>
+</tr>
+<tr>
+<td>数据属性</td>
+<td>纯本地数据，无网络请求、无用户账号、无服务端</td>
+</tr>
+<tr>
+<td>关联文档</td>
+<td><code>产品开发文档.md</code>（实现）、<code>测试用例.md</code>（验证）</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="1-产品定位">1. 产品定位</h2>
+<p><strong>一句话</strong>：把每天抓取的多语种新闻，编排成一份「当日头版」的老报纸风格小程序， 并让编辑在本地后台完成挑选、排序、改标题摘要、一键应用到小程序。</p>
+<p><strong>目标用户</strong></p>
+<div class='table-wrap'><table><thead><tr>
+<th>角色</th>
+<th>诉求</th>
+<th>使用面</th>
+</tr></thead><tbody>
+<tr>
+<td>读者</td>
+<td>只想知道今天发生了什么，不想翻旧闻</td>
+<td>小程序</td>
+</tr>
+<tr>
+<td>编辑（单人运营）</td>
+<td>控制今天上什么、头条是谁、文案怎么改</td>
+<td>本地后台</td>
+</tr>
+</tbody></table></div>
+<p><strong>核心设计约束</strong></p>
+<ol>
+<li><strong>一天一份报</strong>：小程序只展示当前期次（<code>editionDate</code>）当天的新闻，</li>
+</ol>
+<p>历史条目留在后台档案里，但不进小程序。</p>
+<ol>
+<li><strong>不编造</strong>：没有正文就写「未找到可用的历史正文」，没有选题就写「系统不会为未选题目编造评论」。</li>
+<li><strong>单一真源</strong>：<code>studio/content.json</code> 是唯一可编辑输入，<code>data/*.js</code> 全部是派生物，禁止手改。</li>
+</ol>
+<hr>
+<h2 id="2-范围">2. 范围</h2>
+<h3 id="本期-v1-0-包含">本期（v1.0）包含</h3>
+<ul>
+<li>期次机制：锁定到某一天，全站统一口径</li>
+<li>阅读端 15 个页面（5 个 Tab + 10 个二级页）</li>
+<li>后台 6 个功能面板</li>
+<li>选题工作流 20 → 5 → 1 的展示与本地暂存</li>
+<li>本地内容构建脚本链与自动化自检</li>
+</ul>
+<h3 id="本期不包含-明确不做">本期不包含（明确不做）</h3>
+<ul>
+<li>服务端/云数据库、多用户、登录注册</li>
+<li>小程序端网络请求与实时更新（数据靠「重新编译」生效）</li>
+<li>评论、分享、推送、支付</li>
+<li>内容自动发布（选题产出的深评只做展示）</li>
+</ul>
+<hr>
+<h2 id="3-术语">3. 术语</h2>
+<div class='table-wrap'><table><thead><tr>
+<th>术语</th>
+<th>定义</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>期次（edition）</strong></td>
+<td>小程序当前展示的那一天，存于 <code>content.json</code> 的 <code>meta.editionDate</code>，格式 <code>YYYY-MM-DD</code></td>
+</tr>
+<tr>
+<td><strong>来源（source）</strong></td>
+<td>一家媒体/报纸，如「新华网」「日本経済新聞」</td>
+</tr>
+<tr>
+<td><strong>聚类事件（cluster）</strong></td>
+<td>同一事件被多家媒体报道后合并成一条，用 <code>eventId</code> 标识</td>
+</tr>
+<tr>
+<td><strong>收录（included）</strong></td>
+<td>编辑勾选「进入小程序首页」的标记，只对当期有效</td>
+</tr>
+<tr>
+<td><strong>今日最热 20（hot20）</strong></td>
+<td>当期按热度排序取前 20 条，决定头条与「今日最热」榜</td>
+</tr>
+<tr>
+<td><strong>选题 20 → 5 → 1</strong></td>
+<td>每天从 20 个候选里选 5 个做背景研究，再选 1 个写深评</td>
+</tr>
+<tr>
+<td><strong>缺时间</strong></td>
+<td><code>time</code> 字段为空或无法解析的条目，<strong>一律不进小程序</strong></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="4-功能需求">4. 功能需求</h2>
+<p>优先级：<strong>P0</strong> = 不做就不能上线；<strong>P1</strong> = 影响体验；<strong>P2</strong> = 优化项。</p>
+<h3 id="4-1-期次与内容范围-fr-01-fr-05">4.1 期次与内容范围（FR-01 ~ FR-05）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>优先级</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-01</td>
+<td>系统必须有唯一的「当前期次」日期，存于 <code>content.json</code> 的 <code>meta.editionDate</code></td>
+<td>P0</td>
+<td>该字段缺失或非 <code>YYYY-MM-DD</code> 时，构建脚本直接报错退出，不生成半成品数据</td>
+</tr>
+<tr>
+<td>FR-02</td>
+<td>小程序全部数据文件只包含期次当天的条目</td>
+<td>P0</td>
+<td><code>data/news.js</code>、<code>all.js</code>、<code>hot.js</code>、<code>channels.js</code> 中不存在任何非当期条目</td>
+</tr>
+<tr>
+<td>FR-03</td>
+<td>日期判定按<strong>源站本地发布日</strong>（<code>time</code> 前 10 位）</td>
+<td>P0</td>
+<td>日本媒体 <code>2026-12-07T07:30+09:00</code> 计入 12-07，不被 UTC 换算成 12-06</td>
+</tr>
+<tr>
+<td>FR-04</td>
+<td>缺发布时间（<code>time</code> 为空）的条目一律不进小程序</td>
+<td>P0</td>
+<td>小程序任一页面均查不到缺时间条目；后台仍可见并标注「缺时间」</td>
+</tr>
+<tr>
+<td>FR-05</td>
+<td>切换期次时，<code>included</code> 与 <code>hot20</code> 必须按新期次重算</td>
+<td>P0</td>
+<td>切换后不存在「新期次的日期 + 旧期次的头条」混搭；提供 <code>set_edition.py</code> 一键完成</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-2-阅读端-首页-今日-fr-10-fr-16">4.2 阅读端 · 首页「今日」（FR-10 ~ FR-16）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>优先级</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-10</td>
+<td>报头显示刊名、期次日期、期号（<code>NO.YYYYMMDD</code>）、来源家数</td>
+<td>P0</td>
+<td>期号与 <code>editionDate</code> 一致，如 <code>NO.20261207</code></td>
+</tr>
+<tr>
+<td>FR-11</td>
+<td>「今日一览」显示采集条数 / 来源家数 / 聚类事件数</td>
+<td>P0</td>
+<td>三个数字与数据文件实际值一致</td>
+</tr>
+<tr>
+<td>FR-12</td>
+<td>首屏头条大卡：眉题 + 分类 + 衬线大标题 + 导语 + 来源</td>
+<td>P0</td>
+<td>头条取 <code>hot.js</code> 第 1 条；无数据时显示空态文案</td>
+</tr>
+<tr>
+<td>FR-13</td>
+<td>「今日最热」榜显示序号 + 标题 + 摘要 + 来源</td>
+<td>P0</td>
+<td>条数与 <code>hot.js</code> 一致，序号从 01 连续</td>
+</tr>
+<tr>
+<td>FR-14</td>
+<td>分类速览：按分类分组，每组显示条数与代表条目</td>
+<td>P1</td>
+<td>分组条数之和等于当期条数</td>
+</tr>
+<tr>
+<td>FR-15</td>
+<td>频道入口：科技 / 地缘政治，显示条数与来源家数</td>
+<td>P1</td>
+<td>数字与 <code>channels.js</code> 一致</td>
+</tr>
+<tr>
+<td>FR-16</td>
+<td>功能键：筛选 / 折叠 / 图片 / 分类，各自打开独立页面</td>
+<td>P1</td>
+<td>4 个入口均可跳转；图片无封面时提示而非进空页</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-3-阅读端-频道与列表-fr-20-fr-27">4.3 阅读端 · 频道与列表（FR-20 ~ FR-27）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>优先级</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-20</td>
+<td>科技频道：5 个今日热词 + 信源头条 + 全部报道</td>
+<td>P1</td>
+<td>热词按关键词覆盖度排序；头条每家来源 1 条</td>
+</tr>
+<tr>
+<td>FR-21</td>
+<td>地缘政治频道：冲突/战争条目置顶 + 中国亚洲视角单列</td>
+<td>P1</td>
+<td>每家来源 1 条头条，战争相关条目带标签</td>
+</tr>
+<tr>
+<td>FR-22</td>
+<td>各报纸头条：全部来源的头条，按地区分栏</td>
+<td>P0</td>
+<td>报纸家数 <strong>等于</strong>当期来源家数（不得因分类过滤漏掉财经等来源）</td>
+</tr>
+<tr>
+<td>FR-23</td>
+<td>分类清单页：按分类展示条数、来源数、代表条目</td>
+<td>P1</td>
+<td>分类合计等于当期条数</td>
+</tr>
+<tr>
+<td>FR-24</td>
+<td>分类详情页：单分类下全部条目</td>
+<td>P1</td>
+<td>只含该分类条目</td>
+</tr>
+<tr>
+<td>FR-25</td>
+<td>筛选页：地区 / 分类 / 来源 / 时效 / 多源，多选组合</td>
+<td>P1</td>
+<td>组合条件为「与」关系；结果条数实时显示</td>
+</tr>
+<tr>
+<td>FR-26</td>
+<td>折叠页：纯标题列表，密度更高</td>
+<td>P2</td>
+<td>条数等于当期收录数</td>
+</tr>
+<tr>
+<td>FR-27</td>
+<td>图片页：仅展示有 <code>og:image</code> 的条目</td>
+<td>P2</td>
+<td>无图时不进空页；图片加载失败静默移除该卡</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-4-阅读端-详情与个人-fr-30-fr-34">4.4 阅读端 · 详情与个人（FR-30 ~ FR-34）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>优先级</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-30</td>
+<td>详情页：kicker + 衬线大标题 + 导语 + 来源链接列表</td>
+<td>P0</td>
+<td>从首页/热20/频道/报纸/分类任一处点入，都打开<strong>对应那一条</strong>（不得全部跳第一条）</td>
+</tr>
+<tr>
+<td>FR-31</td>
+<td>详情页展示时效标签（今天 / N 天前）</td>
+<td>P1</td>
+<td>当期条目显示「今天」或「刚刚」</td>
+</tr>
+<tr>
+<td>FR-32</td>
+<td>原文链接可复制</td>
+<td>P1</td>
+<td>复制成功有 toast；无链接时提示「这条没有原文链接」</td>
+</tr>
+<tr>
+<td>FR-33</td>
+<td>收藏：本地存储，跨页面同步</td>
+<td>P1</td>
+<td>收藏/取消即时生效；返回列表后状态同步</td>
+</tr>
+<tr>
+<td>FR-34</td>
+<td>收藏页：列出已收藏条目，可取消</td>
+<td>P1</td>
+<td>与收藏状态一致；空态有提示</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-5-阅读端-选题工作流-fr-40-fr-45">4.5 阅读端 · 选题工作流（FR-40 ~ FR-45）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>优先级</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-40</td>
+<td>选题页展示当日 20 个候选，可勾选最多 5 个</td>
+<td>P1</td>
+<td>第 6 个被拒绝并提示；选择本地持久化</td>
+</tr>
+<tr>
+<td>FR-41</td>
+<td>页面显示当前选题日期与阶段（proposed / researched / selected…）</td>
+<td>P1</td>
+<td>与 <code>workflow.js</code> 一致；非今日给出警示</td>
+</tr>
+<tr>
+<td>FR-42</td>
+<td>脉络页展示已选 5 题的来龙去脉时间线</td>
+<td>P1</td>
+<td>无历史正文时明确写「不编造脉络」</td>
+</tr>
+<tr>
+<td>FR-43</td>
+<td>脉络页可选定 1 个终选题</td>
+<td>P1</td>
+<td>未选时点击下一步提示「请先选 1 条」</td>
+</tr>
+<tr>
+<td>FR-44</td>
+<td>深评页展示终选题成稿全文</td>
+<td>P1</td>
+<td>未生成时明确写「系统不会为未选题目编造评论」</td>
+</tr>
+<tr>
+<td>FR-45</td>
+<td>选题变更时，终选题自动失效</td>
+<td>P1</td>
+<td>改短名单后旧终选题不再生效</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-6-后台-内容排版台-fr-50-fr-58">4.6 后台 · 内容排版台（FR-50 ~ FR-58）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>优先级</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-50</td>
+<td>后台默认只展示当期新闻，顶栏显示期次日期</td>
+<td>P0</td>
+<td>列表条数等于当期条数；顶栏 chip 显示 <code>2026-12-07</code></td>
+</tr>
+<tr>
+<td>FR-51</td>
+<td>提供「仅本期 / 全部日期」切换，仅影响展示</td>
+<td>P0</td>
+<td>切到全部日期能看到 424 条档案；切回不丢改动</td>
+</tr>
+<tr>
+<td>FR-52</td>
+<td>新闻收录：勾选收录、改标题、改摘要、调序号</td>
+<td>P0</td>
+<td>改动有「未保存」标记；切面板不丢（草稿恢复）</td>
+</tr>
+<tr>
+<td>FR-53</td>
+<td>今日最热 20：按热度推荐池勾选、调序，上限 20</td>
+<td>P0</td>
+<td>第 21 条被拒绝；已选条目顺序即展示顺序</td>
+</tr>
+<tr>
+<td>FR-54</td>
+<td>智能分类：给出推荐分类、置信度、命中理由，可采纳</td>
+<td>P1</td>
+<td>只分析当期条目；采纳后写回真源并重建数据</td>
+</tr>
+<tr>
+<td>FR-55</td>
+<td>分类清单 / 来源报纸面板：按当期口径统计</td>
+<td>P1</td>
+<td>来源条数为当期条数，不是全量语料条数</td>
+</tr>
+<tr>
+<td>FR-56</td>
+<td>选题工作流面板：显示运行状态 + 20 候选勾选（≤5）</td>
+<td>P1</td>
+<td>状态卡显示日期/阶段/runId/候选数</td>
+</tr>
+<tr>
+<td>FR-57</td>
+<td>应用前预览：弹窗渲染当前内存态首屏，确认后才写入</td>
+<td>P1</td>
+<td>预览反映未保存改动；取消不写入</td>
+</tr>
+<tr>
+<td>FR-58</td>
+<td>保存失败必须回滚，不得污染真源</td>
+<td>P0</td>
+<td>校验失败返回 422，<code>content.json</code> 逐字节不变</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-7-构建与数据链路-fr-60-fr-66">4.7 构建与数据链路（FR-60 ~ FR-66）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>优先级</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-60</td>
+<td><code>content.json</code> 是唯一可编辑真源，派生数据全部自动生成</td>
+<td>P0</td>
+<td>手改 <code>data/*.js</code> 会在下次构建被覆盖（文件头有警示注释）</td>
+</tr>
+<tr>
+<td>FR-61</td>
+<td>构建幂等：同一真源反复构建结果逐字节相同</td>
+<td>P0</td>
+<td>连跑两次 <code>apply_content.py</code>，<code>data/*.js</code> 无变化</td>
+</tr>
+<tr>
+<td>FR-62</td>
+<td>条目 <code>id</code> 全链路统一，不重新编号</td>
+<td>P0</td>
+<td><code>news/hot/channels</code> 的 id 都能在 <code>all.js</code> 中找到</td>
+</tr>
+<tr>
+<td>FR-63</td>
+<td>概览统计按当期重算，不沿用全量数字</td>
+<td>P0</td>
+<td>首页「154 条 / 47 家」与数据文件一致</td>
+</tr>
+<tr>
+<td>FR-64</td>
+<td>提供期次切换脚本 <code>set_edition.py</code>，支持 <code>--list</code> 与 <code>--dry-run</code></td>
+<td>P1</td>
+<td>切换前自动备份 <code>content.json</code></td>
+</tr>
+<tr>
+<td>FR-65</td>
+<td>提供一键自检 <code>selftest.py</code></td>
+<td>P1</td>
+<td>覆盖数据/结构/接口，失败有明确断言信息</td>
+</tr>
+<tr>
+<td>FR-66</td>
+<td>频道数据由构建脚本派生，不手工维护</td>
+<td>P1</td>
+<td><code>channels.js</code> 由 <code>build_channels.py</code> 生成，含 <code>date</code> 字段</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-8-非功能需求-nfr">4.8 非功能需求（NFR）</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>ID</th>
+<th>需求</th>
+<th>验收标准</th>
+</tr></thead><tbody>
+<tr>
+<td>NFR-01</td>
+<td>小程序包体积 &lt; 2 MB</td>
+<td>当前约 130 KB（数据 380 KB 上限内）</td>
+</tr>
+<tr>
+<td>NFR-02</td>
+<td>无网络请求、无隐私 API</td>
+<td>全项目无 <code>wx.request</code> 等调用；仅本地存储与剪贴板</td>
+</tr>
+<tr>
+<td>NFR-03</td>
+<td>首屏可读性：中文正文行高 ≥ 1.6，标题光学字号分级</td>
+<td>字号 44 / 31 / 26 / 21 rpx 四级</td>
+</tr>
+<tr>
+<td>NFR-04</td>
+<td>兼容性：微信基础库 ≥ 2.20，iOS/Android 均可</td>
+<td>无平台特定 API</td>
+</tr>
+<tr>
+<td>NFR-05</td>
+<td>后台零第三方依赖</td>
+<td>仅 Python 标准库 + 可选 opencc</td>
+</tr>
+<tr>
+<td>NFR-06</td>
+<td>所有页面有明确空态，不出现白屏</td>
+<td>空列表/无数据均有文案</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="5-需求追踪矩阵">5. 需求追踪矩阵</h2>
+<div class='table-wrap'><table><thead><tr>
+<th>需求</th>
+<th>对应用例</th>
+<th>验证方式</th>
+</tr></thead><tbody>
+<tr>
+<td>FR-01 / FR-02 / FR-03</td>
+<td>TC-D01、TC-D02</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-04</td>
+<td>TC-D01、TC-B02</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-05</td>
+<td>TC-D03、TC-D11</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-10 / FR-11</td>
+<td>TC-F01、TC-F09</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-12 / FR-13</td>
+<td>TC-SM-01、TC-F03</td>
+<td>冒烟 + 自动化</td>
+</tr>
+<tr>
+<td>FR-14 / FR-15 / FR-16</td>
+<td>TC-SM-02、TC-SM-03</td>
+<td>冒烟</td>
+</tr>
+<tr>
+<td>FR-20 / FR-21</td>
+<td>TC-SM-03</td>
+<td>冒烟</td>
+</tr>
+<tr>
+<td>FR-22</td>
+<td>TC-D11、TC-SM-03</td>
+<td>自动化 + 冒烟</td>
+</tr>
+<tr>
+<td>FR-23 / FR-24 / FR-25 / FR-26 / FR-27</td>
+<td>TC-SM-04、TC-SM-05</td>
+<td>冒烟</td>
+</tr>
+<tr>
+<td>FR-30</td>
+<td>TC-F03、TC-SM-06</td>
+<td>自动化 + 冒烟</td>
+</tr>
+<tr>
+<td>FR-31 / FR-32 / FR-33 / FR-34</td>
+<td>TC-F04、TC-F08</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-40 ~ FR-45</td>
+<td>TC-SM-07、TC-SM-08</td>
+<td>冒烟</td>
+</tr>
+<tr>
+<td>FR-50 / FR-51</td>
+<td>TC-B02、TC-B03</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-52 / FR-53 / FR-54</td>
+<td>TC-B08、TC-SM-09</td>
+<td>自动化 + 冒烟</td>
+</tr>
+<tr>
+<td>FR-55 / FR-56</td>
+<td>TC-B05、TC-B06</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-57 / FR-58</td>
+<td>TC-B08、TC-B09</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>FR-60 ~ FR-66</td>
+<td>TC-D10、TC-S01 ~ TC-S07</td>
+<td>自动化</td>
+</tr>
+<tr>
+<td>NFR-02</td>
+<td>TC-S07</td>
+<td>自动化</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="6-已知限制">6. 已知限制</h2>
+<ol>
+<li><strong>当期条数</strong>：<code>content.json</code> 是 12-06 的快照语料（424 条），按「地区当地日」口径</li>
+</ol>
+<p>归入 12-07 期次的共 <strong>154 条 / 47 家来源</strong>（亚洲 12-07 当天 70 条 + 欧美当地 12-06 共 84 条）。 12-07 实际抓取到 72 条，但未并入语料库 —— 需重跑 <code>build_corpus.py</code> + <code>enrich.py</code> 才能补全（本期未做，见开发文档 §9）。</p>
+<ol>
+<li><strong>多源合并为空</strong>：当期 0 条多源，首页「多源报道」区块会显示 0，属数据事实非缺陷。</li>
+<li><strong>配图缺失</strong>：当期条目均无 <code>og:image</code>，图片页为空，已改为提示不进空页。</li>
+<li><strong>深评为空</strong>：本期只跑到 <code>proposed</code> 阶段（20 候选、0 短名单），深评页显示诚实空态。</li>
+</ol>
+</section>
+
+<section class="doc" id="dev">
+  <h2>二、产品开发文档（v1.0）</h2>
+  <h1 id="newsradar-小程序-产品开发文档">NewsRadar 小程序 · 产品开发文档</h1>
+<div class='table-wrap'><table><thead><tr>
+<th>项</th>
+<th>内容</th>
+</tr></thead><tbody>
+<tr>
+<td>版本</td>
+<td>v1.0</td>
+</tr>
+<tr>
+<td>日期</td>
+<td>2026-12-07</td>
+</tr>
+<tr>
+<td>对应需求</td>
+<td><code>功能需求清单.md</code> v1.0</td>
+</tr>
+<tr>
+<td>测试文档</td>
+<td><code>测试用例.md</code></td>
+</tr>
+<tr>
+<td>当前期次</td>
+<td>2026-12-07（154 条 / 47 家来源 / 8 类）</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="1-架构总览">1. 架构总览</h2>
+<p>三层结构，<strong>单向数据流</strong>，没有服务端参与运行时：</p>
+<pre><code>① 语料层（离线）            ② 内容真源（可编辑）        ③ 派生数据（自动生成）      ④ 消费端
+─────────────────         ─────────────────         ─────────────────       ──────────
+writing-output/*.json  →   studio/content.json   →   data/news.js        →   小程序 15 个页面
+rss / list / merge         （唯一可编辑输入）           data/all.js
+clusters / digest                                    data/hot.js
+                                                     data/channels.js
+                                                     data/workflow.js
+                                                              ↑
+                                                    studio/server.py 后台读写 content.json
+                                                    调用 apply_content.py 重建 ③</code></pre>
+<p><strong>关键原则</strong></p>
+<ol>
+<li>只有 <code>content.json</code> 可以手改/后台改；<code>data/*.js</code> 全部是派生物，文件头带警示注释。</li>
+<li>期次（<code>meta.editionDate</code>）是全局唯一口径，所有派生数据都要经过 <code>studio/edition.py</code> 过滤。</li>
+<li>后台只读写 <code>content.json</code>；小程序只读 <code>data/*.js</code>。两者通过构建脚本解耦。</li>
+</ol>
+<hr>
+<h2 id="2-目录结构">2. 目录结构</h2>
+<pre><code>newsreader-miniapp/
+├── app.js / app.json / app.wxss      # 小程序入口与全局样式令牌
+├── pages/                            # 15 个页面（见 §7）
+├── data/                             # 派生的数据层（禁止手改）
+│   ├── news.js                       # 当期收录条目（首页）
+│   ├── all.js                        # 当期全部条目（详情页索引）
+│   ├── hot.js                        # 今日最热 20
+│   ├── channels.js                   # 频道 / 分类 / 各报纸头条
+│   └── workflow.js                   # 选题 20→5→1 + 概览统计
+├── utils/
+│   ├── store.js                      # 收藏（本地存储）
+│   ├── view.js                       # 筛选状态与过滤逻辑
+│   ├── freshness.js                  # 时效标签（今天 / N 天前）
+│   └── workflow.js                   # 选题选择本地持久化
+├── studio/                           # 本地内容排版后台
+│   ├── server.py                     # HTTP 服务（标准库）
+│   ├── index.html                    # 单文件后台（6 个面板）
+│   ├── content.json                  # ★ 内容真源
+│   ├── edition.py                    # ★ 期次规则（本次新增）
+│   ├── set_edition.py                # ★ 切换期次（本次新增）
+│   ├── apply_content.py              # 真源 → data/*.js
+│   ├── build_channels.py             # 真源 → channels.js
+│   ├── preview.py                    # 渲染后台「预览小程序」
+│   ├── classifier.py / t2s.py        # 智能分类 / 繁简转换
+│   ├── sync_daily.py                 # 同步当日选题
+│   ├── selftest.py                   # ★ 一键自检（本次新增）
+│   └── tests/logic_test.js           # ★ 前端逻辑单测（本次新增）
+├── preview/                          # 手机壳视觉预览（真实 WXSS 渲染）
+└── docs/                             # 需求 / 开发 / 测试文档</code></pre>
+<hr>
+<h2 id="3-数据模型">3. 数据模型</h2>
+<h3 id="3-1-studio-content-json-内容真源">3.1 <code>studio/content.json</code>（内容真源）</h3>
+<pre><code class="lang-jsonc">{
+  &quot;meta&quot;: {
+    &quot;date&quot;: &quot;2026-12-07&quot;,          // 期次日期（与 editionDate 同步）
+    &quot;editionDate&quot;: &quot;2026-12-07&quot;,   // ★ 唯一期次真源
+    &quot;title&quot;: &quot;NewsRadar 内容底稿&quot;,
+    &quot;corpusStats&quot;: { }             // 语料统计快照（仅展示用）
+  },
+  &quot;news&quot;: [                        // 全量档案（424 条），含历史日期
+    {
+      &quot;id&quot;: &quot;c000&quot;,                // ★ 全链路统一 id，不重编号
+      &quot;title&quot;: &quot;…&quot;, &quot;titleEn&quot;: &quot;…&quot;, &quot;summary&quot;: &quot;…&quot;,
+      &quot;sources&quot;: [&quot;新华网&quot;],        // 来源名数组，长度即 heat
+      &quot;region&quot;: &quot;中国大陆&quot;, &quot;category&quot;: &quot;地缘政治与战争&quot;,
+      &quot;keywords&quot;: [&quot;…&quot;],
+      &quot;time&quot;: &quot;2026-12-07T10:30:00+08:00&quot;,  // ★ 期次判定依据
+      &quot;url&quot;: &quot;https://…&quot;,
+      &quot;included&quot;: true,            // ★ 是否进小程序（只对当期有效）
+      &quot;order&quot;: 0,                  // 当期展示顺序
+      &quot;eventId&quot;: &quot;c000&quot;, &quot;eventSize&quot;: 1
+    }
+  ],
+  &quot;sources&quot;: [ { &quot;name&quot;: &quot;新华网&quot;, &quot;count&quot;: 13, &quot;region&quot;: &quot;中国大陆&quot; } ],
+  &quot;hot20&quot;: [ { &quot;id&quot;: &quot;c000&quot;, &quot;title&quot;: &quot;…&quot;, &quot;order&quot;: 0, &quot;image&quot;: &quot;&quot; } ],
+  &quot;workflow&quot;: { &quot;candidates&quot;: [ ], &quot;shortlist&quot;: [ ], &quot;commentary&quot;: { } }
+}</code></pre>
+<blockquote><code>sources[*].count</code> 是<strong>全量语料</strong>的条数。当期条数必须由 <code>edition.edition_sources()</code> 重算，不能直接沿用，否则「本期 47 家」会显示成全量 60+ 家的条数。</blockquote>
+<h3 id="3-2-派生数据-data-js">3.2 派生数据 <code>data/*.js</code></h3>
+<p>统一格式（便于正则解析与自检）：</p>
+<pre><code class="lang-js">// 由 studio/apply_content.py 从 content.json 生成，请勿手工编辑
+module.exports = {&quot;date&quot;:&quot;2026-12-07&quot;,&quot;items&quot;:[…],&quot;count&quot;:49};</code></pre>
+<div class='table-wrap'><table><thead><tr>
+<th>文件</th>
+<th>顶层字段</th>
+<th>条目关键字段</th>
+<th>消费方</th>
+</tr></thead><tbody>
+<tr>
+<td><code>news.js</code></td>
+<td><code>date</code>、<code>items</code></td>
+<td><code>no</code>、<code>id</code>、<code>title</code>、<code>summary</code>、<code>sources</code>、<code>heat</code>、<code>multi</code>、<code>time</code></td>
+<td>首页、收藏、分类、折叠、筛选</td>
+</tr>
+<tr>
+<td><code>all.js</code></td>
+<td><code>date</code>、<code>count</code>、<code>items</code></td>
+<td><code>id</code>、<code>title</code>、<code>summary</code>、<code>sources</code>、<code>time</code>、<code>url</code></td>
+<td>详情页索引</td>
+</tr>
+<tr>
+<td><code>hot.js</code></td>
+<td><code>date</code>、<code>count</code>、<code>items</code></td>
+<td><code>no</code>、<code>id</code>、<code>title</code>、<code>image</code>、<code>links</code>、<code>memberIds</code></td>
+<td>首页热榜、图片页</td>
+</tr>
+<tr>
+<td><code>channels.js</code></td>
+<td><code>date</code>、<code>categories</code>、<code>tech</code>、<code>geo</code>、<code>papers</code>、<code>stats</code></td>
+<td><code>id</code>、<code>source</code>、<code>region</code>、<code>warScore</code></td>
+<td>科技/地缘/报纸/分类页</td>
+</tr>
+<tr>
+<td><code>workflow.js</code></td>
+<td><code>date</code>、<code>runId</code>、<code>stage</code>、<code>candidates</code>、<code>shortlist</code>、<code>commentary</code>、<code>overview</code></td>
+<td><code>topicId</code>、<code>no</code>、<code>title</code>、<code>shortlisted</code></td>
+<td>选题/脉络/深评/关于</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="4-期次机制-本次核心改动">4. 期次机制（本次核心改动）</h2>
+<h3 id="4-1-规则">4.1 规则</h3>
+<ol>
+<li><strong>唯一真源</strong>：<code>content.json</code> → <code>meta.editionDate</code>（<code>YYYY-MM-DD</code>）。</li>
+<li><strong>日期判定</strong>：<code>edition.item_date(item)</code> —— 先把 <code>time</code> 还原成绝对时刻，再换算到</li>
+</ol>
+<p><strong>该条目所属地区的当地日</strong>（<code>region</code> 决定偏移：中国大陆/台湾/其他华语 +0、日本 +1、欧美 −13）。</p>
+<ul>
+<li>抓取端对欧美源存 UTC（<code>2026-12-06T23:36:01+00:00</code>），截字符串会判成 12-06，</li>
+</ul>
+<p>换算后当地仍是 12-06、北京已是 12-07，需按当地日归一。</p>
+<ul>
+<li>只有日期没有时刻的（URL 反解 <code>2026-12-06</code>）无法换算，原样使用。</li>
+<li><strong>欧美回落一天</strong>：<code>region_target_date()</code> 对欧美取 <code>editionDate − 1</code>，其余地区取</li>
+</ul>
+<p><code>editionDate</code>。原因：北京 D 日白天出报时，欧美当地还停在 D−1，D 日新闻流尚未形成 （语料里欧美最新一天就是 D−1）。 <strong>这条规则是纯日期计算，不读系统时钟</strong> —— 早期按「当地现在几点」判断，会导致同一期次 在不同时间打开条数不同（实测 20:57 是 154 条、过零点变 70 条），已修正。</p>
+<ol>
+<li><strong>缺时间排除</strong>：<code>time</code> 为空的条目永不进小程序。</li>
+<li><strong>切换期次必须重算</strong>：<code>included</code> / <code>order</code> / <code>hot20</code> 是「针对某一期的编辑选择」，</li>
+</ol>
+<p>换期后语义失效，必须由 <code>set_edition.py</code> 重算。</p>
+<h3 id="4-2-实现位置">4.2 实现位置</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>位置</th>
+<th>职责</th>
+</tr></thead><tbody>
+<tr>
+<td><code>studio/edition.py</code></td>
+<td><code>edition_date()</code> / <code>item_date()</code> / <code>in_edition()</code> / <code>edition_news()</code> / <code>edition_sources()</code> / <code>edition_summary()</code></td>
+</tr>
+<tr>
+<td><code>studio/set_edition.py</code></td>
+<td>切换期次：写 <code>meta</code>、重算 <code>included</code>/<code>order</code>/<code>hot20</code>、备份真源</td>
+</tr>
+<tr>
+<td><code>studio/apply_content.py</code></td>
+<td>生成 <code>news/all/hot/workflow</code> 时全部走 <code>edition_news()</code></td>
+</tr>
+<tr>
+<td><code>studio/build_channels.py</code></td>
+<td>生成 <code>channels.js</code> 时只处理当期条目</td>
+</tr>
+<tr>
+<td><code>studio/preview.py</code></td>
+<td><code>scoped_news()</code>：预览也只渲染当期；期次缺失时退回全量防白屏</td>
+</tr>
+<tr>
+<td><code>studio/server.py</code></td>
+<td><code>/api/edition</code> 返回期次统计；<code>/api/classify</code> 只分析当期</td>
+</tr>
+<tr>
+<td><code>studio/index.html</code></td>
+<td>顶栏期次 chip + 「仅本期 / 全部日期」切换（仅影响展示）</td>
+</tr>
+<tr>
+<td><code>pages/*</code></td>
+<td>不写死日期，全部从数据读</td>
+</tr>
+</tbody></table></div>
+<h3 id="4-3-操作流程">4.3 操作流程</h3>
+<pre><code class="lang-bash"># 1. 看有哪些日期可选
+python3 studio/set_edition.py --list
+
+# 2. 预演（不写盘）
+python3 studio/set_edition.py --date 2026-12-07 --dry-run
+
+# 3. 正式切换（自动备份 content.json → content.json.bak.edition）
+python3 studio/set_edition.py --date 2026-12-07
+
+# 4. 重建数据层
+python3 studio/apply_content.py
+
+# 5. 自检
+python3 studio/selftest.py</code></pre>
+<h3 id="4-4-为什么不能只在前端过滤">4.4 为什么不能只在前端过滤</h3>
+<p>如果只在页面里过滤，会出现三类问题（本期已全部修掉）：</p>
+<ul>
+<li><code>channels.js</code> 仍是全量 → 科技/地缘频道混进旧闻；</li>
+<li><code>workflow.overview</code> 仍是全量 → 首页报头写 12-07、数字却是 424；</li>
+<li><code>hot20</code> 仍含旧日期 → 「今日最热」出现昨天的新闻。</li>
+</ul>
+<p>所以过滤必须发生在<strong>构建期</strong>，页面只负责渲染。</p>
+<hr>
+<h2 id="5-后台服务-studio-server-py">5. 后台服务（<code>studio/server.py</code>）</h2>
+<p>启动：</p>
+<pre><code class="lang-bash">python3 studio/server.py            # http://127.0.0.1:8787
+python3 studio/server.py --port 9000</code></pre>
+<h3 id="5-1-接口契约">5.1 接口契约</h3>
+<div class='table-wrap'><table><thead><tr>
+<th>方法</th>
+<th>路径</th>
+<th>说明</th>
+<th>成功</th>
+</tr></thead><tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/health</code></td>
+<td>存活检查</td>
+<td>200 <code>{ok:true,service}</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/content</code></td>
+<td>全量真源（含历史档案，供「全部日期」查看）</td>
+<td>200</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/edition</code></td>
+<td>期次统计 + 可选日期列表</td>
+<td>200</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/preview</code></td>
+<td>渲染已保存内容的预览 HTML</td>
+<td>200 text/html</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/classify</code></td>
+<td>智能分类分析（<strong>仅当期</strong>）</td>
+<td>200</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/workflow</code></td>
+<td>选题运行状态</td>
+<td>200</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/workflow/data</code></td>
+<td>当日选题数据（<code>data/workflow.js</code>）</td>
+<td>200</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/content</code></td>
+<td>保存真源并重建数据层</td>
+<td>200；校验失败 <strong>422 并回滚</strong></td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/preview</code></td>
+<td>渲染内存态（含未保存改动）</td>
+<td>200 text/html</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/classify/apply</code></td>
+<td>采纳分类建议并重建</td>
+<td>200</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/workflow/sync</code></td>
+<td>同步当日选题</td>
+<td>200</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/</code> <code>/index.html</code> <code>/hot.html</code> <code>/smart.html</code> <code>/cats.html</code> <code>/sources.html</code> <code>/workflow.html</code></td>
+<td>后台各面板（同一文件按 URL 切面板）</td>
+<td>200</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/assets/*</code></td>
+<td>热20 封面图（白名单，仅图片后缀）</td>
+<td>200</td>
+</tr>
+</tbody></table></div>
+<h3 id="5-2-保存的事务语义">5.2 保存的事务语义</h3>
+<pre><code>读 body → 备份 content.json（内存 bytes）
+       → 原子写入新真源
+       → subprocess 调用 apply_content.py
+       → 失败：用备份字节回滚，返回 422（只回传最后一行业务错误）
+       → 成功：返回 200 + 重建摘要</code></pre>
+<p><strong>这是硬要求</strong>：任何校验失败都不能让非法内容留在 <code>content.json</code>。</p>
+<hr>
+<h2 id="6-构建脚本清单">6. 构建脚本清单</h2>
+<div class='table-wrap'><table><thead><tr>
+<th>脚本</th>
+<th>输入</th>
+<th>输出</th>
+<th>用途</th>
+</tr></thead><tbody>
+<tr>
+<td><code>init_content.py</code></td>
+<td><code>temp_20261203_01</code> 产物</td>
+<td><code>content.json</code></td>
+<td>首次初始化真源</td>
+</tr>
+<tr>
+<td><code>build_corpus.py</code></td>
+<td><code>writing-output/*</code></td>
+<td><code>corpus.json</code></td>
+<td>合并去重语料</td>
+</tr>
+<tr>
+<td><code>enrich.py</code></td>
+<td><code>corpus.json</code></td>
+<td>中文标题/摘要</td>
+<td>补翻译与分类（走统一 LLM 接入层）</td>
+</tr>
+<tr>
+<td><code>backfill_time.py</code></td>
+<td><code>content.json</code></td>
+<td>回填 <code>time</code></td>
+<td>从 URL 反解日期</td>
+</tr>
+<tr>
+<td><code>check_freshness.py</code></td>
+<td><code>content.json</code></td>
+<td>时效报告</td>
+<td>RSS / 网页元数据两级补时间</td>
+</tr>
+<tr>
+<td><code>set_edition.py</code></td>
+<td><code>content.json</code></td>
+<td>改期次</td>
+<td><strong>本期新增</strong></td>
+</tr>
+<tr>
+<td><code>apply_content.py</code></td>
+<td><code>content.json</code></td>
+<td><code>news/all/hot/workflow.js</code></td>
+<td>主构建</td>
+</tr>
+<tr>
+<td><code>build_channels.py</code></td>
+<td><code>content.json</code></td>
+<td><code>channels.js</code></td>
+<td>频道/分类/报纸</td>
+</tr>
+<tr>
+<td><code>sync_daily.py</code></td>
+<td><code>writing-output/&lt;date&gt;/runs/*</code></td>
+<td><code>workflow.js</code></td>
+<td>同步当日选题（非当日拒绝，退出码 3）</td>
+</tr>
+<tr>
+<td><code>classifier.py</code></td>
+<td>当期条目</td>
+<td>分类建议 + 置信度</td>
+<td>智能分类</td>
+</tr>
+<tr>
+<td><code>selftest.py</code></td>
+<td>全部</td>
+<td>通过/失败报告</td>
+<td><strong>本期新增</strong></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="7-页面清单">7. 页面清单</h2>
+<div class='table-wrap'><table><thead><tr>
+<th>#</th>
+<th>路径</th>
+<th>名称</th>
+<th>数据依赖</th>
+<th>Tab</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td><code>pages/index/index</code></td>
+<td>今日（首页）</td>
+<td>news / hot / channels / workflow</td>
+<td>✅ 今日</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>pages/topics/topics</code></td>
+<td>选题 20→5</td>
+<td>workflow</td>
+<td>✅ 选题</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>pages/context/context</code></td>
+<td>脉络 5→1</td>
+<td>workflow</td>
+<td>✅ 脉络</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>pages/review/review</code></td>
+<td>深评</td>
+<td>workflow</td>
+<td>✅ 深评</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>pages/saved/saved</code></td>
+<td>收藏</td>
+<td>news + 本地存储</td>
+<td>✅ 收藏</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>pages/detail/detail</code></td>
+<td>详情</td>
+<td>all + news + hot + channels</td>
+<td>—</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>pages/tech/tech</code></td>
+<td>科技频道</td>
+<td>channels.tech</td>
+<td>—</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>pages/geo/geo</code></td>
+<td>地缘政治</td>
+<td>channels.geo</td>
+<td>—</td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>pages/papers/papers</code></td>
+<td>各报纸头条</td>
+<td>channels.papers（可切 tech/geo）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>pages/category/category</code></td>
+<td>单分类</td>
+<td>news</td>
+<td>—</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>pages/categories/categories</code></td>
+<td>分类清单</td>
+<td>news</td>
+<td>—</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>pages/filter/filter</code></td>
+<td>筛选</td>
+<td>news + view</td>
+<td>—</td>
+</tr>
+<tr>
+<td>13</td>
+<td><code>pages/compact/compact</code></td>
+<td>折叠标题</td>
+<td>news</td>
+<td>—</td>
+</tr>
+<tr>
+<td>14</td>
+<td><code>pages/gallery/gallery</code></td>
+<td>图片</td>
+<td>hot（有 image 的）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>15</td>
+<td><code>pages/about/about</code></td>
+<td>关于</td>
+<td>workflow</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p><strong>详情页索引策略</strong>：<code>buildIndex()</code> 合并 <code>all.js</code> + <code>news.js</code> + <code>hot.js</code> + 频道头条， 按原始 <code>id</code> 建表。任一处点入都能命中对应条目 —— 这是历史 bug（全部跳第一条）的修复点， 不可退回「只查 news.js」。</p>
+<hr>
+<h2 id="8-测试与自检">8. 测试与自检</h2>
+<pre><code class="lang-bash">python3 studio/selftest.py            # 数据 + 结构 + 前端逻辑 + 页面冒烟 + 接口
+python3 studio/selftest.py --no-api   # 不依赖后台服务
+node studio/tests/logic_test.js       # 前端逻辑单测（10 项）
+node studio/tests/pages_smoke.js      # 15 个页面挂载 + 主要交互（不依赖开发者工具）</code></pre>
+<p>自检覆盖 29 项：</p>
+<ul>
+<li><strong>D01–D11 数据层</strong>：期次纯度、五个文件期次一致、条数自洽、热20 合法、</li>
+</ul>
+<p>详情页索引覆盖、概览一致、字段完整、id 唯一、<strong>构建幂等</strong>、各报纸覆盖全部来源。</p>
+<ul>
+<li><strong>S01–S07 工程结构</strong>：页面四件套、TabBar 路径、JSON 合法、JS 语法、</li>
+</ul>
+<p>无硬编码旧日期、WXML 无禁用标签、无网络请求。</p>
+<ul>
+<li><strong>F01–F10 前端逻辑</strong>：期号、字段、索引、时效、筛选、收藏、分类合计、序号连续。</li>
+<li><strong>P01 页面冒烟</strong>：15 个页面全部挂载并执行 <code>onLoad</code>/<code>onShow</code> + 14 项主要交互</li>
+</ul>
+<p>（导航、详情跳转、收藏、复制、列表刷新），不依赖微信开发者工具。</p>
+<ul>
+<li><strong>B01–B09 后台接口</strong>：健康、期次口径、全量档案、预览期次、分类口径、</li>
+</ul>
+<p>选题数据、页面路由、<strong>保存→应用→回滚闭环</strong>、<strong>非法内容 422 回滚</strong>。</p>
+<hr>
+<h2 id="9-已知问题与后续">9. 已知问题与后续</h2>
+<div class='table-wrap'><table><thead><tr>
+<th>问题</th>
+<th>影响</th>
+<th>处理建议</th>
+</tr></thead><tbody>
+<tr>
+<td>当期 154 条 / 47 家来源（亚洲 12-07 当天 70 + 欧美当地 12-06 共 84）</td>
+<td>条数够读，但缺 12-07 当天抓到的 72 条</td>
+<td>重跑 <code>build_corpus.py</code> → <code>enrich.py</code> → <code>set_edition.py</code> 并入 12-07 实际抓取</td>
+</tr>
+<tr>
+<td>当期 0 条多源报道</td>
+<td>「多源」区块与 <code>multi</code> 筛选为空</td>
+<td>同上，语料补全后自然出现</td>
+</tr>
+<tr>
+<td>无配图（<code>image</code> 为空）</td>
+<td>图片页为空</td>
+<td>已改为提示不进空页；如需配图跑 <code>apply_images.py</code></td>
+</tr>
+<tr>
+<td>选题停在 <code>proposed</code></td>
+<td>深评页为空态</td>
+<td>需人工选 5 题 → <code>research</code> → 选 1 题 → 写深评</td>
+</tr>
+<tr>
+<td>后台「全部日期」切换是前端过滤</td>
+<td>切到全部日期时，热20/分类仍按当期口径</td>
+<td>属预期：热20 与分类始终代表「这一期」</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="10-变更记录">10. 变更记录</h2>
+<h3 id="v1-0-2026-12-07">v1.0（2026-12-07）</h3>
+<ul>
+<li>新增 <code>studio/edition.py</code>：期次规则单一真源（日期判定、来源重算、概览统计）。</li>
+<li>新增 <code>studio/set_edition.py</code>：期次切换（<code>--list</code> / <code>--dry-run</code> / 自动备份 / 重算 included+hot20）。</li>
+<li><code>apply_content.py</code>：<code>news/all/hot/workflow.overview</code> 全部按期次过滤；<code>date</code> 统一取 <code>editionDate</code>。</li>
+<li><code>build_channels.py</code>：频道与分类只处理当期；<strong>新增 <code>papers</code> 段</strong>（全部来源头条），</li>
+</ul>
+<p>修复「概览 10 家、报纸页 9 家」的口径缺口。</p>
+<ul>
+<li><code>preview.py</code>：新增 <code>scoped_news()</code>，预览只渲染当期，期次缺失时退回全量防白屏。</li>
+<li><code>server.py</code>：新增 <code>GET /api/edition</code>；<code>/api/classify</code> 改为当期口径。</li>
+<li><code>index.html</code>：顶栏期次 chip；「仅本期 / 全部日期」切换；全选/清空只作用于当前范围；</li>
+</ul>
+<p>摘要卡文案随范围变化；<code>recomputeHot()</code> 与 <code>renderNews()</code> 均按 <code>order</code> 排序， 保证「后台头版预览 = 小程序首屏头条」「后台列表顺序 = 小程序展示顺序」。</p>
+<ul>
+<li><code>pages/papers/papers.js</code>：支持 <code>channel=all</code>（默认），按来源去重合并科技+地缘+亚洲视角。</li>
+<li><code>pages/tech/*</code>：报纸入口改为「各报纸头条（全部来源）」，显示真实家数。</li>
+<li><code>pages/index/*</code>：无封面时提示「本期新闻暂无封面图」，不再进空页。</li>
+<li>新增 <code>studio/selftest.py</code>（29 项）、<code>studio/tests/logic_test.js</code>（10 项）、</li>
+</ul>
+<p><code>studio/tests/pages_smoke.js</code>（15 页 + 14 交互）。</p>
+<ul>
+<li><code>content.json</code>：<code>meta.date</code> / <code>meta.editionDate</code> = <code>2026-12-07</code>；</li>
+</ul>
+<p><code>included</code> 重算为当期 154 条；<code>hot20</code> 重算为当期前 20。</p>
+</section>
+
+<section class="doc">
+
+<h2 id="diff">三、文档 ↔ 实现 差异对照</h2>
+<p>下列每一行都是本次实跑取到的真值，不是文档里的声明值。</p>
+
+<div class="grid">
+  <div class="box good">
+    <h5>构建期口径（正确，已落盘）</h5>
+    <dl class="diff">
+      <dt>期次</dt><dd><b>2026-12-09</b></dd>
+      <dt>当期条目</dt><dd><b>86</b> 条</dd>
+      <dt>来源家数</dt><dd><b>33</b> 家</dd>
+      <dt>数据文件</dt><dd>news.js / all.js 均 86 条，期次一致</dd>
+    </dl>
+  </div>
+  <div class="box bad">
+    <h5>后台前端口径（错误，与截图一致）</h5>
+    <dl class="diff">
+      <dt>当期条目</dt><dd><b>69</b> 条（应为 86）</dd>
+      <dt>来源家数</dt><dd><b>28</b> 家（应为 33）</dd>
+      <dt>已收录</dt><dd><b>48</b> 条（应为 86）</dd>
+      <dt>成因</dt><dd>studio/index.html 的 <code>scopeNews()</code> 用
+        <code>time.slice(0,10) === d</code> 判期次，未走
+        <code>edition.in_edition()</code> 的「地区当地日 + 欧美回落一天」规则</dd>
+    </dl>
+  </div>
+</div>
+
+<h3 id="diff2">3.1 截图数字逐项对照</h3>
+<table>
+<thead><tr><th>后台卡片</th><th>截图显示</th><th>真实值</th><th>差异</th></tr></thead>
+<tbody>
+<tr><td>已收录进入小程序</td><td>48</td><td>86</td><td><span class="pill bad">口径错</span> 前端漏算 38 条</td></tr>
+<tr><td>本期条数</td><td>69</td><td>86</td><td><span class="pill bad">口径错</span> 少 17 条（欧美 12-08 回落日条目被漏掉）</td></tr>
+<tr><td>多源报道</td><td>5</td><td>6</td><td><span class="pill warn">随口径漂移</span></td></tr>
+<tr><td>来源报纸</td><td>28</td><td>33</td><td><span class="pill bad">口径错</span> 少 5 家</td></tr>
+<tr><td>新鲜（≤3天）</td><td>69</td><td>86</td><td><span class="pill bad">口径错</span></td></tr>
+<tr><td>过期（&gt;14天）</td><td>0</td><td>0</td><td><span class="pill ok">一致</span></td></tr>
+<tr><td>缺失时间</td><td>0</td><td>0</td><td><span class="pill ok">一致</span></td></tr>
+</tbody>
+</table>
+
+<h3 id="diff3">3.2 文档声明 vs 实际</h3>
+<table>
+<thead><tr><th>项</th><th>文档声明（v1.0 / 2026-12-07）</th><th>实际（2026-12-09）</th><th>状态</th></tr></thead>
+<tbody>
+<tr><td>当前期次</td><td>2026-12-07</td><td>2026-12-09</td><td><span class="pill warn">已过期</span></td></tr>
+<tr><td>当期条数</td><td>154</td><td>86</td><td><span class="pill warn">已过期</span></td></tr>
+<tr><td>来源家数</td><td>47</td><td>33</td><td><span class="pill warn">已过期</span></td></tr>
+<tr><td>分类数</td><td>8</td><td>6</td><td><span class="pill warn">已过期</span></td></tr>
+<tr><td>全量语料</td><td>424</td><td>308</td><td><span class="pill warn">已过期</span></td></tr>
+<tr><td>今日最热条数</td><td>20</td><td>13（hot20 数组 20 条，其中 7 条不在当期）</td><td><span class="pill bad">数据不一致</span></td></tr>
+<tr><td>选题阶段</td><td>proposed（20 候选 / 0 短名单）</td><td>proposed（20 候选 / 0 短名单）</td><td><span class="pill ok">一致</span></td></tr>
+<tr><td>自检结果</td><td>29 项全通过</td><td>26 / 29 通过</td><td><span class="pill bad">3 项失败</span></td></tr>
+<tr><td>NFR-01 包体积 &lt; 2MB</td><td>约 130 KB</td><td>约 2.8 MB（assets/hot20 封面图 2.3 MB 为主）</td><td><span class="pill bad">超标</span></td></tr>
+</tbody>
+</table>
+
+<h3 id="diff4">3.3 hot20 与 news 的数据分歧（4 条）</h3>
+<p>根因：<code>content.json</code> 的 <code>hot20[]</code> 是
+<code>dedupe_events.py</code> 写入的<strong>独立快照副本</strong>，
+它带着自己当时的 <code>time</code>；而 <code>news[]</code> 里同一条的
+<code>time</code> 后来被 <code>build_corpus.py</code> 重写。
+两份数据从此各说各话。</p>
+<table>
+<thead><tr><th>id</th><th>hot20 副本的 time</th><th>news 原件的 time</th><th>hot20 判入期</th><th>news 判入期</th><th>后果</th></tr></thead>
+<tbody>
+<tr><td>c085</td><td>2026-12-09T05:00:00Z</td><td>2026-12-08T21:31:00Z</td><td>否</td><td>是</td><td><span class="pill warn">在 all.js 但掉了热榜</span></td></tr>
+<tr><td>c130</td><td>2026-12-09T02:59:00Z</td><td>缺失</td><td>是</td><td>否</td><td><span class="pill bad">在热榜但 all.js 没有 → 详情页跳错条</span></td></tr>
+<tr><td>c117</td><td>2026-12-09T02:07:56Z</td><td>缺失</td><td>是</td><td>否</td><td><span class="pill bad">同上</span></td></tr>
+<tr><td>c126</td><td>2026-12-09T06:02:31Z</td><td>缺失</td><td>否</td><td>否</td><td><span class="pill warn">两边都掉（无害）</span></td></tr>
+</tbody>
+</table>
+<p>当前热榜实际落在 all.js 之外的有
+<b>2</b> 条：c117, c130。</p>
+
+
+<h2 id="rootcause">四、自检 3 项失败的根因</h2>
+<p>这不是「文档没写」，而是<strong>实现有实质缺陷</strong>。3 项失败分属 3 个不同根因。</p>
+
+<h3 id="rc1">4.1 D05 / TC-F03 —— 热榜条目详情页会跳错条</h3>
+<div class="box bad">
+<h5>根因</h5>
+<p>见 3.3 节。<code>hot20[]</code> 快照副本与 <code>news[]</code> 原件的
+<code>time</code> 字段分歧，导致 <code>build_hot()</code> 收进来的条目
+在 <code>build_all()</code> 里不存在。详情页靠 <code>all.js</code> 建索引，
+索引缺失就回落到第一条 —— 正是开发文档 §7 明令「不可退回」的老 bug。</p>
+<h5>证据</h5>
+<p>自检：<code>hot 有 2 条不在 all.js：['c130', 'c117']</code></p>
+</div>
+
+<h3 id="rc2">4.2 B08 —— 保存闭环测的是被口径排除掉的条目</h3>
+<div class="box warn">
+<h5>根因</h5>
+<p>测试用例 <code>b08()</code> 用 <code>time[:10] == date</code> 挑目标条目，
+挑中的是 <code>c000</code>（欧美源，time 存 UTC）。
+构建期按「欧美回落一天」规则判定，它<strong>根本不属于当期</strong>，
+所以标题改对了也不会出现在 news.js 里 —— 断言必然失败。
+测试本身的口径与实现口径不一致。</p>
+<h5>证据</h5>
+<p><code>c000 item_date=2026-12-09</code>，但欧美当期目标日是 <code>2026-12-08</code>，
+<code>in_edition=False</code>。</p>
+</div>
+
+<h3 id="rc3">4.3 TC-F01 —— 期号测试断言写死了旧日期</h3>
+<div class="box warn">
+<h5>根因</h5>
+<p><code>logic_test.js</code> 断言 <code>issueNo(NEWS.date) === '20261207'</code>，
+期次已切到 2026-12-09，断言仍然期望 12-07。
+生产代码 <code>issueNo()</code> 本身是对的，是测试用例没跟着期次走。</p>
+</div>
+
+<h3 id="rc4">4.4 附带发现：overview 曾被 sync_daily 写回陈旧值</h3>
+<div class="box warn">
+<h5>根因</h5>
+<p><code>sync_daily.py</code> 的 <code>_load_overview()</code> 从
+<code>content.json</code> 读旧 overview 快照并原样写回 <code>workflow.js</code>。
+而 <code>content.json</code> 里的 <code>workflow.overview</code> 停在 12-07 的
+154 条 / 47 家。本次实跑 <code>apply_content.py</code> 已重算回
+86 条 / 33 家。
+但只要再单独跑一次 <code>sync_daily.py</code>，陈旧值就会复活。</p>
+<h5>状态</h5>
+<p>已随本次 apply 修正为当期值；<strong>覆盖链本身未修</strong>，
+建议让 sync_daily 不再写 overview，或改为从构建产物读。</p>
+</div>
+
+  <h2 id="st">五、自检原始输出</h2>
+  <pre class="out">  ok   D01 所有数据条目都属于当前期次  · 全部 185 条均为 2026-12-09
+  ok   D02 五个数据文件期次一致  · 五个数据文件期次一致
+  ok   D03 条数与当期/收录自洽  · all=86 news=86
+  ok   D04 今日最热条数合法（1~20）  · 热20 13 条
+  FAIL D05 首页与热20 条目可被详情页索引
+  ok   D06 频道条目可被详情页索引  · 频道 25 条均可跳转
+  ok   D07 概览统计与当期数据一致  · 86 条 / 33 源 / 80 簇
+  ok   D08 当期条目字段完整  · 86 条字段完整
+  ok   D09 id 唯一、count 自洽  · id 唯一、count 一致
+  ok   D10 apply 幂等  · apply 两次结果逐字节一致
+  ok   D11 各报纸头条覆盖全部来源  · 33 家来源均有头条
+  ok   S01 页面四件套齐全  · 15 个页面四件套齐全
+  ok   S02 TabBar 路径有效  · 5 个 Tab 路径有效
+  ok   S03 全部 JSON 合法  · 全部 JSON 可解析
+  ok   S04 全部 JS 语法正确  · 25 个 JS 通过 node --check
+  ok   S05 无硬编码旧日期  · 无硬编码旧日期
+  ok   S06 WXML 无禁用标签  · WXML 无禁用标签
+  ok   S07 无网络请求  · 无网络请求（纯本地）
+  FAIL TC-F01 报头期号等于期次日期
+  ok  TC-F02 每条新闻都有标题/摘要/来源/时间
+  FAIL TC-F03 首页/热20/频道条目都能在 all.js 找到（不会跳错条）
+  ok  TC-F04 当期条目时效标签为「今天」
+  ok  TC-F05 地区筛选只返回该地区条目
+  ok  TC-F06 组合筛选（分类 + 多家报道）逻辑正确
+  ok  TC-F07 筛选摘要文案可读
+  ok  TC-F08 收藏增删与读取一致
+  ok  TC-F09 分类分组条数之和等于当期条数
+  ok  TC-F10 首页序号从 01 连续编排
+  [逻辑测试] 通过 8 / 10
+[页面冒烟]
+  [页面冒烟] 通过 15 / 15
+  ok   P01 15 个页面挂载与主要交互均无异常
+  ok   B01 健康检查  · 服务存活
+  ok   B02 期次接口口径正确  · 86 条 / 33 源
+  ok   B03 内容接口保留全量档案  · 全量 308 条（含历史），期次 2026-12-09
+  ok   B04 预览渲染体现期次  · 54572 字节
+  ok   B05 智能分类按当期口径  · 分类分析 86 条（当期口径）
+  ok   B06 选题数据可读  · 选题 2026-12-09 / 20 候选
+  ok   B07 全部页面路由可访问  · 8 个页面全部 200
+  FAIL B08 保存 → 应用 → 回滚 闭环
+  ok   B09 非法内容 422 并回滚  · 非法内容 422 + 回滚
+结果：通过 26 / 29
+失败：</pre>
+</section>
+
+</div>
+<script>
+document.querySelectorAll('nav.toc a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t) window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-70,behavior:'smooth'});
+  });
+});
+</script></body></html>

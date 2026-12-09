@@ -9,9 +9,7 @@
 """
 import argparse, json, sys, time
 
-from newsradar_core import ollama_generate
-
-LLM_MODEL = "qwen2.5:7b-instruct"
+from newsradar_core import load_env_file, local_llm_model, ollama_generate
 
 # ---------- 复用 gen_script.py 的核心函数 ----------
 import gen_script as GS
@@ -44,10 +42,11 @@ EXPAND_PROMPT = (
 
 
 def _llm(prompt, timeout=600):
+    load_env_file()
     t0 = time.time()
     out = ollama_generate(
         prompt,
-        LLM_MODEL,
+        local_llm_model(),
         temperature=0.35,
         num_predict=3800,
         timeout=timeout,

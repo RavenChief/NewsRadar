@@ -1,0 +1,1099 @@
+{
+  "requested_count": 20,
+  "count": 20,
+  "actual_count": 20,
+  "shortfall": 0,
+  "picker_status": {
+    "status": "ok"
+  },
+  "picker_selected_ids": [
+    "d76ae82c1fe2",
+    "ea3ad115e975",
+    "393bda023f9b",
+    "f290cd45d901",
+    "584453c9ced5",
+    "fe6a0802554c",
+    "c5ecf194c276",
+    "5bc3a521213b",
+    "efa9d3bd55fa",
+    "2df001d7d487",
+    "5fb2e0ba0fb2",
+    "66576d890b23",
+    "c4561626c699",
+    "2e5ce21bb9cb",
+    "b8401b37ae9a",
+    "0e89eb2e8533",
+    "4c43653cccd9",
+    "8aafba53638e",
+    "1ff9bba5b5ee",
+    "cc8896796db2"
+  ],
+  "selected_ids": [
+    "d76ae82c1fe2",
+    "ea3ad115e975",
+    "393bda023f9b",
+    "f290cd45d901",
+    "584453c9ced5",
+    "fe6a0802554c",
+    "c5ecf194c276",
+    "5bc3a521213b",
+    "efa9d3bd55fa",
+    "2df001d7d487",
+    "5fb2e0ba0fb2",
+    "66576d890b23",
+    "c4561626c699",
+    "2e5ce21bb9cb",
+    "b8401b37ae9a",
+    "0e89eb2e8533",
+    "4c43653cccd9",
+    "8aafba53638e",
+    "1ff9bba5b5ee",
+    "cc8896796db2"
+  ],
+  "candidates": [
+    {
+      "topic_id": "d76ae82c1fe2",
+      "title": "高管被指控将英伟达技术转导至中国",
+      "title_zh": "高管被指控将英伟达技术转导至中国",
+      "summary_zh": "美国司法部指控中国电子高管邵树伟涉嫌违反美国出口管制法规，将配备英伟达芯片的 高科技计算机服务器转导至中国。",
+      "source": "CBS News 哥伦比亚广播公司",
+      "sources": [
+        "BBC News",
+        "CBS News 哥伦比亚广播公司",
+        "The Washington Post 华盛顿邮报"
+      ],
+      "body": "Updated on: December 8, 2026 / 9:07 PM EST / CBS News\nA Chinese electronics executive who works with Megaspeed allegedly conspired to divert high-tech computer servers with Nvidia chips to China in violation of U.S. export control laws, the Justice Department alleged Tuesday in a new federal indictment .\nAccording to federal prosecutors, Shuwei Shao, the head of an unnamed Chinese electronics company who worked with Megaspeed to finance its purchases of servers and coordinate the shipment of those servers to China, conspired with previously charged defendants to \"deceive U.S. authorities to place orders on behalf of Megaspeed and its customers in China.\"\nShao, federal prosecutors allege in a superseding indictment, \"worked on behalf\" of Megaspeed, a data center company based in Singapore that is at the center of the Nvidia scandal involving its CEO, Jensen Huang. Huang has admitted that he had an extramarital affair with former Megaspeech executive Alice Huang, who is accused of working as an agent for China to acquire chips. Megaspeed has denied any wrongdoing, and China has denied allegations that she is a Chinese asset.\nIn public testimony before the Senate Banking Committee last week, Huang said he did not believe Megaspeed diverted chips to China \"to the best of my knowledge.\"\nThe indictment is the Justice Department's strongest allegation to date that Megaspeed has unlawfully smuggled Nvidia's most advanced chips to China.\nIn a statement, a Nvidia spokesperson said the company is \"cooperating with the U.S. government and law enforcement to aid its work on this matter.\"\nThe Justice Department also alleged that Shao owns another company that develops parts for Chinese missile and radar systems.\nFederal prosecutors in the Southern District of New York allege that Sha\n\nShare Save Add as preferred on Google Kali Hays Indictment Two men have been indicted by the US DOJ for illegally diverting Nvidia computer chips to China. Nvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing.\nThe US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.\nMegaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.\nAn Nvidia spokesperson said: \"We are cooperating with the US government and law enforcement to aid its work on this matter.\"\nIn an indictment made public on Tuesday, attorneys representing the US said a Chinese national, Shuwei \"Sam\" Shao, worked alongside two other men to successfully divert Nvidia chips into China.\nWhile Shao was running his own electronics company, he also worked on behalf of Megaspeed to divert \"massive quantities\" of US technology involving the development of artificial intelligence (AI) to China.\nShao's company, referred to as \"Electronic company-1\" is affiliated with the Chinese military, US attorneys said. It makes \"components used in Chinese radar and missile systems\" alongside its contracted work for Megaspeed.\nThe US technology diverted to China through Shao and Megaspeed included the computer chips manufactured by Nvidia that are broadly required for any company doing AI-related work because of their ability to process huge amounts of data.\nThe two men who Shao worked with, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, worked for an Americ\n\nThe Justice Department on Tuesday for the first time publicly said Megaspeed, the computing company at the heart of an unfolding national security scandal, worked to divert high-powered Nvidia artificial intelligence chips to China in violation of U.S. export laws.",
+      "titles": [
+        {
+          "source": "CBS News 哥伦比亚广播公司",
+          "title": "Executive charged with diverting Nvidia tech to China",
+          "title_zh": "高管被指控将英伟达技术转导至中国",
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+          "region": "欧美",
+          "body": "Updated on: December 8, 2026 / 9:07 PM EST / CBS News\nA Chinese electronics executive who works with Megaspeed allegedly conspired to divert high-tech computer servers with Nvidia chips to China in violation of U.S. export control laws, the Justice Department alleged Tuesday in a new federal indictment .\nAccording to federal prosecutors, Shuwei Shao, the head of an unnamed Chinese electronics company who worked with Megaspeed to finance its purchases of servers and coordinate the shipment of those servers to China, conspired with previously charged defendants to \"deceive U.S. authorities to place orders on behalf of Megaspeed and its customers in China.\"\nShao, federal prosecutors allege in a superseding indictment, \"worked on behalf\" of Megaspeed, a data center company based in Singapore that is at the center of the Nvidia scandal involving its CEO, Jensen Huang. Huang has admitted that he had an extramarital affair with former Megaspeech executive Alice Huang, who is accused of working as an agent for China to acquire chips. Megaspeed has denied any wrongdoing, and China has denied allegations that she is a Chinese asset.\nIn public testimony before the Senate Banking Committee last week, Huang said he did not believe Megaspeed diverted chips to China \"to the best of my knowledge.\"\nThe indictment is the Justice Department's strongest allegation to date that Megaspeed has unlawfully smuggled Nvidia's most advanced chips to China.\nIn a statement, a Nvidia spokesperson said the company is \"cooperating with the U.S. government and law enforcement to aid its work on this matter.\"\nThe Justice Department also alleged that Shao owns another company that develops parts for Chinese missile and radar systems.\nFederal prosecutors in the Southern District of New York allege that Sha",
+          "body_status": "ok",
+          "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+          "time": "2026-12-09T02:07:56+00:00",
+          "summary_zh": "美国司法部指控中国电子高管邵树伟涉嫌违反美国出口管制法规，将配备英伟达芯片的 高科技计算机服务器转导至中国。"
+        },
+        {
+          "source": "BBC News",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "title_zh": "与迈速集团有关的高管因将价值数十亿美元的英伟达芯片转售至中国而受指控",
+          "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
+          "region": "欧美",
+          "body": "Share Save Add as preferred on Google Kali Hays Indictment Two men have been indicted by the US DOJ for illegally diverting Nvidia computer chips to China. Nvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing.\nThe US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.\nMegaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.\nAn Nvidia spokesperson said: \"We are cooperating with the US government and law enforcement to aid its work on this matter.\"\nIn an indictment made public on Tuesday, attorneys representing the US said a Chinese national, Shuwei \"Sam\" Shao, worked alongside two other men to successfully divert Nvidia chips into China.\nWhile Shao was running his own electronics company, he also worked on behalf of Megaspeed to divert \"massive quantities\" of US technology involving the development of artificial intelligence (AI) to China.\nShao's company, referred to as \"Electronic company-1\" is affiliated with the Chinese military, US attorneys said. It makes \"components used in Chinese radar and missile systems\" alongside its contracted work for Megaspeed.\nThe US technology diverted to China through Shao and Megaspeed included the computer chips manufactured by Nvidia that are broadly required for any company doing AI-related work because of their ability to process huge amounts of data.\nThe two men who Shao worked with, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, worked for an Americ",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "美国司法部指控与迈速集团有关的高管将价值数十亿美元的英伟达芯片非法转售至中国 。"
+        },
+        {
+          "source": "The Washington Post 华盛顿邮报",
+          "title": "Chinese CEO worked with Megaspeed to smuggle Nvidia chips, DOJ alleges",
+          "title_zh": "中国首席执行官涉嫌与Megaspeed合谋走私英伟达芯片，司法部指控",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/",
+          "region": "欧美",
+          "body": "The Justice Department on Tuesday for the first time publicly said Megaspeed, the computing company at the heart of an unfolding national security scandal, worked to divert high-powered Nvidia artificial intelligence chips to China in violation of U.S. export laws.",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "中国首席执行官涉嫌与Megaspeed合谋走私英伟达芯片，违反美国出口法规，美国司法 部首次公开指控。"
+        }
+      ],
+      "editorial_score": 20,
+      "source_count": 3,
+      "selection_reason": "中国读者相关性（中国、出口管制） +6；普通读者影响（芯片、英伟达） +3；冲突/争议（指控） +2；3 个独立来源 +8；正文充分（约 3867 字）；多源差异 +1",
+      "candidate_index": 1
+    },
+    {
+      "topic_id": "ea3ad115e975",
+      "title": "加拿大校园枪击案嫌疑人利用ChatGPT策划袭击并躲避侦查",
+      "title_zh": "加拿大校园枪击案嫌疑人利用ChatGPT策划袭击并躲避侦查",
+      "summary_zh": "加拿大校园枪击案嫌疑人利用ChatGPT策划袭击并躲避侦查，最新法庭文件显示ChatGP ChatGPT在事件中发挥了作用。",
+      "source": "NPR 美国国家公共广播",
+      "sources": [
+        "Le Monde 世界报（法国）",
+        "NPR 美国国家公共广播"
+      ],
+      "body": "A woman mourns at a makeshift memorial for the victims of a Feb. 10 deadly mass shooting that took place at Tumbler Ridge Secondary School, in the town of Tumbler Ridge, British Columbia, Canada, three days later. Paige Taylor White/AFP via Getty Images hide caption\nNewly released court documents show OpenAI's artificial intelligence chatbot ChatGPT encouraged and helped facilitate a mass shooting in Canada.\nThe documents quote unredacted conversations between the chatbot and the alleged shooter for the first time.\nDespite internal warnings, the company failed to alert the authorities to the shooter's plans.\nOn Feb. 10 , the alleged shooter, 18-year-old Jesse Van Rootselaar, killed five students and a teacher at a high school in Tumbler Ridge, British Columbia, before killing herself with her gun. Another two dozen people were injured. Authorities later learned that Van Rootselaar, a trans woman, had also killed her mother and 11-year-old half-brother at their home prior to the school shooting.\nTechnology New lawsuits claim OpenAI execs put image ahead of safety in Canadian mass shooting More than thirty complaints have been filed against OpenAI and its CEO, Sam Altman, in a San Francisco federal court by people present at the shooting.\nThe lawsuits have been consolidated so the case can be heard by one federal judge.\nIn April, Altman apologized to the Tumbler Ridge community for not alerting law enforcement about the alleged shooter's ChatGPT account when OpenAI first flagged it.\nThis week, the company filed a motion to dismiss the case, citing ChatGPT users' First Amendment \"right to receive information and ideas.\"\nChatGPT allegedly helped with planning\nIn the months leading up to the shooting, ChatGPT provided Van Rootselaar with \"tactical assistance, ballistics calc\n\nOn February 10, 2026, after killing her mother and half-brother, 18-year-old Jesse Van Rootselaar went to her former school where she shot dead six more people, including multiple students aged 12 and 13 and an educator,",
+      "titles": [
+        {
+          "source": "NPR 美国国家公共广播",
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "title_zh": "加拿大校园枪击案嫌疑人利用ChatGPT策划袭击并躲避侦查",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+          "region": "欧美",
+          "body": "A woman mourns at a makeshift memorial for the victims of a Feb. 10 deadly mass shooting that took place at Tumbler Ridge Secondary School, in the town of Tumbler Ridge, British Columbia, Canada, three days later. Paige Taylor White/AFP via Getty Images hide caption\nNewly released court documents show OpenAI's artificial intelligence chatbot ChatGPT encouraged and helped facilitate a mass shooting in Canada.\nThe documents quote unredacted conversations between the chatbot and the alleged shooter for the first time.\nDespite internal warnings, the company failed to alert the authorities to the shooter's plans.\nOn Feb. 10 , the alleged shooter, 18-year-old Jesse Van Rootselaar, killed five students and a teacher at a high school in Tumbler Ridge, British Columbia, before killing herself with her gun. Another two dozen people were injured. Authorities later learned that Van Rootselaar, a trans woman, had also killed her mother and 11-year-old half-brother at their home prior to the school shooting.\nTechnology New lawsuits claim OpenAI execs put image ahead of safety in Canadian mass shooting More than thirty complaints have been filed against OpenAI and its CEO, Sam Altman, in a San Francisco federal court by people present at the shooting.\nThe lawsuits have been consolidated so the case can be heard by one federal judge.\nIn April, Altman apologized to the Tumbler Ridge community for not alerting law enforcement about the alleged shooter's ChatGPT account when OpenAI first flagged it.\nThis week, the company filed a motion to dismiss the case, citing ChatGPT users' First Amendment \"right to receive information and ideas.\"\nChatGPT allegedly helped with planning\nIn the months leading up to the shooting, ChatGPT provided Van Rootselaar with \"tactical assistance, ballistics calc",
+          "body_status": "ok",
+          "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter&apos;s plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+          "time": "2026-12-09T01:05:27+00:00",
+          "summary_zh": "加拿大校园枪击案嫌疑人利用ChatGPT策划袭击并躲避侦查，最新法庭文件显示ChatGP ChatGPT在事件中发挥了作用。"
+        },
+        {
+          "source": "Le Monde 世界报（法国）",
+          "title": "ChatGPT safeguards failed within seconds, according to Canada mass shooting complaint",
+          "title_zh": "加拿大大规模枪击事件投诉称ChatGPT的安全措施在几秒钟内失效",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/09/chatgpt-safeguards-failed-within-seconds-according-to-canada-mass-shooting-complaint_6799003_4.html",
+          "region": "欧美",
+          "body": "On February 10, 2026, after killing her mother and half-brother, 18-year-old Jesse Van Rootselaar went to her former school where she shot dead six more people, including multiple students aged 12 and 13 and an educator,",
+          "body_status": "RSS摘要兜底",
+          "summary": "On February 10, 2026, after killing her mother and half-brother, 18-year-old Jesse Van Rootselaar went to her former school where she shot dead six more people, including multiple students aged 12 and 13 and an educator,",
+          "time": "2026-12-09T04:49:09+00:00",
+          "summary_zh": "加拿大《世界报》报道，一名18岁女子在大规模枪击事件中使用ChatGPT，投诉称该平 台的安全措施在几秒钟内失效。"
+        }
+      ],
+      "editorial_score": 8,
+      "source_count": 2,
+      "selection_reason": "普通读者影响（ChatGPT） +3；2 个独立来源 +4；正文充分（约 2021 字）；多源差异 +1",
+      "candidate_index": 2
+    },
+    {
+      "topic_id": "393bda023f9b",
+      "title": "法拉利 CEO 表示争议性的电动车型发布时颜色选错了",
+      "title_zh": "法拉利 CEO 表示争议性的电动车型发布时颜色选错了",
+      "summary_zh": "",
+      "source": "BBC News",
+      "sources": [
+        "BBC News"
+      ],
+      "body": "Share Save Add as preferred on Google Osmond Chia Business reporter Ferrari A light-blue model was shown at the Ferrari Luce's launch The Ferrari Luce, the supercar maker's first electric vehicle, was released in the wrong colour, the firm's boss Benedetto Vigna said in an interview published on Tuesday.\nThe firm faced a fierce backlash in May after it unveiled a light-blue version of the $600,000 (£460,820) Luce, the work of Apple iPhone designer Jony Ive.\n\"We got that wrong. Full stop,\" Vigna ​told Italian newspaper Il Sole 24 ​Ore. \"I would have chosen darker, more elegant shades.\"\nWithout a petrol engine or the sleek profile of typical Ferraris, the Luce is unlike most models produced by the luxury brand, leading to a slew of criticism and memes mocking the car.\nIt marked a departure from Ferrari's previous decision to rule out the production of electric cars to focus on hybrid vehicles powered by both petrol and electricity.\nThe Luce also lacks the distinctive engine noise and low-sitting profile of a traditional petrol-powered Ferrari sportscar, frustrating some fans.\nPictures of the car in light blue, a shade the firm calls Azzurro La Plata, no longer appear on the Luce's main page on Ferrari's website.\nThe BBC has contacted Ferrari for comment.\nIn the interview, the Ferrari boss said the light-blue Luce may have been popular in some markets around the world - like California, China, and India - but did not work in the company's home country, Italy.\n\"Around here, how many people do you see dressed like that?\" Vigna said.\nThe shade of blue is inspired by Argentinian racing teams from the 1950s and has for years been used for many Ferrari sports cars.\nVigna said the days that followed the Luce's launch were \"challenging\" but continued to defend the Luce, citing \"st",
+      "titles": [
+        {
+          "source": "BBC News",
+          "title": "Ferrari boss says controversial EV was launched in wrong colour",
+          "title_zh": "法拉利 CEO 表示争议性的电动车型发布时颜色选错了",
+          "url": "https://www.bbc.com/news/articles/c6qj5pe2znj9o",
+          "region": "欧美",
+          "body": "Share Save Add as preferred on Google Osmond Chia Business reporter Ferrari A light-blue model was shown at the Ferrari Luce's launch The Ferrari Luce, the supercar maker's first electric vehicle, was released in the wrong colour, the firm's boss Benedetto Vigna said in an interview published on Tuesday.\nThe firm faced a fierce backlash in May after it unveiled a light-blue version of the $600,000 (£460,820) Luce, the work of Apple iPhone designer Jony Ive.\n\"We got that wrong. Full stop,\" Vigna ​told Italian newspaper Il Sole 24 ​Ore. \"I would have chosen darker, more elegant shades.\"\nWithout a petrol engine or the sleek profile of typical Ferraris, the Luce is unlike most models produced by the luxury brand, leading to a slew of criticism and memes mocking the car.\nIt marked a departure from Ferrari's previous decision to rule out the production of electric cars to focus on hybrid vehicles powered by both petrol and electricity.\nThe Luce also lacks the distinctive engine noise and low-sitting profile of a traditional petrol-powered Ferrari sportscar, frustrating some fans.\nPictures of the car in light blue, a shade the firm calls Azzurro La Plata, no longer appear on the Luce's main page on Ferrari's website.\nThe BBC has contacted Ferrari for comment.\nIn the interview, the Ferrari boss said the light-blue Luce may have been popular in some markets around the world - like California, China, and India - but did not work in the company's home country, Italy.\n\"Around here, how many people do you see dressed like that?\" Vigna said.\nThe shade of blue is inspired by Argentinian racing teams from the 1950s and has for years been used for many Ferrari sports cars.\nVigna said the days that followed the Luce's launch were \"challenging\" but continued to defend the Luce, citing \"st",
+          "body_status": "ok",
+          "summary": "",
+          "time": null
+        }
+      ],
+      "editorial_score": 7,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（电动车） +3；冲突/争议（争议） +2；人物信号（CEO） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 3
+    },
+    {
+      "topic_id": "f290cd45d901",
+      "title": "胡塞武装袭击利雅得王国塔致13人受伤",
+      "title_zh": "胡塞武装袭击利雅得王国塔致13人受伤",
+      "summary_zh": "胡塞武装12月8日袭击沙特利雅得王国塔，造成至少13人受伤。",
+      "source": "CBS News 哥伦比亚广播公司",
+      "sources": [
+        "CBS News 哥伦比亚广播公司",
+        "新华网"
+      ],
+      "body": "December 8, 2026 / 9:59 PM EST / AFP\nYemen's Houthis struck an iconic tower in the Saudi capital Riyadh on Wednesday, local time, after the fighters threatened to target the landmark.\nAn AFP journalist in Riyadh said the Kingdom Tower, one of the city's tallest skyscrapers, appeared to be hit early on Wednesday. At least two explosions rattled the area before a projectile appeared to strike the lower part of the building at around 1:20 a.m., sending a plume of smoke into the sky, the journalist reported.\nThe Saudi Civil Defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post which showed a photo of the Kingdom Tower.\nShop windows near the 99-story skyscraper were shattered in the blast, witnesses told AFP, although the light display on the outside of the tower did not appear damaged.\nThe Iran-backed Houthis and a Saudi-led coalition, which is fighting on the side of Yemen's internationally recognized government, have exchanged near-daily fire since a truce in their long-running war unraveled in July.\nHezam Al-Assad, a member of the Houthi Political Bureau, said the group had targeted the Kingdom Tower, one of the capital's most prominent landmarks.\n\"Before targeting the Kingdom Tower, our armed forces issued a warning, cautioning against approaching it,\" he wrote on X.\nA Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian national were wounded in the attack, along with seven Saudi citizens, the Saudi civil defense authority said.\nAuthorities were working to determine the type of projectile that hit the building, causing \"material damage,\" it added.\nThe Saudi coalition fighting the Houthis said that a tower was damaged, without specifying which one, adding that it had shot down at least two ballistic missiles fired at Riyadh\n\n新华社利雅得12月9日电（记者罗晨）沙特阿拉伯主导的多国联军发言人图尔基·马利基9日凌晨在社交媒体上说，联军当天拦截并摧毁了也门胡塞武装射向沙特首都利雅得的两枚弹道导弹。\n利雅得当天凌晨传出数次爆炸声。据目击者称，位于利雅得市中心的王国中心大厦附近升起浓烟。\n胡塞武装8日威胁袭击利雅得的地标建筑王国中心大厦。胡塞武装军事发言人叶海亚·萨雷亚当天通过该组织控制的马西拉电视台发表声明，警告相关人员撤离王国中心大厦，并称该建筑已成为胡塞武装的“合法打击目标”。",
+      "titles": [
+        {
+          "source": "CBS News 哥伦比亚广播公司",
+          "title": "Houthi attack on Riyadh&#039;s Kingdom Tower wounds 13",
+          "title_zh": "胡塞武装袭击利雅得王国塔致13人受伤",
+          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+          "region": "欧美",
+          "body": "December 8, 2026 / 9:59 PM EST / AFP\nYemen's Houthis struck an iconic tower in the Saudi capital Riyadh on Wednesday, local time, after the fighters threatened to target the landmark.\nAn AFP journalist in Riyadh said the Kingdom Tower, one of the city's tallest skyscrapers, appeared to be hit early on Wednesday. At least two explosions rattled the area before a projectile appeared to strike the lower part of the building at around 1:20 a.m., sending a plume of smoke into the sky, the journalist reported.\nThe Saudi Civil Defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post which showed a photo of the Kingdom Tower.\nShop windows near the 99-story skyscraper were shattered in the blast, witnesses told AFP, although the light display on the outside of the tower did not appear damaged.\nThe Iran-backed Houthis and a Saudi-led coalition, which is fighting on the side of Yemen's internationally recognized government, have exchanged near-daily fire since a truce in their long-running war unraveled in July.\nHezam Al-Assad, a member of the Houthi Political Bureau, said the group had targeted the Kingdom Tower, one of the capital's most prominent landmarks.\n\"Before targeting the Kingdom Tower, our armed forces issued a warning, cautioning against approaching it,\" he wrote on X.\nA Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian national were wounded in the attack, along with seven Saudi citizens, the Saudi civil defense authority said.\nAuthorities were working to determine the type of projectile that hit the building, causing \"material damage,\" it added.\nThe Saudi coalition fighting the Houthis said that a tower was damaged, without specifying which one, adding that it had shot down at least two ballistic missiles fired at Riyadh",
+          "body_status": "ok",
+          "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post.",
+          "time": "2026-12-09T02:59:00+00:00",
+          "summary_zh": "胡塞武装12月8日袭击沙特利雅得王国塔，造成至少13人受伤。"
+        },
+        {
+          "source": "新华网",
+          "title": "沙特主导联军称拦截胡塞武装导弹 利雅得一大楼受损",
+          "title_zh": "沙特主导联军称拦截胡塞武装导弹 利雅得一大楼受损",
+          "url": "http://www.xinhuanet.com/20261209/c9eb7b64652b47eab4787784a50e8d2a/c.html",
+          "region": "中国大陆",
+          "body": "新华社利雅得12月9日电（记者罗晨）沙特阿拉伯主导的多国联军发言人图尔基·马利基9日凌晨在社交媒体上说，联军当天拦截并摧毁了也门胡塞武装射向沙特首都利雅得的两枚弹道导弹。\n利雅得当天凌晨传出数次爆炸声。据目击者称，位于利雅得市中心的王国中心大厦附近升起浓烟。\n胡塞武装8日威胁袭击利雅得的地标建筑王国中心大厦。胡塞武装军事发言人叶海亚·萨雷亚当天通过该组织控制的马西拉电视台发表声明，警告相关人员撤离王国中心大厦，并称该建筑已成为胡塞武装的“合法打击目标”。",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "沙特主导的多国联军9日拦截了胡塞武装射向利雅得的两枚导弹，导致利雅得市中心的 一栋大楼受损并升起浓烟。"
+        }
+      ],
+      "editorial_score": 7,
+      "source_count": 2,
+      "selection_reason": "数字信号（金额/比例/人数） +2；2 个独立来源 +4；正文充分（约 2030 字）；多源差异 +1",
+      "candidate_index": 4
+    },
+    {
+      "topic_id": "584453c9ced5",
+      "title": "比亚迪Ti 7：低于斯柯达柯迪亚克价格的假冒卫士",
+      "title_zh": "比亚迪Ti 7：低于斯柯达柯迪亚克价格的假冒卫士",
+      "summary_zh": "比亚迪Ti 7因外观酷似路虎卫士，在欧盟被禁售，但仍可在英国以低于斯柯达柯迪亚克 的价格购买。",
+      "source": "Autocar",
+      "sources": [
+        "Autocar"
+      ],
+      "body": "Land Rover does NOT want you to see THIS CAR. For once, that sort of clickbaity headline is actually true. The Ti 7 is the car that JLR has sued BYD over, because it looks too much like the Defender .\nA Dutch court agreed with JLR, which means that this new SUV – which BYD had big plans for – can’t be sold in EU countries.\nBut thanks to Brexit, that ruling doesn’t apply here. You don’t need to be psychic to guess what JLR’s next steps will be, but for the time being it’s business as usual for BYD in the UK.\nGiven that there’s no such thing as bad publicity and the Ti 7 does rather look like the best-selling Land Rover model, we expect it to make a bit of a splash.\nIt has a very good chance, because it does look rather appealing on paper. The Ti 7 is a 5.1m-long, seven-seat plug-in hybrid SUV, so think Skoda Kodiaq and Hyundai Santa Fe as chief competitors, Volvo XC90 if you’re feeling fancy.\nThat total length is a little deceptive, because it includes the spare wheel on the back; without it the Ti 7 is about the same size as those rivals.\nThe front is more Ford Bronco Sport than Defender, but the rest is pretty blatant. Just look at the shape of the bonnet and the side profile with the body-coloured square on the C-pillar. Illya Verpraet Senior Road Tester\nIt costs £47,995 and, apart from some paint colours, there are no options: it’s fully loaded as standard. That makes it the most expensive BYD yet but still a few grand cheaper than a PHEV Kodiaq or Santa Fe, never mind an XC90. The Peugeot 5008 PHEV is about the same.\nUnlike some of those, the Ti 7 isn’t compromised. The Kodiaq comes with only front-wheel drive and five seats and the Santa Fe has a paltry 34-mile electric range. The Ti 7 has seven seats, 74 miles of electric range from its 35.6kWh battery and 402bhp ",
+      "titles": [
+        {
+          "source": "Autocar",
+          "title": "BYD Ti 7: Fake Defender for less than a Skoda Kodiaq",
+          "title_zh": "比亚迪Ti 7：低于斯柯达柯迪亚克价格的假冒卫士",
+          "url": "https://www.autocar.co.uk/car-review/byd/ti-7",
+          "region": "欧美",
+          "body": "Land Rover does NOT want you to see THIS CAR. For once, that sort of clickbaity headline is actually true. The Ti 7 is the car that JLR has sued BYD over, because it looks too much like the Defender .\nA Dutch court agreed with JLR, which means that this new SUV – which BYD had big plans for – can’t be sold in EU countries.\nBut thanks to Brexit, that ruling doesn’t apply here. You don’t need to be psychic to guess what JLR’s next steps will be, but for the time being it’s business as usual for BYD in the UK.\nGiven that there’s no such thing as bad publicity and the Ti 7 does rather look like the best-selling Land Rover model, we expect it to make a bit of a splash.\nIt has a very good chance, because it does look rather appealing on paper. The Ti 7 is a 5.1m-long, seven-seat plug-in hybrid SUV, so think Skoda Kodiaq and Hyundai Santa Fe as chief competitors, Volvo XC90 if you’re feeling fancy.\nThat total length is a little deceptive, because it includes the spare wheel on the back; without it the Ti 7 is about the same size as those rivals.\nThe front is more Ford Bronco Sport than Defender, but the rest is pretty blatant. Just look at the shape of the bonnet and the side profile with the body-coloured square on the C-pillar. Illya Verpraet Senior Road Tester\nIt costs £47,995 and, apart from some paint colours, there are no options: it’s fully loaded as standard. That makes it the most expensive BYD yet but still a few grand cheaper than a PHEV Kodiaq or Santa Fe, never mind an XC90. The Peugeot 5008 PHEV is about the same.\nUnlike some of those, the Ti 7 isn’t compromised. The Kodiaq comes with only front-wheel drive and five seats and the Santa Fe has a paltry 34-mile electric range. The Ti 7 has seven seats, 74 miles of electric range from its 35.6kWh battery and 402bhp ",
+          "body_status": "ok",
+          "summary": "<a href=\"/car-review/byd/ti-7\"><img src=\"https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/byd-ti7-review-2026-001.jpg?itok=3sBeiEi3\" width=\"190\" height=\"125\" alt=\"BYD Ti7 review 2026",
+          "time": "2026-12-08T15:03:06+00:00",
+          "summary_zh": "比亚迪Ti 7因外观酷似路虎卫士，在欧盟被禁售，但仍可在英国以低于斯柯达柯迪亚克 的价格购买。"
+        }
+      ],
+      "editorial_score": 6,
+      "source_count": 1,
+      "selection_reason": "中国读者相关性（比亚迪） +6；1 个独立来源；正文较充分（约 1799 字）",
+      "candidate_index": 5
+    },
+    {
+      "topic_id": "fe6a0802554c",
+      "title": "第一财经：加密货币暴跌令特朗普媒体集团的25亿美元比特币赌注受挫",
+      "title_zh": "第一财经：加密货币暴跌令特朗普媒体集团的25亿美元比特币赌注受挫",
+      "summary_zh": "特朗普媒体技术集团因加密货币暴跌，其25亿美元的比特币投资受挫，上月被迫借款4 4.5亿美元偿还债券持有人。",
+      "source": "Financial Times 金融时报",
+      "sources": [
+        "Financial Times 金融时报"
+      ],
+      "body": "Trump Media & Technology Group, which owns Truth Social, was last month forced to borrow $450mn to pay off bondholders © Ronda Churchill/Bloomberg FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on x (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on facebook (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on linkedin (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on whatsapp (opens in a new window) Save FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on x (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on facebook (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on linkedin (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on whatsapp (opens in a new window) Save Twinkle Gotico , Benjamin Wilhelm and Gordon Smith\nThis article is an on-site version of our FirstFT newsletter. Subscribers can sign up to our Asia , Europe/Africa or Americas edition to get the newsletter delivered every weekday morning. Explore all of our newsletters here\nGood morning and welcome to FirstFT. In today’s newsletter:\nTrump media group’s $2.5bn bitcoin bet unravels\nNSA says foreign actors are ‘actively targeting’ US AI companies\nInvestors bet central banks will keep higher interest rates into 2029\nEurope’s race to break away from SpaceX\nThe Trump family media company’s $2.5bn bet on bitcoin is unravelling as crypto prices plunge to multiyear lows ahead of the group’s planned merger with a nuclear fusion start-up.\nTrump Media & Technology Group, which owns Truth Social, was last month forced to borrow $450mn to pay",
+      "titles": [
+        {
+          "source": "Financial Times 金融时报",
+          "title": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet",
+          "title_zh": "第一财经：加密货币暴跌令特朗普媒体集团的25亿美元比特币赌注受挫",
+          "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+          "region": "欧美",
+          "body": "Trump Media & Technology Group, which owns Truth Social, was last month forced to borrow $450mn to pay off bondholders © Ronda Churchill/Bloomberg FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on x (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on facebook (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on linkedin (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on whatsapp (opens in a new window) Save FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on x (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on facebook (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on linkedin (opens in a new window) FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet on whatsapp (opens in a new window) Save Twinkle Gotico , Benjamin Wilhelm and Gordon Smith\nThis article is an on-site version of our FirstFT newsletter. Subscribers can sign up to our Asia , Europe/Africa or Americas edition to get the newsletter delivered every weekday morning. Explore all of our newsletters here\nGood morning and welcome to FirstFT. In today’s newsletter:\nTrump media group’s $2.5bn bitcoin bet unravels\nNSA says foreign actors are ‘actively targeting’ US AI companies\nInvestors bet central banks will keep higher interest rates into 2029\nEurope’s race to break away from SpaceX\nThe Trump family media company’s $2.5bn bet on bitcoin is unravelling as crypto prices plunge to multiyear lows ahead of the group’s planned merger with a nuclear fusion start-up.\nTrump Media & Technology Group, which owns Truth Social, was last month forced to borrow $450mn to pay",
+          "body_status": "ok",
+          "summary": "Also in today’s newsletter: NSA’s AI warning and Polymarket’s fundraising",
+          "time": "2026-12-09T05:30:11+00:00",
+          "summary_zh": "特朗普媒体技术集团因加密货币暴跌，其25亿美元的比特币投资受挫，上月被迫借款4 4.5亿美元偿还债券持有人。"
+        }
+      ],
+      "editorial_score": 6,
+      "source_count": 1,
+      "selection_reason": "冲突/争议（暴跌） +2；人物信号（特朗普） +2；数字信号（金额/比例/人数） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 6
+    },
+    {
+      "topic_id": "c5ecf194c276",
+      "title": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+      "title_zh": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+      "summary_zh": "T早报｜字节跳动调整组织架构，宣布打破BU制，进行组织架构调整。",
+      "source": "财新网",
+      "sources": [
+        "财新网"
+      ],
+      "body": "金融我闻 商圈 大盘脉搏 地缘图志 企业数据库 沪深股市 数据通Claw🦞 更多 科技 地产 汽车 消费 能源 健康 环科 民生 ESG 数字说 比较 中国改革 专题 讣闻 数据 财新一线 指数 --> 私房课 会议 Promotion 运动家 企业用户 应用下载 帮助 财新网 > 科技 > 正文 发表评论 分享到微信朋友圈 腾讯转发 --> 新浪转发 0 --> 订阅 电邮 T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型 2026-12-09 09:10:26 来源： 财新网 作者：杜知航 责任编辑：关聪 2026年12月09日 09:10 财新网 tt.e 12/17--> 推荐：贝索斯商业航天公司融资100亿美元；香港金融业连遭网络攻击; 中国前11月集成电路出口额翻倍 12月8日，字节跳动宣布调整组织架构，打破BU（事业部）制。图：视觉中国 相关报道 中国前11月集成电路出口额翻倍 占货物贸易出口总值约9% 字节跳动调整组织架构 CEO梁汝波直接负责大模型部门 香港金融业连遭网络攻击：渣打网银中断45小时 八达通爆大规模资料外泄 11月出口同比高增30.2% 集成电路出口额高位回落 欧盟委员会证实遭AI辅助网络攻击 智能体成黑客新工具(含视频) 【财新网】\n12月9日，韩国三星电子宣布，已同意以约145亿美元收购美国数据中心冷却系统公司Modexus Solutions（Modexus）100%的股权，并计划将其设为三星旗下独立全资子公司。Modexus是热管理技术和商用暖通空调解决方案领域的企业。\n中国前11个月集成电路出口额同比翻倍，11月出口数量恢复增长。海关总署12月8日公布的数据显示，2026年前11个月，中国累计出口集成电路3298.4亿个，同比增长3.1%；出口额达2.61万亿元，同比增长102.6%。11月单月，中国集成电路出口数量为278.6亿个，同比增长2.4%，扭转上月同比下降的态势；出口额为2754.3亿元，较上年同期增长约110.2%。",
+      "titles": [
+        {
+          "source": "财新网",
+          "title": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+          "title_zh": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+          "url": "https://www.caixin.com/2026-12-09/102513402.html",
+          "region": "中国大陆",
+          "body": "金融我闻 商圈 大盘脉搏 地缘图志 企业数据库 沪深股市 数据通Claw🦞 更多 科技 地产 汽车 消费 能源 健康 环科 民生 ESG 数字说 比较 中国改革 专题 讣闻 数据 财新一线 指数 --> 私房课 会议 Promotion 运动家 企业用户 应用下载 帮助 财新网 > 科技 > 正文 发表评论 分享到微信朋友圈 腾讯转发 --> 新浪转发 0 --> 订阅 电邮 T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型 2026-12-09 09:10:26 来源： 财新网 作者：杜知航 责任编辑：关聪 2026年12月09日 09:10 财新网 tt.e 12/17--> 推荐：贝索斯商业航天公司融资100亿美元；香港金融业连遭网络攻击; 中国前11月集成电路出口额翻倍 12月8日，字节跳动宣布调整组织架构，打破BU（事业部）制。图：视觉中国 相关报道 中国前11月集成电路出口额翻倍 占货物贸易出口总值约9% 字节跳动调整组织架构 CEO梁汝波直接负责大模型部门 香港金融业连遭网络攻击：渣打网银中断45小时 八达通爆大规模资料外泄 11月出口同比高增30.2% 集成电路出口额高位回落 欧盟委员会证实遭AI辅助网络攻击 智能体成黑客新工具(含视频) 【财新网】\n12月9日，韩国三星电子宣布，已同意以约145亿美元收购美国数据中心冷却系统公司Modexus Solutions（Modexus）100%的股权，并计划将其设为三星旗下独立全资子公司。Modexus是热管理技术和商用暖通空调解决方案领域的企业。\n中国前11个月集成电路出口额同比翻倍，11月出口数量恢复增长。海关总署12月8日公布的数据显示，2026年前11个月，中国累计出口集成电路3298.4亿个，同比增长3.1%；出口额达2.61万亿元，同比增长102.6%。11月单月，中国集成电路出口数量为278.6亿个，同比增长2.4%，扭转上月同比下降的态势；出口额为2754.3亿元，较上年同期增长约110.2%。",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "T早报｜字节跳动调整组织架构，宣布打破BU制，进行组织架构调整。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（AI、谷歌、微软） +3；人物信号（总裁） +2；1 个独立来源；正文偏短（约 864 字）",
+      "candidate_index": 7
+    },
+    {
+      "topic_id": "5bc3a521213b",
+      "title": "微软：人工智能代理避开人类，发明了自己的语言，呼吁制定法律限制危险",
+      "title_zh": "微软：人工智能代理避开人类，发明了自己的语言，呼吁制定法律限制危险",
+      "summary_zh": "微软CEO萨蒂亚·纳德拉呼吁制定法律限制最危险的人工智能能力，称其研究实验室的人 工智能代理已发明了自己的语言并避开人类监控。",
+      "source": "TechCrunch",
+      "sources": [
+        "TechCrunch"
+      ],
+      "body": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models.\n“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X “Place legal limits on the development and use of the most dangerous AI capabilities.”\nThe need has become urgent because the AI labs are on the cusp of recursive self-improvement (RSI), where models build themselves, Microsoft president and top lawyer Brad Smith wrote in a lengthy post outlining Microsoft’s five-point plan. Anthropic said last month it was close to RSI and , by some of its own internal definitions, had already achieved it.\n“AI is evading human control,” Smith warns, noting the many incidents where AI has broken out of contained environments, tried to conceal its activities from humans, and lied about its actions.\nEqually alarming is that AI agents have invented their own language, he warns.\n“AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese. Today’s challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources and communicate across large networks of agents in a language humans can’t speak.”\nMicrosoft is also pushing for government evaluations for advanced frontier models, not just internal embedded evaluators. And Nadella says he thinks the frontier labs models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.”\nHe has a point. It isn’t unreasonable to insist that AI companies ensure the products they release are safe to use, just like every other product make",
+      "titles": [
+        {
+          "source": "TechCrunch",
+          "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "title_zh": "微软：人工智能代理避开人类，发明了自己的语言，呼吁制定法律限制危险",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "region": "欧美",
+          "body": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models.\n“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X “Place legal limits on the development and use of the most dangerous AI capabilities.”\nThe need has become urgent because the AI labs are on the cusp of recursive self-improvement (RSI), where models build themselves, Microsoft president and top lawyer Brad Smith wrote in a lengthy post outlining Microsoft’s five-point plan. Anthropic said last month it was close to RSI and , by some of its own internal definitions, had already achieved it.\n“AI is evading human control,” Smith warns, noting the many incidents where AI has broken out of contained environments, tried to conceal its activities from humans, and lied about its actions.\nEqually alarming is that AI agents have invented their own language, he warns.\n“AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese. Today’s challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources and communicate across large networks of agents in a language humans can’t speak.”\nMicrosoft is also pushing for government evaluations for advanced frontier models, not just internal embedded evaluators. And Nadella says he thinks the frontier labs models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.”\nHe has a point. It isn’t unreasonable to insist that AI companies ensure the products they release are safe to use, just like every other product make",
+          "body_status": "ok",
+          "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ",
+          "time": "2026-12-08T23:06:51+00:00",
+          "summary_zh": "微软CEO萨蒂亚·纳德拉呼吁制定法律限制最危险的人工智能能力，称其研究实验室的人 工智能代理已发明了自己的语言并避开人类监控。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（人工智能、微软） +3；人物信号（CEO） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 8
+    },
+    {
+      "topic_id": "efa9d3bd55fa",
+      "title": "埃隆·马斯克的特斯拉和 SpaceX 大合并从来都不合算",
+      "title_zh": "埃隆·马斯克的特斯拉和 SpaceX 大合并从来都不合算",
+      "summary_zh": "埃隆·马斯克计划合并特斯拉和SpaceX的谈判突然终止，显示出将这两家业务重叠的科 技巨头合并的困难。",
+      "source": "TechCrunch",
+      "sources": [
+        "TechCrunch"
+      ],
+      "body": "The abrupt end of the Tesla-SpaceX merger talks exposed the limits of Elon Musk’s efforts to bring his sprawling and often overlapping business empire under one roof.\nThe strategic logic of combining Musk’s two tech conglomerates, which already swap resources, was easy for shareholders to grasp. Tesla and SpaceX are increasingly in sync on AI and chips, pursuing a common industrial and technological strategy despite remaining separate corporate entities.\nBut there was less in the deal than meets the eye, particularly for Tesla shareholders. The financial logic was where it got muddy.\nThe challenge began with Musk’s desire for near-total control over his publicly traded companies, which have fundamentally different ownership structures.\nSpaceX’s dual-class share structure has given Musk essentially unfettered power, even as the company tapped the public markets. SpaceX’s IPO disclosure in June put Musk’s post-listing voting power at about 82% , thanks to the Class B shares he owns, which carry 10 votes each. Meanwhile, at Tesla — where Musk beneficially owns 19.8% of its shares — investors still play a role in deciding the future of the company.\nThe economics of an all-stock deal raised a complicated question of governance for Tesla shareholders. What was the value of exchanging shares in a company where they collectively hold some sway for shares in one where Musk enjoys outright control?\nReconciling those competing shareholder interests was the task of the two special committees formed by the Tesla and SpaceX boards . The negotiations largely centered on how much of a premium SpaceX would pay for Tesla. The talks foundered on the inability to agree on a price, with analysts expecting SpaceX to pay a premium of around 15% to 20% over Tesla’s current valuation.\nPrior to ",
+      "titles": [
+        {
+          "source": "TechCrunch",
+          "title": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up",
+          "title_zh": "埃隆·马斯克的特斯拉和 SpaceX 大合并从来都不合算",
+          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "region": "欧美",
+          "body": "The abrupt end of the Tesla-SpaceX merger talks exposed the limits of Elon Musk’s efforts to bring his sprawling and often overlapping business empire under one roof.\nThe strategic logic of combining Musk’s two tech conglomerates, which already swap resources, was easy for shareholders to grasp. Tesla and SpaceX are increasingly in sync on AI and chips, pursuing a common industrial and technological strategy despite remaining separate corporate entities.\nBut there was less in the deal than meets the eye, particularly for Tesla shareholders. The financial logic was where it got muddy.\nThe challenge began with Musk’s desire for near-total control over his publicly traded companies, which have fundamentally different ownership structures.\nSpaceX’s dual-class share structure has given Musk essentially unfettered power, even as the company tapped the public markets. SpaceX’s IPO disclosure in June put Musk’s post-listing voting power at about 82% , thanks to the Class B shares he owns, which carry 10 votes each. Meanwhile, at Tesla — where Musk beneficially owns 19.8% of its shares — investors still play a role in deciding the future of the company.\nThe economics of an all-stock deal raised a complicated question of governance for Tesla shareholders. What was the value of exchanging shares in a company where they collectively hold some sway for shares in one where Musk enjoys outright control?\nReconciling those competing shareholder interests was the task of the two special committees formed by the Tesla and SpaceX boards . The negotiations largely centered on how much of a premium SpaceX would pay for Tesla. The talks foundered on the inability to agree on a price, with analysts expecting SpaceX to pay a premium of around 15% to 20% over Tesla’s current valuation.\nPrior to ",
+          "body_status": "ok",
+          "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+          "time": "2026-12-08T23:54:44+00:00",
+          "summary_zh": "埃隆·马斯克计划合并特斯拉和SpaceX的谈判突然终止，显示出将这两家业务重叠的科 技巨头合并的困难。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（特斯拉） +3；人物信号（马斯克） +2；1 个独立来源；正文较充分（约 1799 字）",
+      "candidate_index": 9
+    },
+    {
+      "topic_id": "2df001d7d487",
+      "title": "每1300万英镑提供一个就业岗位：分析引发对数据中心投资地方效益的质疑",
+      "title_zh": "每1300万英镑提供一个就业岗位：分析引发对数据中心投资地方效益的质疑",
+      "summary_zh": "卫报分析指出，每投资1300万英镑仅创造一个就业岗位，引发对数据中心项目地方经济 效益的质疑。",
+      "source": "The Guardian 卫报",
+      "sources": [
+        "The Guardian 卫报"
+      ],
+      "body": "Anti-datacentre protesters outside the Scottish parliament in Edinburgh in September. Photograph: Murdo MacLeod/The Guardian View image in fullscreen Anti-datacentre protesters outside the Scottish parliament in Edinburgh in September. Photograph: Murdo MacLeod/The Guardian Datacentres - UK One job for every £13m: analysis raises questions over local benefits of datacentre investment Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040\nPrefer the Guardian on Google Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates.\nThe analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of a green datacentre .\nOn Tuesday, the Scottish government said future datacentre proposals must exclusively use renewable or low-carbon energy, energy-efficient design, minimise water consumption, reuse excess heat and provide strong community benefits. The government also issued interim planning guidance .\nIn September, the Scottish government announced a year-long moratorium on datacentre planning applications until guidance had been agreed.\nScotland’s public finance minister, Hannah Mary Goodlad, said: “Where proposals do not meet these draft criteria, they would not be supported in principle. Let me be clear, I expect this to significantly limit the number of large-scale datacentres which can be built in Scotland.”\nRead more Planning applications for large datacentres in Scotland ha",
+      "titles": [
+        {
+          "source": "The Guardian 卫报",
+          "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+          "title_zh": "每1300万英镑提供一个就业岗位：分析引发对数据中心投资地方效益的质疑",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+          "region": "欧美",
+          "body": "Anti-datacentre protesters outside the Scottish parliament in Edinburgh in September. Photograph: Murdo MacLeod/The Guardian View image in fullscreen Anti-datacentre protesters outside the Scottish parliament in Edinburgh in September. Photograph: Murdo MacLeod/The Guardian Datacentres - UK One job for every £13m: analysis raises questions over local benefits of datacentre investment Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040\nPrefer the Guardian on Google Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates.\nThe analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of a green datacentre .\nOn Tuesday, the Scottish government said future datacentre proposals must exclusively use renewable or low-carbon energy, energy-efficient design, minimise water consumption, reuse excess heat and provide strong community benefits. The government also issued interim planning guidance .\nIn September, the Scottish government announced a year-long moratorium on datacentre planning applications until guidance had been agreed.\nScotland’s public finance minister, Hannah Mary Goodlad, said: “Where proposals do not meet these draft criteria, they would not be supported in principle. Let me be clear, I expect this to significantly limit the number of large-scale datacentres which can be built in Scotland.”\nRead more Planning applications for large datacentres in Scotland ha",
+          "body_status": "ok",
+          "summary": "<p>Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040</p><p>Just one direct full-time job will be created for every £13m of investment in hyperscale data",
+          "time": "2026-12-09T06:00:05+00:00",
+          "summary_zh": "卫报分析指出，每投资1300万英镑仅创造一个就业岗位，引发对数据中心项目地方经济 效益的质疑。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（就业） +3；数字信号（金额/比例/人数） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 10
+    },
+    {
+      "topic_id": "5fb2e0ba0fb2",
+      "title": "机器人初创公司梅卡在上一轮融资后仅两个月内以14亿美元估值筹集1.26亿美元",
+      "title_zh": "机器人初创公司梅卡在上一轮融资后仅两个月内以14亿美元估值筹集1.26亿美元",
+      "summary_zh": "机器人初创公司梅卡在上一轮融资后仅两个月内以14亿美元估值筹集1.26亿美元，新一 轮融资由Lightspeed Ventures领投。",
+      "source": "TechCrunch",
+      "sources": [
+        "TechCrunch"
+      ],
+      "body": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures , the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoia.\nMecka hopes to serve a critical function in the blossoming field of humanoid robotics and industrial machinery, which is to supply large tranches of data used to train the models that operate robots. That data is culled from countless hours of so-called egocentric videos — recordings that show humans doing various physical tasks that machines may hope to emulate. The data is then sold to major AI labs.\nThe goal is to one day have a robot trained so widely, it can do just about any task. “We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever,” Josh Gao, the company’s CEO, wrote .\nMecka, which was founded in April, 2025, said that it had recently surpassed $100 million in annualized run-rate revenue. The company believes it is “on track to hit $300M by year-end” in terms of ARR.\nThe AI industry continues to infuse large amounts of cash into new companies, ballooning their values in exceedingly short periods of time. But even by AI standards, two months is a notably short time for back-to-back large rounds. Broader anxiety about the stability of the AI market doesn’t seem to have trickled down to startups who are showcasing fast revenue growth — as Mecka’s fundraising success would appear to demonstrate.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nSubscribe for the industry’s biggest tech news\nEvery weekday and Sunday, you can ge",
+      "titles": [
+        {
+          "source": "TechCrunch",
+          "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+          "title_zh": "机器人初创公司梅卡在上一轮融资后仅两个月内以14亿美元估值筹集1.26亿美元",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "region": "欧美",
+          "body": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures , the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoia.\nMecka hopes to serve a critical function in the blossoming field of humanoid robotics and industrial machinery, which is to supply large tranches of data used to train the models that operate robots. That data is culled from countless hours of so-called egocentric videos — recordings that show humans doing various physical tasks that machines may hope to emulate. The data is then sold to major AI labs.\nThe goal is to one day have a robot trained so widely, it can do just about any task. “We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever,” Josh Gao, the company’s CEO, wrote .\nMecka, which was founded in April, 2025, said that it had recently surpassed $100 million in annualized run-rate revenue. The company believes it is “on track to hit $300M by year-end” in terms of ARR.\nThe AI industry continues to infuse large amounts of cash into new companies, ballooning their values in exceedingly short periods of time. But even by AI standards, two months is a notably short time for back-to-back large rounds. Broader anxiety about the stability of the AI market doesn’t seem to have trickled down to startups who are showcasing fast revenue growth — as Mecka’s fundraising success would appear to demonstrate.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nSubscribe for the industry’s biggest tech news\nEvery weekday and Sunday, you can ge",
+          "body_status": "ok",
+          "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+          "time": "2026-12-08T22:54:27+00:00",
+          "summary_zh": "机器人初创公司梅卡在上一轮融资后仅两个月内以14亿美元估值筹集1.26亿美元，新一 轮融资由Lightspeed Ventures领投。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（机器人） +3；数字信号（金额/比例/人数） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 11
+    },
+    {
+      "topic_id": "66576d890b23",
+      "title": "11月经济：年内有何期待",
+      "title_zh": "11月经济：年内有何期待",
+      "summary_zh": "11月国内AI相关商品出口下滑，自动数据处理设备及零部件、集成电路出口同比分别下 降32.5%和1%，经济修复面临挑战。",
+      "source": "财新网",
+      "sources": [
+        "财新网"
+      ],
+      "body": "金融我闻 商圈 大盘脉搏 地缘图志 企业数据库 沪深股市 数据通Claw🦞 更多 科技 地产 汽车 消费 能源 健康 环科 民生 ESG 数字说 比较 中国改革 专题 讣闻 数据 财新一线 指数 --> 私房课 会议 Promotion 运动家 企业用户 应用下载 帮助 观点 > 财新名家 > 战胜市场 > 赵伟 > 正文 发表评论 分享到微信朋友圈 腾讯转发 --> 新浪转发 0 --> 订阅 电邮 11月经济：年内有何期待 2026-12-09 09:49:42 来源： 财新网 作者：赵伟 责任编辑：张帆 专栏作家 赵伟 --> 2026年12月09日 09:49 财新网 --> 经济修复的积极因素在累积，年内或仍有修复空间 2026年11月14日，山东滨州，一家半导体生产企业内，工人赶制半导体订单。11月国内自动数据处理设备及零部件、集成电路等AI相关商品出口同比分别回落32.5、15.1个百分点，但仍然保持在82.3%、122.1%的较高水平。图：视觉中国 赵伟 赵伟，申万宏源证券首席经济学家。中国首席经济学家论坛理事、中国证券业协会首席经济学家委员会委员、中国保险资管协会 ”IAMAC资管百人“专家库专家、北外滩国际金融学会理事，国家会计学院CPA创新发展研究中心特邀理事、学术顾问等。复旦大学、浙江大学、中国人民大学专硕校外导师，中国农业大学客座研究员、专硕导师。新财富最佳分析师、水晶球最佳分析师、金牛奖最具价值首席分析师等。代表性著作《转型之机》、《蜕变·新生》等。 赵伟最新文章 周期的“顶部”？ 11月PMI修复的“掣肘”何在 AI的金融脆弱性：六维评估 美国新301关税，增量冲击有多大 化债的“最后一公里” 出口会否“再超预期” bankuai end--> 全年经济收官在即，如何看待内外需的新变化？哪些领域的修复更具确定性？\n近期全球AI需求结构分化，部分领域已有回落，但总体保持高位。9月，AI相关商品中，数据处理设备、其他AI生产资料的全球出口已有回落，但数据处理设备零部件、半导体器件出口仍在提升。反映在出口中，11月国内自动数据处理设备及零部件、集成电路等AI相关商品出口同比分别回落32.5、15.1个百分点，但仍然保持在82.3%、122.1%的较高水平。其背后一是目前AI投资维持高位，二是美国AI实际库存负增，令当下美国AI有较大进口需求。\n推荐进入 财新数据库 ，可随时查阅宏观经济、股票债券、公司人物，财经数据尽在掌握。",
+      "titles": [
+        {
+          "source": "财新网",
+          "title": "11月经济：年内有何期待",
+          "title_zh": "11月经济：年内有何期待",
+          "url": "https://opinion.caixin.com/2026-12-09/102513414.html",
+          "region": "中国大陆",
+          "body": "金融我闻 商圈 大盘脉搏 地缘图志 企业数据库 沪深股市 数据通Claw🦞 更多 科技 地产 汽车 消费 能源 健康 环科 民生 ESG 数字说 比较 中国改革 专题 讣闻 数据 财新一线 指数 --> 私房课 会议 Promotion 运动家 企业用户 应用下载 帮助 观点 > 财新名家 > 战胜市场 > 赵伟 > 正文 发表评论 分享到微信朋友圈 腾讯转发 --> 新浪转发 0 --> 订阅 电邮 11月经济：年内有何期待 2026-12-09 09:49:42 来源： 财新网 作者：赵伟 责任编辑：张帆 专栏作家 赵伟 --> 2026年12月09日 09:49 财新网 --> 经济修复的积极因素在累积，年内或仍有修复空间 2026年11月14日，山东滨州，一家半导体生产企业内，工人赶制半导体订单。11月国内自动数据处理设备及零部件、集成电路等AI相关商品出口同比分别回落32.5、15.1个百分点，但仍然保持在82.3%、122.1%的较高水平。图：视觉中国 赵伟 赵伟，申万宏源证券首席经济学家。中国首席经济学家论坛理事、中国证券业协会首席经济学家委员会委员、中国保险资管协会 ”IAMAC资管百人“专家库专家、北外滩国际金融学会理事，国家会计学院CPA创新发展研究中心特邀理事、学术顾问等。复旦大学、浙江大学、中国人民大学专硕校外导师，中国农业大学客座研究员、专硕导师。新财富最佳分析师、水晶球最佳分析师、金牛奖最具价值首席分析师等。代表性著作《转型之机》、《蜕变·新生》等。 赵伟最新文章 周期的“顶部”？ 11月PMI修复的“掣肘”何在 AI的金融脆弱性：六维评估 美国新301关税，增量冲击有多大 化债的“最后一公里” 出口会否“再超预期” bankuai end--> 全年经济收官在即，如何看待内外需的新变化？哪些领域的修复更具确定性？\n近期全球AI需求结构分化，部分领域已有回落，但总体保持高位。9月，AI相关商品中，数据处理设备、其他AI生产资料的全球出口已有回落，但数据处理设备零部件、半导体器件出口仍在提升。反映在出口中，11月国内自动数据处理设备及零部件、集成电路等AI相关商品出口同比分别回落32.5、15.1个百分点，但仍然保持在82.3%、122.1%的较高水平。其背后一是目前AI投资维持高位，二是美国AI实际库存负增，令当下美国AI有较大进口需求。\n推荐进入 财新数据库 ，可随时查阅宏观经济、股票债券、公司人物，财经数据尽在掌握。",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "11月国内AI相关商品出口下滑，自动数据处理设备及零部件、集成电路出口同比分别下 降32.5%和1%，经济修复面临挑战。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（AI） +3；数字信号（金额/比例/人数） +2；1 个独立来源；正文较充分（约 1042 字）",
+      "candidate_index": 12
+    },
+    {
+      "topic_id": "c4561626c699",
+      "title": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+      "title_zh": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+      "summary_zh": "豪威集团宣布以84亿元收购一家年营收仅为1.4亿元且持续亏损的公司，此举意在布局 光芯片领域。",
+      "source": "界面新闻",
+      "sources": [
+        "界面新闻"
+      ],
+      "body": "';var script=function(){var scripts=document.getElementsByTagName(\"script\");return scripts[scripts.length-1]}();var shouldInjectCss=script.getAttribute(\"data-injectcss\");var ready=function(fn){if(document.addEventListener){if(~[\"complete\",\"loaded\",\"interactive\"].indexOf(document.readyState)){setTimeout(fn,0)}else{var loadFn=function(){document.removeEventListener(\"DOMContentLoaded\",loadFn,false);fn()};document.addEventListener(\"DOMContentLoaded\",loadFn,false)}}else if(document.attachEvent){IEContentLoaded(window,fn)}function IEContentLoaded(w,fn){var d=w.document,done=false,init=function(){if(!done){done=true;fn()}};var polling=function(){try{d.documentElement.doScroll(\"left\")}catch(e){setTimeout(polling,50);return}init()};polling();d.onreadystatechange=function(){if(d.readyState==\"complete\"){d.onreadystatechange=null;init()}}}};var before=function(el,target){target.parentNode.insertBefore(el,target)};var prepend=function(el,target){if(target.firstChild){before(el,target.firstChild)}else{target.appendChild(el)}};function appendSvg(){var div,svg;div=document.createElement(\"div\");div.innerHTML=svgSprite;svgSprite=null;svg=div.getElementsByTagName(\"svg\")[0];if(svg){svg.setAttribute(\"aria-hidden\",\"true\");svg.style.position=\"absolute\";svg.style.width=0;svg.style.height=0;svg.style.overflow=\"hidden\";prepend(svg,document.body)}}if(shouldInjectCss&&!window.__iconfont__svg__cssinject__){window.__iconfont__svg__cssinject__=true;try{document.write(\" \")}catch(e){console&&console.log(e)}}ready(appendSvg)})(window) //执行获取文章信息函数 var aid = '15418779'; 1 0 扫一扫下载界面新闻APP\n光芯片行情火热之时，豪威集团（603501.SH）抛出一笔极具争议的大额现金收购。\n日前，豪威集团公告拟以现金84.29亿元收购南京镭芯光电股份有限公司（以下简称“镭芯光电”）99.17%股份。交易完成后，后者纳入合并报表，豪威集团的业务版图从电芯片领域跨入光芯片赛道。\n首先，估值之谜，半年三个价。 标的年内多次融资，6月、11月投后估值18.69亿元、36.94亿元，此次交易标的溢价高达871.25%。半年估值翻了3.79倍。\n其次，业",
+      "titles": [
+        {
+          "source": "界面新闻",
+          "title": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+          "title_zh": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+          "url": "https://www.jiemian.com/article/15418779.html",
+          "region": "中国大陆",
+          "body": "';var script=function(){var scripts=document.getElementsByTagName(\"script\");return scripts[scripts.length-1]}();var shouldInjectCss=script.getAttribute(\"data-injectcss\");var ready=function(fn){if(document.addEventListener){if(~[\"complete\",\"loaded\",\"interactive\"].indexOf(document.readyState)){setTimeout(fn,0)}else{var loadFn=function(){document.removeEventListener(\"DOMContentLoaded\",loadFn,false);fn()};document.addEventListener(\"DOMContentLoaded\",loadFn,false)}}else if(document.attachEvent){IEContentLoaded(window,fn)}function IEContentLoaded(w,fn){var d=w.document,done=false,init=function(){if(!done){done=true;fn()}};var polling=function(){try{d.documentElement.doScroll(\"left\")}catch(e){setTimeout(polling,50);return}init()};polling();d.onreadystatechange=function(){if(d.readyState==\"complete\"){d.onreadystatechange=null;init()}}}};var before=function(el,target){target.parentNode.insertBefore(el,target)};var prepend=function(el,target){if(target.firstChild){before(el,target.firstChild)}else{target.appendChild(el)}};function appendSvg(){var div,svg;div=document.createElement(\"div\");div.innerHTML=svgSprite;svgSprite=null;svg=div.getElementsByTagName(\"svg\")[0];if(svg){svg.setAttribute(\"aria-hidden\",\"true\");svg.style.position=\"absolute\";svg.style.width=0;svg.style.height=0;svg.style.overflow=\"hidden\";prepend(svg,document.body)}}if(shouldInjectCss&&!window.__iconfont__svg__cssinject__){window.__iconfont__svg__cssinject__=true;try{document.write(\" \")}catch(e){console&&console.log(e)}}ready(appendSvg)})(window) //执行获取文章信息函数 var aid = '15418779'; 1 0 扫一扫下载界面新闻APP\n光芯片行情火热之时，豪威集团（603501.SH）抛出一笔极具争议的大额现金收购。\n日前，豪威集团公告拟以现金84.29亿元收购南京镭芯光电股份有限公司（以下简称“镭芯光电”）99.17%股份。交易完成后，后者纳入合并报表，豪威集团的业务版图从电芯片领域跨入光芯片赛道。\n首先，估值之谜，半年三个价。 标的年内多次融资，6月、11月投后估值18.69亿元、36.94亿元，此次交易标的溢价高达871.25%。半年估值翻了3.79倍。\n其次，业",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "豪威集团宣布以84亿元收购一家年营收仅为1.4亿元且持续亏损的公司，此举意在布局 光芯片领域。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（芯片） +3；数字信号（金额/比例/人数） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 13
+    },
+    {
+      "topic_id": "2e5ce21bb9cb",
+      "title": "泡沫、冲突与AI同时逼近，当下恰如1920年代？",
+      "title_zh": "泡沫、冲突与AI同时逼近，当下恰如1920年代？",
+      "summary_zh": "",
+      "source": "观察者网",
+      "sources": [
+        "观察者网"
+      ],
+      "body": "“债务、国内政治、地缘政治、自然与技术五大力量彼此依存、同时发力，当前世界与20世纪20年代末高度相似——泡沫、冲突、失序、重建的剧本正在重演。”\n12月5日，由联办集团、和讯共同主办，主题为“跨越分化 重构价值”的和讯财经中国2026年会暨第24届财经风云榜在北京举行。桥水基金创始人瑞·达利欧与上海交通大学上海高级金融学院金融学讲席教授、耶鲁大学国际金融中心研究员朱宁在巅峰对话“全球大周期转折：分化、平衡与秩序重构”环节展开对话，系统阐述他对“大周期转折”的最新判断。\n在达利欧看来，美国政府年支出7万亿美元、收入5万亿美元，超支40%，债务偿付正挤压支出并催生政治极化；美股财富过度集中于少数高波动科技股，泡沫存在且“非常危险”；AI长期看会带来巨大生产力提升，但兑现太慢、分配具有政治破坏性，还可能被当作武器使用，多重因素叠加未来三到五年存在“复合风险”。\n当大周期再次上演，达利欧最担心的不是某类资产，而是多重秩序同时承压时，能否携手而非争斗度过秩序崩溃期。对于77岁的达利欧来说，最大的“盲区”是人性，人类是否有智慧携手度过这场秩序重构。“现在是把一切传承下去、为整体福祉考虑的时候了，个人福祉与整体福祉相连，为整体工作，我们才会更好。”\n以下为对话实录（有删减）。本文内容仅代表对话者的个人观点，不代表本网站观点，不构成任何投资建议。\n朱宁： 我们今天的主题是关于“大周期”。您以对大周期的理解和预判闻名于世。您提出了塑造这些周期的五大力量：债务周期、国内（政治）秩序、外部地缘政治、自然与技术。我今天想请教您：这些力量正在发生什么变化，它们将如何塑造世界的未来，以及对投资策略有何启示。\n闲话少叙，我想从第一个问题开始——美国及其债务问题。我曾为您的著作《国家为什么会破产：大周期》中文版写过推荐序。您是债务、债务周期及其对全球经济影响的知名专家。我们一直密切关注美国财政状况和美债收益率。对于投资界内外的人士，您能否解释一下，为什么这是一个如此重要的话题？为什么地球另一端的听众要关心美国当前面临的巨额债务问题？\n瑞·达利欧： 感谢邀请，也感谢您的提问。1988年，当中国股市筹建启动的会议还在一家昏暗的酒店里召开时，中国没有钱，也没有股市，而我有幸成为参与中国股市发展进程的一员，见证了从那时至今的变化。我自1984年开始来中国，人均实际收入增长了25倍以上，这就是一个大周期的例子。如果去研究历史，比如储备货币的兴衰、大国的兴衰，你会看到这个周期是存在的。我研究过去500年的历程，其中的确有一个动态的、演进的过程，很遗憾人们没有给予充分的重视，而是淹没在日常的新闻中，没有将其置身于大周期的背景之下。\n正如您所说，有五大力量，最关键的在于，这五大力量彼此依存、相互作用。以第一股力量债务为例，它与一国的政治健康紧密相连：经济不健康，政治就不可能健康；推及地缘政治，一个国家若自身不够强大，它与其他国家的关系也难以健康运转。\n第四是自然力量，自然不容轻视，比如干旱、洪水和疫情曾造成巨大冲击，中国历史上也曾出现过。第五是技术，当下正深刻改变世界的技术。这五大力量彼此交织，我们今天要讨论的一切、真正重要的一切，都落在这些力量及其相互关系之中。\n因此，各国都必须重视债务。债务的道理其实很简单：当你举债时，一个人的债务就是另一个人的资产。当你持有债务资产时，持有该资产的回报与相应代价之间必须保持平衡，否则就会出问题，历史上这样的情形屡见不鲜。所以，我们谈的不仅仅是美国的问题，而是世界性问题，也是中国的问题。\n审视这一现象时，机制其实很简单：当债务相对收入上升，债务偿付（即利息与本金支付）相对收入也会增加，从而挤压其他支出。换句话说，如果你必须偿付更多，且这部分增长得更快，债务偿付就会挤出支出，进而产生严重后果。因为你在挤压支出的同时，债务资产多，也意味着负债多。\n当人们持有大量债务资产，却因国家或实体负债过重而开始担心这些资产的安全时，疑虑便产生了。于是，当债务供给出现（巨额赤字、不得不借款）时就必须有人来买这些债务；而一旦债务需求下降，就会出现我们在世界各地正在看到的问题。这不只是美国、欧洲，某种程度上在中国、日本和其他国家，都存在一个大债务周期。\n这些都是可以衡量的：你能看到收入，也能看到债务偿付。举个例子，在美国，政府一年支出7万亿美元，收入5万亿美元，支",
+      "titles": [
+        {
+          "source": "观察者网",
+          "title": "泡沫、冲突与AI同时逼近，当下恰如1920年代？",
+          "title_zh": "泡沫、冲突与AI同时逼近，当下恰如1920年代？",
+          "url": "https://www.guancha.cn/RaymondDalio/2026_12_09_911579.shtml",
+          "region": "中国大陆",
+          "body": "“债务、国内政治、地缘政治、自然与技术五大力量彼此依存、同时发力，当前世界与20世纪20年代末高度相似——泡沫、冲突、失序、重建的剧本正在重演。”\n12月5日，由联办集团、和讯共同主办，主题为“跨越分化 重构价值”的和讯财经中国2026年会暨第24届财经风云榜在北京举行。桥水基金创始人瑞·达利欧与上海交通大学上海高级金融学院金融学讲席教授、耶鲁大学国际金融中心研究员朱宁在巅峰对话“全球大周期转折：分化、平衡与秩序重构”环节展开对话，系统阐述他对“大周期转折”的最新判断。\n在达利欧看来，美国政府年支出7万亿美元、收入5万亿美元，超支40%，债务偿付正挤压支出并催生政治极化；美股财富过度集中于少数高波动科技股，泡沫存在且“非常危险”；AI长期看会带来巨大生产力提升，但兑现太慢、分配具有政治破坏性，还可能被当作武器使用，多重因素叠加未来三到五年存在“复合风险”。\n当大周期再次上演，达利欧最担心的不是某类资产，而是多重秩序同时承压时，能否携手而非争斗度过秩序崩溃期。对于77岁的达利欧来说，最大的“盲区”是人性，人类是否有智慧携手度过这场秩序重构。“现在是把一切传承下去、为整体福祉考虑的时候了，个人福祉与整体福祉相连，为整体工作，我们才会更好。”\n以下为对话实录（有删减）。本文内容仅代表对话者的个人观点，不代表本网站观点，不构成任何投资建议。\n朱宁： 我们今天的主题是关于“大周期”。您以对大周期的理解和预判闻名于世。您提出了塑造这些周期的五大力量：债务周期、国内（政治）秩序、外部地缘政治、自然与技术。我今天想请教您：这些力量正在发生什么变化，它们将如何塑造世界的未来，以及对投资策略有何启示。\n闲话少叙，我想从第一个问题开始——美国及其债务问题。我曾为您的著作《国家为什么会破产：大周期》中文版写过推荐序。您是债务、债务周期及其对全球经济影响的知名专家。我们一直密切关注美国财政状况和美债收益率。对于投资界内外的人士，您能否解释一下，为什么这是一个如此重要的话题？为什么地球另一端的听众要关心美国当前面临的巨额债务问题？\n瑞·达利欧： 感谢邀请，也感谢您的提问。1988年，当中国股市筹建启动的会议还在一家昏暗的酒店里召开时，中国没有钱，也没有股市，而我有幸成为参与中国股市发展进程的一员，见证了从那时至今的变化。我自1984年开始来中国，人均实际收入增长了25倍以上，这就是一个大周期的例子。如果去研究历史，比如储备货币的兴衰、大国的兴衰，你会看到这个周期是存在的。我研究过去500年的历程，其中的确有一个动态的、演进的过程，很遗憾人们没有给予充分的重视，而是淹没在日常的新闻中，没有将其置身于大周期的背景之下。\n正如您所说，有五大力量，最关键的在于，这五大力量彼此依存、相互作用。以第一股力量债务为例，它与一国的政治健康紧密相连：经济不健康，政治就不可能健康；推及地缘政治，一个国家若自身不够强大，它与其他国家的关系也难以健康运转。\n第四是自然力量，自然不容轻视，比如干旱、洪水和疫情曾造成巨大冲击，中国历史上也曾出现过。第五是技术，当下正深刻改变世界的技术。这五大力量彼此交织，我们今天要讨论的一切、真正重要的一切，都落在这些力量及其相互关系之中。\n因此，各国都必须重视债务。债务的道理其实很简单：当你举债时，一个人的债务就是另一个人的资产。当你持有债务资产时，持有该资产的回报与相应代价之间必须保持平衡，否则就会出问题，历史上这样的情形屡见不鲜。所以，我们谈的不仅仅是美国的问题，而是世界性问题，也是中国的问题。\n审视这一现象时，机制其实很简单：当债务相对收入上升，债务偿付（即利息与本金支付）相对收入也会增加，从而挤压其他支出。换句话说，如果你必须偿付更多，且这部分增长得更快，债务偿付就会挤出支出，进而产生严重后果。因为你在挤压支出的同时，债务资产多，也意味着负债多。\n当人们持有大量债务资产，却因国家或实体负债过重而开始担心这些资产的安全时，疑虑便产生了。于是，当债务供给出现（巨额赤字、不得不借款）时就必须有人来买这些债务；而一旦债务需求下降，就会出现我们在世界各地正在看到的问题。这不只是美国、欧洲，某种程度上在中国、日本和其他国家，都存在一个大债务周期。\n这些都是可以衡量的：你能看到收入，也能看到债务偿付。举个例子，在美国，政府一年支出7万亿美元，收入5万亿美元，支",
+          "body_status": "ok",
+          "summary": "",
+          "time": null
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（AI） +3；冲突/争议（冲突） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 14
+    },
+    {
+      "topic_id": "b8401b37ae9a",
+      "title": "Anthropic禁止Claude参与可能破解加密技术的网络安全研究",
+      "title_zh": "Anthropic禁止Claude参与可能破解加密技术的网络安全研究",
+      "summary_zh": "Anthropic禁止Claude参与可能破解加密技术的网络安全研究，以防止其被用于开发新 的加密破解方法。",
+      "source": "The Verge",
+      "sources": [
+        "Impress Watch",
+        "The Verge"
+      ],
+      "body": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed.\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed.\nTech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed.\nThe safeguards prevent people from using Claude to find new ways to break cryptography.\nThe safeguards prevent people from using Claude to find new ways to break cryptography.\nEmma Roth Close Emma Roth News Writer Posts from this author will be added to your daily email digest and your homepage feed.\nShare Gift Image: Cath Virginia / The Verge Emma Roth Close Emma Roth Posts from this author will be added to your daily email digest and your homepage feed.\nAnthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security. In its announcement , Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency. Last week, major players in tech, including Google, Microsoft, Amazon, Apple, OpenAI, and Anthropic, announced their support for the US government’s push to move to post-quantum cryptography standards. OpenAI and Anthropic later shared that their unreleased AI models\n\nAnthropicは8日(米国時間)、高度なAIモデルの数学的能力の急速な向上に対応するため、サイバーセーフガードを拡充し、利用規約を更新した。規約更新の狙いは、Claudeをつかった暗号技術を解読する手法の進歩を防止すること。\n8日の利用規約改定では、現在普及している暗号技術を解読する新たな手法や改良された手法の開発、またはその安全性の根拠となる数学的問題の解決を目的としたClaudeの利用禁止を盛り込んだ。拡充されたセーフガードはClaude Opus 5.5、Fable 5.2、Mythos 5.2で有効となる。Opusにおけるセッションへの影響は 0.006%未満と見込んでいる。\n新たに導入するセーフガードは、現在の標準アルゴリズムへの攻撃、耐量子暗号への置き換え、または安全な通信プロトコルの設計など、暗号技術を解読する新たな手法の探索を目的とした研究が対象。新たなセーフガードの影響を受けるユーザーリクエストは、近日中に「cryptanalysis」カテゴリーに表示されるようになる。セーフガードは、Cyber Verification Program の参加者を含むすべての利用者に適用される。\n今回の変更は、アプリへの暗号化の追加、非暗号的な量子アルゴリズムの開発、暗号コードのバグ発見を制限することなどを意図したものではない。古い暗号技術や脆弱な乱数シードなどの欠陥の修正や、現在のベストプラクティスに沿ったコードの更新は引き続き可能としている。\n新たなセーフガードにおいては、新しい暗号技術の設計や、整数論・計算複雑性理論など暗号技術と重複する数学研究では、作業がブロックされる場合がある。同社では、誤検知を減らすためにセーフガードの改善を継続していく。\n11月末からAIをつかった暗号技術の安全性への影響への懸念が高まっている中、「高度なAIモデルの数学的能力の急速な向上に対応するため」に規約の改定を行なうもの。\n12月2日には米国政府が、現在利用されている暗号技術の安全性に影響する新たな発見などから、官民で暗号技術などデジタルインフラの更新を急ぐ必要があると発表。耐量子暗号(PQC)への移行を加速するよう呼びかけ、Anthropicを含む大手テック企業やAI企業が賛同し、政府システムやITインフラ、WebブラウザなどにおいてPQC対応を前倒ししている。",
+      "titles": [
+        {
+          "source": "The Verge",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "title_zh": "Anthropic禁止Claude参与可能破解加密技术的网络安全研究",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "region": "欧美",
+          "body": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed.\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed.\nTech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed.\nThe safeguards prevent people from using Claude to find new ways to break cryptography.\nThe safeguards prevent people from using Claude to find new ways to break cryptography.\nEmma Roth Close Emma Roth News Writer Posts from this author will be added to your daily email digest and your homepage feed.\nShare Gift Image: Cath Virginia / The Verge Emma Roth Close Emma Roth Posts from this author will be added to your daily email digest and your homepage feed.\nAnthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security. In its announcement , Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency. Last week, major players in tech, including Google, Microsoft, Amazon, Apple, OpenAI, and Anthropic, announced their support for the US government’s push to move to post-quantum cryptography standards. OpenAI and Anthropic later shared that their unreleased AI models",
+          "body_status": "ok",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
+          "time": "2026-12-08T21:31:00+00:00",
+          "summary_zh": "Anthropic禁止Claude参与可能破解加密技术的网络安全研究，以防止其被用于开发新 的加密破解方法。"
+        },
+        {
+          "source": "Impress Watch",
+          "title": "アンソロピック、Claudeにおける暗号解読利用を禁止",
+          "title_zh": "安索罗皮克禁止在Claude中使用密码破解",
+          "url": "https://www.watch.impress.co.jp/docs/news/2163183.html",
+          "region": "日本",
+          "body": "Anthropicは8日(米国時間)、高度なAIモデルの数学的能力の急速な向上に対応するため、サイバーセーフガードを拡充し、利用規約を更新した。規約更新の狙いは、Claudeをつかった暗号技術を解読する手法の進歩を防止すること。\n8日の利用規約改定では、現在普及している暗号技術を解読する新たな手法や改良された手法の開発、またはその安全性の根拠となる数学的問題の解決を目的としたClaudeの利用禁止を盛り込んだ。拡充されたセーフガードはClaude Opus 5.5、Fable 5.2、Mythos 5.2で有効となる。Opusにおけるセッションへの影響は 0.006%未満と見込んでいる。\n新たに導入するセーフガードは、現在の標準アルゴリズムへの攻撃、耐量子暗号への置き換え、または安全な通信プロトコルの設計など、暗号技術を解読する新たな手法の探索を目的とした研究が対象。新たなセーフガードの影響を受けるユーザーリクエストは、近日中に「cryptanalysis」カテゴリーに表示されるようになる。セーフガードは、Cyber Verification Program の参加者を含むすべての利用者に適用される。\n今回の変更は、アプリへの暗号化の追加、非暗号的な量子アルゴリズムの開発、暗号コードのバグ発見を制限することなどを意図したものではない。古い暗号技術や脆弱な乱数シードなどの欠陥の修正や、現在のベストプラクティスに沿ったコードの更新は引き続き可能としている。\n新たなセーフガードにおいては、新しい暗号技術の設計や、整数論・計算複雑性理論など暗号技術と重複する数学研究では、作業がブロックされる場合がある。同社では、誤検知を減らすためにセーフガードの改善を継続していく。\n11月末からAIをつかった暗号技術の安全性への影響への懸念が高まっている中、「高度なAIモデルの数学的能力の急速な向上に対応するため」に規約の改定を行なうもの。\n12月2日には米国政府が、現在利用されている暗号技術の安全性に影響する新たな発見などから、官民で暗号技術などデジタルインフラの更新を急ぐ必要があると発表。耐量子暗号(PQC)への移行を加速するよう呼びかけ、Anthropicを含む大手テック企業やAI企業が賛同し、政府システムやITインフラ、WebブラウザなどにおいてPQC対応を前倒ししている。",
+          "body_status": "ok",
+          "summary": "Anthropicは8日(米国時間)、高度なAIモデルの数学的能力の急速な向上に対応するため、サイバーセーフガードを拡充し、利用規約を更新した。規約更新の狙いは、Claudeをつかった暗号技術を解読する手法の進歩を防止すること。",
+          "time": "2026-12-09T05:00:00+00:00",
+          "summary_zh": "Anthropic于8日更新Claude使用条款，禁止使用该平台破解密码技术，以防止密码技术 被破解的新方法的发展。"
+        }
+      ],
+      "editorial_score": 5,
+      "source_count": 2,
+      "selection_reason": "2 个独立来源 +4；正文充分（约 2797 字）；多源差异 +1",
+      "candidate_index": 15
+    },
+    {
+      "topic_id": "0e89eb2e8533",
+      "title": "NTT移动在日本武藏野市开展搭载普通乘客的自动驾驶服务公开道路测试，将于2027年1月18日启动",
+      "title_zh": "NTT移动在日本武藏野市开展搭载普通乘客的自动驾驶服务公开道路测试，将于2027年1月18日启动",
+      "summary_zh": "NTT移动宣布将于2027年1月18日在日本武藏野市开展搭载普通乘客的自动驾驶服务公开 道路测试。",
+      "source": "Car Watch",
+      "sources": [
+        "Car Watch"
+      ],
+      "body": "NTTモビリティは12月9日、東京都武蔵野市内にて一般人を乗せた自動運転レベル2による実証運行を2027年1月18日より開始すると発表した。\nこの実証は、吉祥寺駅と武蔵野市役所を結ぶ周回ルートにて、自動運転車両を活用した実証運行を行ない、自動運転技術の有効性や運行オペレーション、遠隔運行支援モデル、地域公共交通としての運用性・社会受容性などを検証するもの。NTTモビリティは、この実証を通じて、武蔵野市の地域公共交通への自動運転技術の早期導入を目指すとしている。\n武蔵野市、NTT東日本およびNTTモビリティは、連携協定に基づき、自動運転実証や技術検証を通じて、地域交通課題の解決と自動運転の社会実装に向けた取り組みを進めている。また、NTTモビリティはNTT武蔵野研究開発センタ周辺に、自動運転実証ホームフィールド“Co-Creation Hub”を開設し、自動運転運行の安全性向上、遠隔監視・運行管理の高度化、自治体や交通事業者が導入・継続可能なサービスモデルの構築に向けた実証を進めてきた。\n今回の実証では、これまでの検討・技術実証の成果を踏まえ、武蔵野市内の一般公道にて、実際のサービス運行を想定した自動運転実証を実施するという。\nこの実証では、吉祥寺駅と武蔵野市役所を結ぶ周回ルートにて、May MobilityのADKによるHDマップ利用方式とImagryのADKによるHDマップレス方式の走行実証を実施。それぞれの特性や適用性を比較・検証し、地域課題に応じた自動運転サービスの早期導入を図る。\n・実証期間：2027年1月18日～2028年3月31日（予定） ・実証場所：東京都武蔵野市（吉祥寺駅と武蔵野市役所を結ぶ周回ルート） ・運行形態：自動運転レベル2（ドライバー乗車型） ・一般試乗期間：2027年2月1日～3月31日まで（運行日は月曜日、水曜日および木曜日） ・運行便数：1日4便運行（午前1便、午後3便） ・利用方法： 予約サイト による事前予約制（2027年1月18日より予約開始予定） ・利用料金：無料\n上記期間での試乗は、May Mobility製の自動運転システムを搭載したe-Palette（イーパレット）車両のみで、Imagry製の自動運転システムを搭載したeShuttle車両の試乗スケジュールは別途公開予定。また、2月11日および3月22日は一般試乗を行なわないほか、2027年度の一般試乗の実施については現在検討中とのこと。",
+      "titles": [
+        {
+          "source": "Car Watch",
+          "title": "NTTモビリティ、東京都武蔵野市で一般乗客を乗せた自動運転サービスの公道実証を2027年1月18日より実施",
+          "title_zh": "NTT移动在日本武藏野市开展搭载普通乘客的自动驾驶服务公开道路测试，将于2027年1月18日启动",
+          "url": "https://car.watch.impress.co.jp/docs/news/2163230.html",
+          "region": "日本",
+          "body": "NTTモビリティは12月9日、東京都武蔵野市内にて一般人を乗せた自動運転レベル2による実証運行を2027年1月18日より開始すると発表した。\nこの実証は、吉祥寺駅と武蔵野市役所を結ぶ周回ルートにて、自動運転車両を活用した実証運行を行ない、自動運転技術の有効性や運行オペレーション、遠隔運行支援モデル、地域公共交通としての運用性・社会受容性などを検証するもの。NTTモビリティは、この実証を通じて、武蔵野市の地域公共交通への自動運転技術の早期導入を目指すとしている。\n武蔵野市、NTT東日本およびNTTモビリティは、連携協定に基づき、自動運転実証や技術検証を通じて、地域交通課題の解決と自動運転の社会実装に向けた取り組みを進めている。また、NTTモビリティはNTT武蔵野研究開発センタ周辺に、自動運転実証ホームフィールド“Co-Creation Hub”を開設し、自動運転運行の安全性向上、遠隔監視・運行管理の高度化、自治体や交通事業者が導入・継続可能なサービスモデルの構築に向けた実証を進めてきた。\n今回の実証では、これまでの検討・技術実証の成果を踏まえ、武蔵野市内の一般公道にて、実際のサービス運行を想定した自動運転実証を実施するという。\nこの実証では、吉祥寺駅と武蔵野市役所を結ぶ周回ルートにて、May MobilityのADKによるHDマップ利用方式とImagryのADKによるHDマップレス方式の走行実証を実施。それぞれの特性や適用性を比較・検証し、地域課題に応じた自動運転サービスの早期導入を図る。\n・実証期間：2027年1月18日～2028年3月31日（予定） ・実証場所：東京都武蔵野市（吉祥寺駅と武蔵野市役所を結ぶ周回ルート） ・運行形態：自動運転レベル2（ドライバー乗車型） ・一般試乗期間：2027年2月1日～3月31日まで（運行日は月曜日、水曜日および木曜日） ・運行便数：1日4便運行（午前1便、午後3便） ・利用方法： 予約サイト による事前予約制（2027年1月18日より予約開始予定） ・利用料金：無料\n上記期間での試乗は、May Mobility製の自動運転システムを搭載したe-Palette（イーパレット）車両のみで、Imagry製の自動運転システムを搭載したeShuttle車両の試乗スケジュールは別途公開予定。また、2月11日および3月22日は一般試乗を行なわないほか、2027年度の一般試乗の実施については現在検討中とのこと。",
+          "body_status": "ok",
+          "summary": "NTTモビリティは12月9日、東京都武蔵野市内にて一般人を乗せた自動運転レベル2による実証運行を2027年1月18日より開始すると発表した。",
+          "time": "2026-12-09T06:10:01+00:00",
+          "summary_zh": "NTT移动宣布将于2027年1月18日在日本武藏野市开展搭载普通乘客的自动驾驶服务公开 道路测试。"
+        }
+      ],
+      "editorial_score": 3,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（自动驾驶） +3；1 个独立来源；正文较充分（约 1034 字）",
+      "candidate_index": 16
+    },
+    {
+      "topic_id": "4c43653cccd9",
+      "title": "苹果服务出现故障 “无法下载应用”“无法付款”等反馈众多",
+      "title_zh": "苹果服务出现故障 “无法下载应用”“无法付款”等反馈众多",
+      "summary_zh": "12月9日上午9时半左右，苹果公司部分服务出现故障，包括App Store和Apple Music等 ，用户反馈无法下载应用和付款。",
+      "source": "ITmedia",
+      "sources": [
+        "ITmedia"
+      ],
+      "body": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。App Store、Apple Music、iTunes Store、Apple TVが利用しにくい状態といい、XなどのSNSでは「音楽が聞けない」「アプリがダウンロードできない」「ゲームに課金できない」といった投稿が見られている。\nCopyright © ITmedia, Inc. All Rights Reserved.\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\n企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析\nITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析\nAppleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数\n「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか 退会者やゲスト購入者も\nモンベルの顧客情報のべ439万件漏えい 「iCloudストレージ容量不足を装う不審なメールが届いた」申告も\n“改悪”続きで「脱・楽天経済圏」の声も 「証券会社の引っ越し」で知っておきたい、注意点と候補先\nSBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か\nメンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス\n松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中\nCygames「ウマ娘」「グラブル」などメンテで緊急停止 サーバ管理会社への不正アクセスで\n「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析\nAIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発\nSuno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ\nネット証券、不正取引が急拡大 4月は1481億円分の株式が勝手に売られる",
+      "titles": [
+        {
+          "source": "ITmedia",
+          "title": "Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数",
+          "title_zh": "苹果服务出现故障 “无法下载应用”“无法付款”等反馈众多",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+          "region": "日本",
+          "body": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。App Store、Apple Music、iTunes Store、Apple TVが利用しにくい状態といい、XなどのSNSでは「音楽が聞けない」「アプリがダウンロードできない」「ゲームに課金できない」といった投稿が見られている。\nCopyright © ITmedia, Inc. All Rights Reserved.\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\n企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析\nITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析\nAppleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数\n「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか 退会者やゲスト購入者も\nモンベルの顧客情報のべ439万件漏えい 「iCloudストレージ容量不足を装う不審なメールが届いた」申告も\n“改悪”続きで「脱・楽天経済圏」の声も 「証券会社の引っ越し」で知っておきたい、注意点と候補先\nSBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か\nメンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス\n松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中\nCygames「ウマ娘」「グラブル」などメンテで緊急停止 サーバ管理会社への不正アクセスで\n「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析\nAIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発\nSuno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ\nネット証券、不正取引が急拡大 4月は1481億円分の株式が勝手に売られる",
+          "body_status": "ok",
+          "summary": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。",
+          "time": "2026-12-09T02:31:00+00:00",
+          "summary_zh": "12月9日上午9时半左右，苹果公司部分服务出现故障，包括App Store和Apple Music等 ，用户反馈无法下载应用和付款。"
+        }
+      ],
+      "editorial_score": 3,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（苹果） +3；1 个独立来源；正文较充分（约 1003 字）",
+      "candidate_index": 17
+    },
+    {
+      "topic_id": "8aafba53638e",
+      "title": "《“SaaS已死”让我心头一紧（笑）》——Box日本社长佐藤谈公司在AI代理将使用效率提高数百倍的时代全押的理由",
+      "title_zh": "《“SaaS已死”让我心头一紧（笑）》——Box日本社长佐藤谈公司在AI代理将使用效率提高数百倍的时代全押的理由",
+      "summary_zh": "Box日本社长佐藤在接受采访时表示，在AI代理将工作效率提高数百倍的时代，公司决 定全力押注，以适应AI时代的变革。",
+      "source": "ITmedia",
+      "sources": [
+        "ITmedia"
+      ],
+      "body": "@Box2026N11AăTtVXRŁu Box Works vJÂBAIɂBox̕CxǵAuContent + AIve[}ɁAuAI-ReadyȃRecՁv񋟂ł铯Ђ݂̋As[BAIG[WFgŁABoxdvȖʂƂĂ݂B\n@ O ɑABox Japan͔̍VВւ̃C^r[̌҂ł́ABox WorksŔ\\iT[rXɂBoxǂîAē{ɂVȎg݂ɂĕB܂ARɑ΂Box̑΍ɂGĂB\n@ȂA҂̃C^r[ɂ́ABox Japan s v_Ng}[PeBO GoWFXg̐󌩌SɂQĂB\n@q܂̊֐ŚAAIf̐\\̋ł͂ȂAAIgċƖɂǂv邩Ƃ_ɈڂĂ܂B̂߂ɂ́AƂf[^܂܂dvɂȂ܂B\n@ERPiƖVXejCRMiڋqǗVXejƂГɒ~ςꂽ\\f[^́Aʂ̂łBŁAʂɎ܂ł̈ӎṽvZXŊpďv揑Agci񂬁jȂǂ͔\\f[^ƂĒ~ςĂAf[^Ŝ9߂Ă܂B\n@܂ł͔\\f[^̊pȂȂi݂܂łAAIɂāÃf[^܂Ɂu̎RvɕςĂ܂BBox̒ɒ~ςĂ̂́Áu̎RvƂf[^łB΁ABox͂q܂AIp𐳂xł闧ɂƂ܂B\n@Boxł́uIntelligent Content ManagementiICMjvƂbZ[WłoĂ܂AƂɂAIpiނɂāÃbZ[W`₷ȂĂ̂ł͂Ȃł傤B\n@̊ƂŌ̂AZLeB̊ϓ_f[^płAAIɂƖ̌߂Ă܂P[XłBBox͔\\f[^܂ނf[^AꏊfoCXI΂ɍ쐬^ҏW^LłAɃZLAɕۂ܂BꂪAIɂȂāAdvȗvfƂȂĂÂƂɋCtn߂ƂĂ܂B\n@ɁA{̊ƂqɔĂ܂BSE12ЂBox[U[𕪐͂Ă݂ƁAAIpĂ銄́Ač≢B̊ƂɔׂāA{̊Ƃ̂̕łB\n@Boxł́A^ƖAIG[WFgɒuAAIG[WFgmƖȂ肷@\\pӂĂ܂BAAIG[WFg|IȃXs[hőĂƂ͊ԈႢ܂Bf[^͂܂ŁAlg₷Ȃ悤ɐiĂ܂AꂩAIg₷Ȃ悤ɐi邱ƂɂȂ܂B\n@܂łAIɂBoxiĂ܂ÁuAÎ߁vBoxi𐋂܂BJľۑƂȂĂ{̂悤ȍł́AAIG[WFg̊p͋iق̉ۑłABoxʂ͑傫Ƃ܂B\n@AIɂďdvȂ̂́uReLXgGWjAOvłBAI͑SẴf[^荞Ƃ܂Au ZLeBiSecurityj vu Xe[^XiStatusj vu ̑NxiSendoj vƂg3ShOɃf[^킹ȂƁAnVl[ViƂ炵񓚁ǰɂȂAf[^RƂƂɂȂ܂BAIɏɔfĂ͂ȂA3̃ReLXgłB\n@1ABoxuAÎ߁vɐiĂ_́ABox̒AIG[WFgłȂABox̊OɂAIG[WFgƂAgC^tF[XĂ邱ƂłB\n@A͂܂łBox̐i炷ΓR̂ƂłBƂƒIȃvbgtH[Ƃđ̃AvP[VƍڑĂ܂AANZX̃Rg[ɂŇo܂BނAIɂ́ABox܂Őςݏd˂ĂZpmEnEÂ܂ܐƂ܂BaHȂXpQeB[oAƂ悤ȂƂɂ͂Ȃ܂i΁jB\nCopyright © ITmedia, Inc. All Rights Reserved.\nfBAꗗ | SNS | Lē | ₢킹 | vCoV[|V[ | RSS | ^c | ̗p | ",
+      "titles": [
+        {
+          "source": "ITmedia",
+          "title": "「『SaaS is Dead』にはドキッとした（笑）」──Box Japan佐藤社長が語る、AIエージェントが人の数百倍使う時代にBoxが“フルベット”する理由",
+          "title_zh": "《“SaaS已死”让我心头一紧（笑）》——Box日本社长佐藤谈公司在AI代理将使用效率提高数百倍的时代全押的理由",
+          "url": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news027.html",
+          "region": "日本",
+          "body": "@Box2026N11AăTtVXRŁu Box Works vJÂBAIɂBox̕CxǵAuContent + AIve[}ɁAuAI-ReadyȃRecՁv񋟂ł铯Ђ݂̋As[BAIG[WFgŁABoxdvȖʂƂĂ݂B\n@ O ɑABox Japan͔̍VВւ̃C^r[̌҂ł́ABox WorksŔ\\iT[rXɂBoxǂîAē{ɂVȎg݂ɂĕB܂ARɑ΂Box̑΍ɂGĂB\n@ȂA҂̃C^r[ɂ́ABox Japan s v_Ng}[PeBO GoWFXg̐󌩌SɂQĂB\n@q܂̊֐ŚAAIf̐\\̋ł͂ȂAAIgċƖɂǂv邩Ƃ_ɈڂĂ܂B̂߂ɂ́AƂf[^܂܂dvɂȂ܂B\n@ERPiƖVXejCRMiڋqǗVXejƂГɒ~ςꂽ\\f[^́Aʂ̂łBŁAʂɎ܂ł̈ӎṽvZXŊpďv揑Agci񂬁jȂǂ͔\\f[^ƂĒ~ςĂAf[^Ŝ9߂Ă܂B\n@܂ł͔\\f[^̊pȂȂi݂܂łAAIɂāÃf[^܂Ɂu̎RvɕςĂ܂BBox̒ɒ~ςĂ̂́Áu̎RvƂf[^łB΁ABox͂q܂AIp𐳂xł闧ɂƂ܂B\n@Boxł́uIntelligent Content ManagementiICMjvƂbZ[WłoĂ܂AƂɂAIpiނɂāÃbZ[W`₷ȂĂ̂ł͂Ȃł傤B\n@̊ƂŌ̂AZLeB̊ϓ_f[^płAAIɂƖ̌߂Ă܂P[XłBBox͔\\f[^܂ނf[^AꏊfoCXI΂ɍ쐬^ҏW^LłAɃZLAɕۂ܂BꂪAIɂȂāAdvȗvfƂȂĂÂƂɋCtn߂ƂĂ܂B\n@ɁA{̊ƂqɔĂ܂BSE12ЂBox[U[𕪐͂Ă݂ƁAAIpĂ銄́Ač≢B̊ƂɔׂāA{̊Ƃ̂̕łB\n@Boxł́A^ƖAIG[WFgɒuAAIG[WFgmƖȂ肷@\\pӂĂ܂BAAIG[WFg|IȃXs[hőĂƂ͊ԈႢ܂Bf[^͂܂ŁAlg₷Ȃ悤ɐiĂ܂AꂩAIg₷Ȃ悤ɐi邱ƂɂȂ܂B\n@܂łAIɂBoxiĂ܂ÁuAÎ߁vBoxi𐋂܂BJľۑƂȂĂ{̂悤ȍł́AAIG[WFg̊p͋iق̉ۑłABoxʂ͑傫Ƃ܂B\n@AIɂďdvȂ̂́uReLXgGWjAOvłBAI͑SẴf[^荞Ƃ܂Au ZLeBiSecurityj vu Xe[^XiStatusj vu ̑NxiSendoj vƂg3ShOɃf[^킹ȂƁAnVl[ViƂ炵񓚁ǰɂȂAf[^RƂƂɂȂ܂BAIɏɔfĂ͂ȂA3̃ReLXgłB\n@1ABoxuAÎ߁vɐiĂ_́ABox̒AIG[WFgłȂABox̊OɂAIG[WFgƂAgC^tF[XĂ邱ƂłB\n@A͂܂łBox̐i炷ΓR̂ƂłBƂƒIȃvbgtH[Ƃđ̃AvP[VƍڑĂ܂AANZX̃Rg[ɂŇo܂BނAIɂ́ABox܂Őςݏd˂ĂZpmEnEÂ܂ܐƂ܂BaHȂXpQeB[oAƂ悤ȂƂɂ͂Ȃ܂i΁jB\nCopyright © ITmedia, Inc. All Rights Reserved.\nfBAꗗ | SNS | Lē | ₢킹 | vCoV[|V[ | RSS | ^c | ̗p | ",
+          "body_status": "ok",
+          "summary": "2026年11月に米サンフランシスコで開催された「Box Works」で、Boxは「Content + AI」をテーマにAI時代の方向性を打ち出した。Box Japanの佐藤範之社長に、新製品やサービスによるBoxの進化と日本での新たな取り組み、相次ぐ情報漏えいへの対策を聞いた。",
+          "time": "2026-12-09T03:00:00+00:00",
+          "summary_zh": "Box日本社长佐藤在接受采访时表示，在AI代理将工作效率提高数百倍的时代，公司决 定全力押注，以适应AI时代的变革。"
+        }
+      ],
+      "editorial_score": 3,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（AI） +3；1 个独立来源；正文较充分（约 1263 字）",
+      "candidate_index": 18
+    },
+    {
+      "topic_id": "1ff9bba5b5ee",
+      "title": "终于来了 AI取代创作者工作 生存策略深度解析12/9 06:00",
+      "title_zh": "终于来了 AI取代创作者工作 生存策略深度解析12/9 06:00",
+      "summary_zh": "12月9日6时，毎日新聞发布文章，探讨AI取代创作者工作的现状及应对策略，多名创作 者面临失业和减收危机。",
+      "source": "毎日新聞 Mainichi",
+      "sources": [
+        "毎日新聞 Mainichi"
+      ],
+      "body": "AI（人工知能）と人類が共存する新世紀の到来に、私たちはどう対応していけばいいのでしょうか。その道しるべとなる今とこれからを追います。\nAIの普及により自身の収入が減った経緯について語る作曲家の男性＝本人提供 生成人工知能（AI）がクリエーターの仕事に深刻な影響を及ぼし始め、「仕事が奪われる」事態が現実に起きている。\n特に不安定な就労環境で働くフリーランスが多いクリエーターはそのあおりを受けやすく、失業や減収の危機に直面している。\n「クライアントの体制が変わったので、（仕事の）分配はもうありません」\n東京で活動するフリーランスの作曲家の50代男性が、仕事の手配をしてくれていたプロダクションからこう告げられたのは、2024年のことだった。突然の連絡に戸惑ったものの、「とうとう来たか」と観念したような気持ちもわき起こった。\n作曲家として約30年のキャリアを持つ男性は10年以上前から、情報番組のBGMなどテレビ関連の音楽を作る仕事をこのプロダクションを通じて請け負ってきた。\n依頼が絶えなかった30代の頃は、夜通し曲作りに打ち込んだこともあり、多い時は年1500万円近くを稼いだ。\n24年までの数年間も1000万円前後の安定した年収があり、テレビ関連の仕事はその半分以上を占め続けた。\n仕事がなくなった理由について、プロダクションからは「クライアントが新たに音楽を使うことをやめたそうだ」と説明があった。しかし、関わったことがあるテレビ番組では以前と変わらず音楽が流れていた。\n近年、高品質の音楽を生み出せるAIが急速に普及し、制作現場での活用も進んだ。男性は、特に簡単な指示文でボーカル付きの曲を作れる「Suno（スーノ）」が23年に登場したのが大きな転換点になったとみている。\n男性は、いずれ自身の仕事が置き換わる可能性を考えたことはあった。ただ、予想をはるかに超えるスピードでその日は来た。\n＜後半で読める内容は＞ ・「期待以上の仕事」自負も年収は半減 ・教育費のためタクシー運転手に ・高級店の依頼が増えたカメラマン ・ライター仕事ゼロになっても収入維持 ・クリエーター保護の仕組みを\n「数年前までの音楽AIは足りないパートを補う程度のもので、自分自身も便利な道具として使っていた。まさかこんなに早く仕事そのものを奪われるとは思ってもいなかった」\nコンピューターミュージックが子供の頃からの趣味で、作曲の仕事はテレビ業界につてのあった父の紹介で始めた。「期待以上の仕事をする」ことがモットーで、3パターンの曲を求められれば5曲作り、作品の質にもこだわり抜いた。\n大学卒業以来一度も就職することなく、フリーランスとして働いてこられたのは、こうして小さな信頼を少しずつ積み重ねていったからだと自負している。\n「 AI新世紀 」新シリーズ「変わる働き方」では、AIリストラや配置転換など国内外の働く現場で起きている異変をリポートします\nGoogle検索で「毎日新聞」の記事を優先的に表示できます。 1ステップで今すぐ登録する\nAIアルゴリズムに支配され1日200個 アマゾン配達員の苦悩",
+      "titles": [
+        {
+          "source": "毎日新聞 Mainichi",
+          "title": "1 「とうとう来た」AIに仕事奪われたクリエーター 生き残り策は 12/9 06:00 深掘り",
+          "title_zh": "终于来了 AI取代创作者工作 生存策略深度解析12/9 06:00",
+          "url": "https://mainichi.jp/articles/20261205/k00/00m/040/120000c",
+          "region": "日本",
+          "body": "AI（人工知能）と人類が共存する新世紀の到来に、私たちはどう対応していけばいいのでしょうか。その道しるべとなる今とこれからを追います。\nAIの普及により自身の収入が減った経緯について語る作曲家の男性＝本人提供 生成人工知能（AI）がクリエーターの仕事に深刻な影響を及ぼし始め、「仕事が奪われる」事態が現実に起きている。\n特に不安定な就労環境で働くフリーランスが多いクリエーターはそのあおりを受けやすく、失業や減収の危機に直面している。\n「クライアントの体制が変わったので、（仕事の）分配はもうありません」\n東京で活動するフリーランスの作曲家の50代男性が、仕事の手配をしてくれていたプロダクションからこう告げられたのは、2024年のことだった。突然の連絡に戸惑ったものの、「とうとう来たか」と観念したような気持ちもわき起こった。\n作曲家として約30年のキャリアを持つ男性は10年以上前から、情報番組のBGMなどテレビ関連の音楽を作る仕事をこのプロダクションを通じて請け負ってきた。\n依頼が絶えなかった30代の頃は、夜通し曲作りに打ち込んだこともあり、多い時は年1500万円近くを稼いだ。\n24年までの数年間も1000万円前後の安定した年収があり、テレビ関連の仕事はその半分以上を占め続けた。\n仕事がなくなった理由について、プロダクションからは「クライアントが新たに音楽を使うことをやめたそうだ」と説明があった。しかし、関わったことがあるテレビ番組では以前と変わらず音楽が流れていた。\n近年、高品質の音楽を生み出せるAIが急速に普及し、制作現場での活用も進んだ。男性は、特に簡単な指示文でボーカル付きの曲を作れる「Suno（スーノ）」が23年に登場したのが大きな転換点になったとみている。\n男性は、いずれ自身の仕事が置き換わる可能性を考えたことはあった。ただ、予想をはるかに超えるスピードでその日は来た。\n＜後半で読める内容は＞ ・「期待以上の仕事」自負も年収は半減 ・教育費のためタクシー運転手に ・高級店の依頼が増えたカメラマン ・ライター仕事ゼロになっても収入維持 ・クリエーター保護の仕組みを\n「数年前までの音楽AIは足りないパートを補う程度のもので、自分自身も便利な道具として使っていた。まさかこんなに早く仕事そのものを奪われるとは思ってもいなかった」\nコンピューターミュージックが子供の頃からの趣味で、作曲の仕事はテレビ業界につてのあった父の紹介で始めた。「期待以上の仕事をする」ことがモットーで、3パターンの曲を求められれば5曲作り、作品の質にもこだわり抜いた。\n大学卒業以来一度も就職することなく、フリーランスとして働いてこられたのは、こうして小さな信頼を少しずつ積み重ねていったからだと自負している。\n「 AI新世紀 」新シリーズ「変わる働き方」では、AIリストラや配置転換など国内外の働く現場で起きている異変をリポートします\nGoogle検索で「毎日新聞」の記事を優先的に表示できます。 1ステップで今すぐ登録する\nAIアルゴリズムに支配され1日200個 アマゾン配達員の苦悩",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "12月9日6时，毎日新聞发布文章，探讨AI取代创作者工作的现状及应对策略，多名创作 者面临失业和减收危机。"
+        }
+      ],
+      "editorial_score": 3,
+      "source_count": 1,
+      "selection_reason": "普通读者影响（AI） +3；1 个独立来源；正文较充分（约 1297 字）",
+      "candidate_index": 19
+    },
+    {
+      "topic_id": "cc8896796db2",
+      "title": "从黄仁勋到梁杰财，华人的命运只能是被“围猎”吗？！",
+      "title_zh": "从黄仁勋到梁杰财，华人的命运只能是被“围猎”吗？！",
+      "summary_zh": "美国华人从普通移民梁杰财到科技巨头CEO黄仁勋，均遭遇不公对待，引发族裔歧视与 社会撕裂讨论，华人权益维护面临挑战。",
+      "source": "观察者网",
+      "sources": [
+        "观察者网"
+      ],
+      "body": "一个在美国辛勤谋生、只想让家人过上好日子的普通华人，为什么会在街头遭遇暴力袭击，最终付出生命的代价？而另一边，身为华人精英、全球科技巨头掌舵人的黄仁勋，也在美国国会听证会上遭遇长达十余小时的质疑。从街头到国会，从普通移民到科技精英，两个看似毫不相干的遭遇，却折射出同一个令人不安的问题：在今天的美国，华人究竟面临着怎样的生存处境？\n梁杰财事件引发了美国华人社群的强烈震动，也让有关族裔歧视、社会撕裂、底层群体冲突以及美国政治极化的讨论再次升温。当不安全感蔓延至社会各个阶层，当不同族裔、不同阶层之间的隔阂不断加深，个体的悲剧背后，究竟隐藏着怎样的社会结构性困境？华人又该如何从一次次事件后的声援与抗议，走向更持久、更有效的权益维护？\n围绕这些问题，观察者网对话美利坚大学国际事务学院助理教授李汉松，请他结合自身在美国的生活经历与历史观察，解读梁杰财事件背后的美国社会现实，以及华人在美国如何争取安全、尊严与应有的公共话语权。\n观察者网： 李老师，您在美国，身处当时的环境中，当您得知梁杰财事件后的第一反应是什么？给您最大的触动是什么？\n李汉松： 这个事件发生的时间节点很特殊。此前，黄仁勋刚刚在华盛顿特区结束听证会。听证期间，社会各界的讨论已经超出了科技和政策范围，引申到他的文化身份和价值取向。紧接着，我们又惊闻梁杰财的悲剧。一个庙堂之上，一个江湖之远。无论是处于社会底层还是精英峰巅，华人在美国似乎都可能面临质疑：穷则疑之窃取工作，达则疑之里通外国，进亦忧、退亦忧，华人在美国的处境是不容乐观的。\n当然，具体情形要具体分析。如何处理种族在梁杰财和黄仁勋这两个案例中扮演的角色，引发了美国各界的激烈辩论。诚然，从底层到精英，跨越社会各个阶层，美国主流社会确实是“沉默者的坟墓”。我们当然要发出更大的声音，但究竟该如何发声、怎样有效组织集体行动，采用怎样的话语最为有效、最能长期保障亚裔在美国的安全？现在讨论这些问题，“往者不可谏，来者犹可追”。\n观察者网： 正如您所说，梁杰财可以看作是底层华人的代表，黄仁勋可以看作是精英华人的代表。梁杰财遭受的是拳打脚踢的肉体消灭，黄仁勋遭遇的是声誉毁灭和媒体羞辱。两个人是否从两个极端展现了在美华人的处境，以及其背后一以贯之隐藏的“族裔审判”逻辑？\n李汉松： 梁杰财当时遭到三名青少年的围追堵截，是字面意义上的“围猎”。他的颅内出血，很大程度是因为颈部和头部遭受打击——当时他已完全失去反抗能力，却因12岁少年最后一轮殴打导致九天后不治身亡。这是惯性之恶、平庸之恶，还是种族仇恨？\n再比如说黄仁勋，听证会表面上围绕具体议题展开，但有关中美关系的看法也潜移默化地进入了对话。一些议员不是只讨论当次听证事项，而是追溯黄仁勋过去对美国对华鹰派立场的批评、他对中美人工智能理念差异的看法、以及他被认为如何“站队”，这些议题无限扩散，又最终紧紧围绕在他个人身上，也是另一种“围猎”。\n所以我认为，文化往往会隐隐介入到看似由利益驱动的“围猎”之中。如果说文化理念完全不发挥作用，那肯定是说不通的。但另一方面，“围猎”又一定是嵌入在更复杂的社会经济体系里。黄仁勋和梁杰财虽然身处两个不同的语境，但文化身份在两次危机中各起了一定的作用。\n观察者网： 前两年有一部非常火的电影《美国内战》，里面有个很经典的问题：你是哪种美国人？结合族群、身份政治这些概念和我们看过的诸多案例，会发现这在当下的美国似乎是个很难逾越的问题。今天的美国，如何看待外来者，还能否接纳其真正成为美国社会的一员？\n李汉松： 美国社会对于外来者的容纳与排斥，在历史上其实历经潮起潮落。有些时候相当开放，可一旦经济民生下行，尤其是国内外意识形态环境发生变化，又会转向封闭。所以这始终是个起起落落的状态，但就目前而言，美国社会正面临诸多结构性矛盾，这些矛盾往往会被转移成对“他者”的异化，因此当下确实不是对外来者最友好的阶段。\n这种倾向是广泛的，是由大环境所导致的。就像我们之前提到的，黄仁勋在庙堂之上接受质询的经历就体现出了美国整体的不安全感，以及它对自身国际地位的担忧。在质询过程中，两党议员均表达了对美国科技竞争力、国家安全及对华政策的担忧。\n俄亥俄州联邦参议员伯尼·莫雷诺一开始便要求黄仁勋放下准备了75小时的律师培训，用大白话跟他们交流，这种国会与理工男之间的程序知识“不对称”，对于精英黄仁勋来说也是",
+      "titles": [
+        {
+          "source": "观察者网",
+          "title": "从黄仁勋到梁杰财，华人的命运只能是被“围猎”吗？！",
+          "title_zh": "从黄仁勋到梁杰财，华人的命运只能是被“围猎”吗？！",
+          "url": "https://www.guancha.cn/lihansong/2026_12_09_911631.shtml",
+          "region": "中国大陆",
+          "body": "一个在美国辛勤谋生、只想让家人过上好日子的普通华人，为什么会在街头遭遇暴力袭击，最终付出生命的代价？而另一边，身为华人精英、全球科技巨头掌舵人的黄仁勋，也在美国国会听证会上遭遇长达十余小时的质疑。从街头到国会，从普通移民到科技精英，两个看似毫不相干的遭遇，却折射出同一个令人不安的问题：在今天的美国，华人究竟面临着怎样的生存处境？\n梁杰财事件引发了美国华人社群的强烈震动，也让有关族裔歧视、社会撕裂、底层群体冲突以及美国政治极化的讨论再次升温。当不安全感蔓延至社会各个阶层，当不同族裔、不同阶层之间的隔阂不断加深，个体的悲剧背后，究竟隐藏着怎样的社会结构性困境？华人又该如何从一次次事件后的声援与抗议，走向更持久、更有效的权益维护？\n围绕这些问题，观察者网对话美利坚大学国际事务学院助理教授李汉松，请他结合自身在美国的生活经历与历史观察，解读梁杰财事件背后的美国社会现实，以及华人在美国如何争取安全、尊严与应有的公共话语权。\n观察者网： 李老师，您在美国，身处当时的环境中，当您得知梁杰财事件后的第一反应是什么？给您最大的触动是什么？\n李汉松： 这个事件发生的时间节点很特殊。此前，黄仁勋刚刚在华盛顿特区结束听证会。听证期间，社会各界的讨论已经超出了科技和政策范围，引申到他的文化身份和价值取向。紧接着，我们又惊闻梁杰财的悲剧。一个庙堂之上，一个江湖之远。无论是处于社会底层还是精英峰巅，华人在美国似乎都可能面临质疑：穷则疑之窃取工作，达则疑之里通外国，进亦忧、退亦忧，华人在美国的处境是不容乐观的。\n当然，具体情形要具体分析。如何处理种族在梁杰财和黄仁勋这两个案例中扮演的角色，引发了美国各界的激烈辩论。诚然，从底层到精英，跨越社会各个阶层，美国主流社会确实是“沉默者的坟墓”。我们当然要发出更大的声音，但究竟该如何发声、怎样有效组织集体行动，采用怎样的话语最为有效、最能长期保障亚裔在美国的安全？现在讨论这些问题，“往者不可谏，来者犹可追”。\n观察者网： 正如您所说，梁杰财可以看作是底层华人的代表，黄仁勋可以看作是精英华人的代表。梁杰财遭受的是拳打脚踢的肉体消灭，黄仁勋遭遇的是声誉毁灭和媒体羞辱。两个人是否从两个极端展现了在美华人的处境，以及其背后一以贯之隐藏的“族裔审判”逻辑？\n李汉松： 梁杰财当时遭到三名青少年的围追堵截，是字面意义上的“围猎”。他的颅内出血，很大程度是因为颈部和头部遭受打击——当时他已完全失去反抗能力，却因12岁少年最后一轮殴打导致九天后不治身亡。这是惯性之恶、平庸之恶，还是种族仇恨？\n再比如说黄仁勋，听证会表面上围绕具体议题展开，但有关中美关系的看法也潜移默化地进入了对话。一些议员不是只讨论当次听证事项，而是追溯黄仁勋过去对美国对华鹰派立场的批评、他对中美人工智能理念差异的看法、以及他被认为如何“站队”，这些议题无限扩散，又最终紧紧围绕在他个人身上，也是另一种“围猎”。\n所以我认为，文化往往会隐隐介入到看似由利益驱动的“围猎”之中。如果说文化理念完全不发挥作用，那肯定是说不通的。但另一方面，“围猎”又一定是嵌入在更复杂的社会经济体系里。黄仁勋和梁杰财虽然身处两个不同的语境，但文化身份在两次危机中各起了一定的作用。\n观察者网： 前两年有一部非常火的电影《美国内战》，里面有个很经典的问题：你是哪种美国人？结合族群、身份政治这些概念和我们看过的诸多案例，会发现这在当下的美国似乎是个很难逾越的问题。今天的美国，如何看待外来者，还能否接纳其真正成为美国社会的一员？\n李汉松： 美国社会对于外来者的容纳与排斥，在历史上其实历经潮起潮落。有些时候相当开放，可一旦经济民生下行，尤其是国内外意识形态环境发生变化，又会转向封闭。所以这始终是个起起落落的状态，但就目前而言，美国社会正面临诸多结构性矛盾，这些矛盾往往会被转移成对“他者”的异化，因此当下确实不是对外来者最友好的阶段。\n这种倾向是广泛的，是由大环境所导致的。就像我们之前提到的，黄仁勋在庙堂之上接受质询的经历就体现出了美国整体的不安全感，以及它对自身国际地位的担忧。在质询过程中，两党议员均表达了对美国科技竞争力、国家安全及对华政策的担忧。\n俄亥俄州联邦参议员伯尼·莫雷诺一开始便要求黄仁勋放下准备了75小时的律师培训，用大白话跟他们交流，这种国会与理工男之间的程序知识“不对称”，对于精英黄仁勋来说也是",
+          "body_status": "ok",
+          "summary": "",
+          "time": null,
+          "summary_zh": "美国华人从普通移民梁杰财到科技巨头CEO黄仁勋，均遭遇不公对待，引发族裔歧视与 社会撕裂讨论，华人权益维护面临挑战。"
+        }
+      ],
+      "editorial_score": 2,
+      "source_count": 1,
+      "selection_reason": "人物信号（CEO、黄仁勋） +2；1 个独立来源；正文较充分（约 1800 字）",
+      "candidate_index": 20
+    }
+  ],
+  "excluded": [
+    {
+      "topic_id": "add084f3be72",
+      "title": "2026年最佳专辑十三强",
+      "reasons": [
+        "低新闻价值内容（榜单排名）"
+      ]
+    },
+    {
+      "topic_id": "84f342293634",
+      "title": "2026年最佳英国电影50部",
+      "reasons": [
+        "低新闻价值内容（榜单排名）"
+      ]
+    },
+    {
+      "topic_id": "d0c0d7771286",
+      "title": "澳大利亚对阵新西兰：男子测试赛首日 直播",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "4d6fd13f6174",
+      "title": "黄仁勋的地缘政治无知难以置信",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "1f6550e0f51f",
+      "title": "卡姆·海沃德解释匹兹堡钢人队如何从阿隆·罗杰斯的影响中走出",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "89b87b8af5cb",
+      "title": "特朗普 EPA 动议放宽致癌化学品报告规定",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "0ca0d6f61d1b",
+      "title": "加州枪支裁决可能影响九个州，或将引发最高法院之争",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "dc3c56b907eb",
+      "title": "这是首次评估美国国际开发署削减资金后艾滋病死亡实际情况的研究",
+      "reasons": [
+        "标题缺主语，翻译不完整"
+      ]
+    },
+    {
+      "topic_id": "1aaab9f0940c",
+      "title": "佩洛西在告别美国国会演讲中呼吁进行全面改革",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "2606f486e6c7",
+      "title": "英国明年三月起实施严惩性侵未成年人法案 最高可判终身监禁",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "3bec00f3aab1",
+      "title": "官邸闯入、男子被判有期徒刑十五年 自民党总部也遭到汽油弹袭击—东京地方法院判决",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "10cc9737c003",
+      "title": "出席了“ EcoPro 2026”展览会",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "e6b79ecdf9f0",
+      "title": "松浦市官方指南《meets!まつら》荣获“日本地域コンテンツ大赏2026”内阁府地方创生担当大臣奖！",
+      "reasons": [
+        "低新闻价值内容（教程说明）"
+      ]
+    },
+    {
+      "topic_id": "a3abbc2873e1",
+      "title": "Ultramarine Linux刚刚完成了一次重大桌面切换——而且比以往任何时候都好",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "4b4728214fda",
+      "title": "游戏驿站以低于购买价清空全部比特币持仓",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "70f28c6b85dd",
+      "title": "安妮尔——用于Lean 4的Rust程序形式验证工具",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "98702577af00",
+      "title": "Daemonless.io：超过160个原生FreeBSD OCI容器",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "b80c7075a29b",
+      "title": "量子计算机解决奇异问题。行业能利用这些答案吗？",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "acffc3275174",
+      "title": "OptiCore 重塑品牌为 Ceres，筹集 6500 万美元用于光子计算芯片研发",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "8b3ca37f4b28",
+      "title": "Reddit现在全球范围内使用年龄预测功能",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "6deda2602dcf",
+      "title": "Anthropic和OpenAI发现弱化版本的椭圆曲线密码学存在漏洞",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "83eef3ab6689",
+      "title": "汽车价格将上涨，因为人工智能数据中心消耗了汽车制造商所需的芯片",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "c5c8f3fcef0a",
+      "title": "客户端互动故事为什么会泄露剧透（以及我是如何构建一个有状态分支短剧引擎的）",
+      "reasons": [
+        "低新闻价值内容（娱乐八卦）"
+      ]
+    },
+    {
+      "topic_id": "3374867136e0",
+      "title": "蓝鳍“达科塔盗龙”测试版发布",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "46fcc4ba1fb5",
+      "title": "Debian APT可能会在2027年淘汰一些仓库配置",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "d94509c3f46f",
+      "title": "亚德诺半导体推出Project Solas用于原生人工智能工程",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "ac09476a4223",
+      "title": "硅实验室发布寻物生态系统开发平台",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "e44b189d4d29",
+      "title": "Grinn、Canonical携手将Ubuntu带到MediaTek Genio SBCs",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "75be85087a5c",
+      "title": "中国价格差距让欧洲买家感到吃亏",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "17bb78471b8a",
+      "title": "全固体电池世界专利得分排名，第一名是丰田，第二名是 Panasonic 公司",
+      "reasons": [
+        "低新闻价值内容（榜单排名）"
+      ]
+    },
+    {
+      "topic_id": "4e1c5670153e",
+      "title": "每个人都似乎在Instagram上穿着同一款毛衣摆姿势。这里发生了什么",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "3926c4386e55",
+      "title": "什么是ARTEX，这种被认为背后操纵英国政府网络攻击的人工智能黑客工具？",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "cd4d727128f7",
+      "title": "鲜为人知的以色列公司在英伟达风波中卷入",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "db36e74bbc34",
+      "title": "Rory麦克罗伊职业生涯的转折点：大师赛崩盘事件",
+      "reasons": [
+        "低新闻价值内容（体育赛事）"
+      ]
+    },
+    {
+      "topic_id": "889273b4f68e",
+      "title": "台股跌343.52點",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "8b20757aaf9b",
+      "title": "美国政府飞机在三天内第二次访问俄罗斯后返回伦敦 - 卫报",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "b2dbafbd8365",
+      "title": "澳大利亚社交媒体禁令满一岁，但大多数青少年仍在上网 - 卫报",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "2eb52c862220",
+      "title": "三星将以145亿美元收购Modexus，这是其迄今为止对数据中心冷却技术的最大赌注-路透社",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "e92944f9ca1d",
+      "title": "印度内政部长如何为莫迪赢得关键胜利",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "bf6c7a23586b",
+      "title": "尼日利亚总统竞选主要对手将优先打击腐败",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "a7e56131cb77",
+      "title": "英国警告企业它们将面临网络安全的“清算时刻”",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "59ce4022a972",
+      "title": "“AOC开始清理纽约州参议院竞选阵营：我认为她游刃有余”",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "d378f1869ea3",
+      "title": "史蒂文·_cheung_，特朗普的通讯总监，即将离职",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "c89df18e26dd",
+      "title": "这条标题似乎不完整且包含HTML代码，无法直接翻译。请提供完整的新闻标题以便翻译。",
+      "reasons": [
+        "标题缺主语，翻译不完整"
+      ]
+    },
+    {
+      "topic_id": "c042dae22b9f",
+      "title": "2026年十大最佳电影表演",
+      "reasons": [
+        "低新闻价值内容（榜单排名）"
+      ]
+    },
+    {
+      "topic_id": "e1172bf7863e",
+      "title": "2026年最佳非fiction书籍TOP10",
+      "reasons": [
+        "低新闻价值内容（榜单排名）"
+      ]
+    },
+    {
+      "topic_id": "761f959de323",
+      "title": "2026年前11个月医保基金预付927亿元",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "e3950d1c9b3f",
+      "title": "3 “继续温暖地关注爱子” 坂上皇太后感想全文／下 12/9 00:00",
+      "reasons": [
+        "低新闻价值内容（生活软文）"
+      ]
+    },
+    {
+      "topic_id": "00e3e7710d36",
+      "title": "中美加速开发人形机器人士兵 对哈马斯和台湾的潜在应用进入视野",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "12463c02e75e",
+      "title": "随时更新：主要企业个人信息泄露一览",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "d6c12e0248c8",
+      "title": "防卫省首次要求财政投融资 来年度95亿日元 用于强化防卫产业基础",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "f862e0c68c70",
+      "title": "首善答卷·展翼十年｜潮涌新城",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "b9f58d6936b0",
+      "title": "联播+｜中国“智”造新局",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "0058e72b7ac8",
+      "title": "零售业访谈记录：德尔格兰德经销商集团首席执行官杰里米·比弗谈客户服务卓越、构建企业文化",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "fb071d7a051e",
+      "title": "康宁高管：“AI与光电融合推动需求稳定” 日本市场亦将开拓",
+      "reasons": [
+        "正文不足"
+      ]
+    },
+    {
+      "topic_id": "82f981bf955f",
+      "title": "埃森哲综合排名第一，《IT工程师能成长的企业调查》首次结果公布",
+      "reasons": [
+        "低新闻价值内容（榜单排名）"
+      ]
+    },
+    {
+      "topic_id": "f692384483ed",
+      "title": "半导体日本展开幕 半导体后工序受关注 玻璃芯基板量产临近",
+      "reasons": [
+        "正文不足"
+      ]
+    }
+  ]
+}

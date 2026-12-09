@@ -12,8 +12,9 @@
 """
 import argparse, json, os, re, subprocess
 
+from newsradar_core import load_env_file, local_llm_model
+
 ENV = {**os.environ, "HTTP_PROXY": "http://127.0.0.1:17890"}
-MODEL = "qwen2.5:7b-instruct"
 
 # 原文疑似企业 PR / 新闻稿（容易脑补"广受关注"）
 PR_SIGNALS = [
@@ -59,6 +60,8 @@ def audit_summary(sm, title, body):
 
 
 def gen(title_zh, title_en, body, source=""):
+    load_env_file()
+    model = local_llm_model()
     terms = re.findall(r"[\u4e00-\u9fff]{2,4}|[A-Z][a-zA-Z]{2,}|(\d+[-/]\d+|\d+)", title_zh)
     terms = [t for t in terms if len(t) >= 2][:4]
     terms_str = "、".join(terms) if terms else title_zh[:15]
@@ -90,7 +93,7 @@ def gen(title_zh, title_en, body, source=""):
 
     for attempt in range(2):
         r = subprocess.run(
-            ["ollama", "run", MODEL, prompt],
+            ["ollama", "run", model, prompt],
             capture_output=True, text=True, timeout=30, env=ENV,
         )
         out = r.stdout.strip()

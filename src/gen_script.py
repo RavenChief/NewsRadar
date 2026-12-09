@@ -7,9 +7,7 @@
 """
 import argparse, json, re, sys, time
 
-from newsradar_core import ollama_generate
-
-LLM_MODEL = "qwen2.5:7b-instruct"
+from newsradar_core import load_env_file, local_llm_model, ollama_generate
 
 # 默认选前 3 个多源簇；也可以通过 pick 参数手动指定簇索引（从 0 起）
 DEFAULT_PICK = [0, 1, 2]  # 今天: 基辅空袭 / 英伟达 / OpenAI-SpaceX
@@ -42,11 +40,12 @@ SCRIPT_PROMPT = (
 )
 
 
-def _llm(prompt, model=LLM_MODEL, timeout=300):
+def _llm(prompt, model=None, timeout=300):
+    load_env_file()
     t0 = time.time()
     out = ollama_generate(
         prompt,
-        model,
+        model or local_llm_model(),
         temperature=0.3,
         num_predict=1600,
         timeout=timeout,
@@ -182,8 +181,9 @@ def write_md(out_path, picks, scripts):
     open(out_path, "w", encoding="utf-8").write("\n".join(lines))
 
 
-def build_prompt(c, model_llm=LLM_MODEL):
+def build_prompt(c, model_llm=None):
     """组装完整 prompt，关键事实前置。"""
+    model_llm = model_llm or local_llm_model()
     titles_block = build_titles(c)
 
     # 汇总所有关键事实，每源最多 6 条最值钱的

@@ -349,26 +349,33 @@ def run_api_checks(base: str) -> None:
         return "8 个页面全部 200"
 
     def b08() -> str:
-        # 保存闭环：改一条标题 → 保存 → 数据层更新 → 再改回
-        d = json.loads(CONTENT.read_text(encoding="utf-8"))
-        target = next(n for n in d["news"]
-                      if str(n.get("time") or "")[:10] == date)
+        # 保存闭环：改一条「当期且已收录」的标题 → 保存 → 数据层更新 → 再改回
+        # 目标必须按 edition.in_edition() 选，不能用 time[:10] == date：
+        # 欧美条目存 UTC，字符串日期口径会把不在当期的条目选进来，断言必失败。
+        # try/finally 保证断言失败时也回滚，不往 content.json 留〔自检标记〕。
+        before = CONTENT.read_bytes()
+        d = json.loads(before.decode("utf-8"))
+        candidates = [n for n in edition.edition_news(d) if n.get("included")]
+        assert candidates, "当期没有已收录条目，无法做保存闭环"
+        target = candidates[0]
         origin = target["title"]
         target["title"] = origin + "〔自检标记〕"
-        code, body = _post(f"{base}/api/content", d)
-        assert code == 200, f"保存失败 HTTP {code}: {body[:200]}"
-        news_js = load_js(DATA / "news.js")
-        assert any(n["title"].endswith("〔自检标记〕") for n in news_js["items"]), \
-            "保存后小程序数据未更新"
-        # 回滚
-        d2 = json.loads(CONTENT.read_text(encoding="utf-8"))
-        for n in d2["news"]:
-            if n["id"] == target["id"]:
-                n["title"] = origin
-        code, body = _post(f"{base}/api/content", d2)
-        assert code == 200, f"回滚失败 HTTP {code}"
-        news_js = load_js(DATA / "news.js")
-        assert not any(n["title"].endswith("〔自检标记〕") for n in news_js["items"]), "回滚未生效"
+        try:
+            code, body = _post(f"{base}/api/content", d)
+            assert code == 200, f"保存失败 HTTP {code}: {body[:200]}"
+            news_js = load_js(DATA / "news.js")
+            assert any(n["title"].endswith("〔自检标记〕") for n in news_js["items"]), \
+                "保存后小程序数据未更新"
+        finally:
+            d2 = json.loads(CONTENT.read_text(encoding="utf-8"))
+            for n in d2["news"]:
+                if n["id"] == target["id"]:
+                    n["title"] = origin
+            code, body = _post(f"{base}/api/content", d2)
+            assert code == 200, f"回滚失败 HTTP {code}: {body[:200]}"
+            news_js = load_js(DATA / "news.js")
+            assert not any(n["title"].endswith("〔自检标记〕") for n in news_js["items"]), \
+                "回滚未生效"
         return "保存 → 数据更新 → 回滚 闭环通过"
 
     def b09() -> str:

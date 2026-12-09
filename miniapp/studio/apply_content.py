@@ -170,11 +170,29 @@ def build_all(content: dict[str, Any]) -> dict[str, Any]:
 def build_hot(content: dict[str, Any]) -> dict[str, Any]:
     """生成 data/hot.js：后台勾选的今日最热头条（最多 20 条）。
 
-    只取当期条目：hot20 里若残留旧日期（切换期次后未重算），一律丢弃，
-    否则「今日最热」会出现昨天的新闻。
+    hot20 只保存「事件引用 + 事件级聚合字段」，文章级字段一律以 news[]
+    原件为准。否则 hot20 快照里的 time 会与 news[] 分歧，出现「在热榜里
+    但 all.js 没有同一条」的详情页跳错条问题（D05 / TC-F03）。
+
+    只取当期条目：解析后的条目若不属于当期，一律丢弃。
     """
     date = edition_date(content)
-    hot = [h for h in (content.get("hot20") or []) if in_edition(h, date)]
+    news_by_id = {n.get("id"): n for n in (content.get("news") or [])}
+
+    hot = []
+    for entry in (content.get("hot20") or []):
+        base = news_by_id.get(entry.get("id"))
+        if not base:
+            # 引用失效：news 里找不到原件，宁可不进热榜，也不能造出跳错条的条目
+            continue
+        resolved = dict(entry)
+        for key in ("title", "titleEn", "summary", "region", "category",
+                    "keywords", "time", "url"):
+            resolved[key] = base.get(key, "")
+        if not in_edition(resolved, date):
+            continue
+        hot.append(resolved)
+
     hot.sort(key=lambda n: (n.get("order", 0), n.get("id", "")))
     items = []
     for idx, n in enumerate(hot):

@@ -26,6 +26,7 @@ import edition
 import preview
 
 STUDIO = Path(__file__).resolve().parent
+APP = STUDIO.parent
 CONTENT = STUDIO / "content.json"
 APPLY = STUDIO / "apply_content.py"
 SYNC = STUDIO / "sync_daily.py"

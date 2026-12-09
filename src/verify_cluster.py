@@ -3,7 +3,7 @@
 """混合聚类：bge-m3 召回候选对，qwen2.5 判定是否同一事件，再合并成簇。"""
 import argparse, json, sys, time
 
-from newsradar_core import UnionFind, nums, ollama_embed, ollama_generate
+from newsradar_core import UnionFind, load_env_file, local_llm_model, nums, ollama_embed, ollama_generate
 
 PROMPT = (
     "你是一个只有两个词的分类器。读完两条标题后，只能输出「是」或「否」，不能输出任何其他字。\n"
@@ -31,10 +31,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="daily-digest-zh.json")
     ap.add_argument("--emb", default="bge-m3")
-    ap.add_argument("--llm", default="qwen2.5:7b-instruct")
+    ap.add_argument("--llm", default=None, help="默认取 NEWSRADAR_LOCAL_MODEL")
     ap.add_argument("--recall", type=float, default=0.55)
     ap.add_argument("--out", default="clusters-hybrid")
     a = ap.parse_args()
+    load_env_file()
+    model = a.llm or local_llm_model()
 
     docs = json.load(open(a.data, encoding="utf-8"))
     t0 = time.time()
@@ -63,7 +65,7 @@ def main():
         A = docs[i].get("title_zh") or docs[i]["title"]
         B = docs[j].get("title_zh") or docs[j]["title"]
         try:
-            ok = ask(A, B, a.llm)
+            ok = ask(A, B, model)
         except Exception as e:
             print(f"    判定异常 {e}", file=sys.stderr)
             ok = s >= 0.72  # 模型不可用时退回高阈值

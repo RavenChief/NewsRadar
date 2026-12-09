@@ -58,7 +58,9 @@ console.log(`\n[逻辑测试] 期次 ${EDITION}\n`);
 
 /* ---------- TC-F01 期号 ---------- */
 test('TC-F01', '报头期号等于期次日期', () => {
-  assert.strictEqual(issueNo(NEWS.date), '20261207');
+  const expected = String(EDITION).replace(/\D/g, '').slice(0, 8);
+  assert.strictEqual(issueNo(NEWS.date), expected);
+  assert.strictEqual(issueNo(EDITION), expected);
   assert.strictEqual(issueNo('2026-12-07'), '20261207');
   assert.strictEqual(issueNo(''), '001');
 });

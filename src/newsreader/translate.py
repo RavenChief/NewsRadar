@@ -5,6 +5,8 @@ import argparse, json, os, re, sys, time
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 
+from newsreader.core import load_env_file, local_llm_model
+
 OLLAMA = "http://127.0.0.1:11434/api/generate"
 PROMPT = ("把下面这条新闻标题翻译成简体中文。专有名词保留通用中文译名。"
           "只输出译文本身，不要引号、不要解释、不要重复原文。\n标题：%s")
@@ -95,12 +97,14 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="daily-digest.json")
     ap.add_argument("--out", default="daily-digest-zh.json")
-    ap.add_argument("--model", default="qwen2.5:7b-instruct")
+    ap.add_argument("--model", default=None, help="默认取 NEWSRADAR_LOCAL_MODEL")
     ap.add_argument("--limit", type=int, default=0, help="只翻前 N 条，0 为全部")
     ap.add_argument("--provider", default="auto",
                     choices=["auto", "local", "gtrans", "cloud"],
                     help="auto=本机→Google→云端依次降级")
     a = ap.parse_args(argv)
+    load_env_file()                       # 独立运行时也要读到 .env 的本地模型配置
+    model = a.model or local_llm_model()
 
     docs = json.load(open(a.data, encoding="utf-8"))
     if a.limit:
@@ -111,7 +115,7 @@ def main(argv=None):
     def attempt(prov, text):
         try:
             if prov == "local":
-                return ollama(text, a.model)
+                return ollama(text, model)
             if prov == "gtrans":
                 return gtrans(text)
             return cloud(text)
@@ -128,8 +132,8 @@ def main(argv=None):
             skip += 1
             continue
 
-        # 日文标题 → gtrans 优先（Google 翻日文质量远好于 7B）
-        if is_jp(title):
+        # auto 模式下日文标题仍优先走 Google；显式 --provider local 时严格只用本机模型。
+        if is_jp(title) and a.provider == "auto":
             chain = ["gtrans", "cloud", "local"]
         else:
             chain = (["local", "gtrans", "cloud"]

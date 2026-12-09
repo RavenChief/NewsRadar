@@ -11,6 +11,15 @@ OLLAMA_EMBED_URL = "http://127.0.0.1:11434/api/embeddings"
 
 DEFAULT_PROXY = "http://127.0.0.1:17890"
 
+#: 采集链本地生成模型的唯一真源；与 newsreader.core 保持同一份定义。
+LOCAL_MODEL_ENV = "NEWSRADAR_LOCAL_MODEL"
+DEFAULT_LOCAL_MODEL = "qwen2.5:14b-instruct"
+
+
+def local_llm_model() -> str:
+    """返回采集链本地生成模型名；换模型只改 .env 的 NEWSRADAR_LOCAL_MODEL。"""
+    return os.environ.get(LOCAL_MODEL_ENV, "").strip() or DEFAULT_LOCAL_MODEL
+
 
 def nums(text):
     return set(re.findall(r"\d+(?:\.\d+)?", text))

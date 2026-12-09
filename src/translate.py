@@ -4,10 +4,9 @@
 
 模型选型
 --------
-翻译也走统一接入层（``writing_agent.llm``），**不再默认使用项目原先的
-``qwen2.5:7b-instruct``**：默认通道是 Google 翻译（零积分）→ 用户选中的模型
-（``NEWSRADAR_MODEL``）。本机 Ollama 保留为**显式开启**的零积分通道
-（``--local-model`` / ``NEWSRADAR_LOCAL_MODEL``）。
+翻译也走统一接入层（``writing_agent.llm``），默认通道是 Google 翻译（零积分）
+→ 用户选中的模型（``NEWSRADAR_MODEL``）。本机 Ollama 保留为**显式开启**的
+零积分通道，模型名取 ``NEWSRADAR_LOCAL_MODEL``（--local-model 可覆盖）。
 
 繁简处理
 --------

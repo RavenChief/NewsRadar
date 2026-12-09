@@ -23,8 +23,8 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-SRC = Path("/Users/ericzhang/Raven_projects/temp_20261203_01")
 STUDIO = Path(__file__).resolve().parent
+SRC = STUDIO.parent.parent
 APP = STUDIO.parent
 CORPUS = STUDIO / "corpus.json"
 OUT = STUDIO / "content.json"

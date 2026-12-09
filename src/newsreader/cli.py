@@ -10,7 +10,7 @@
   newsreader daily --date 2026-12-07
 
 运行依赖（均为本机服务，不产生付费调用）：
-  - Ollama  http://127.0.0.1:11434   模型 qwen2.5:7b-instruct / bge-m3
+  - Ollama  http://127.0.0.1:11434   模型 NEWSRADAR_LOCAL_MODEL（默认 qwen2.5:14b-instruct）/ bge-m3
   - GeLink  http://127.0.0.1:17890   抓取代理，可用 GEPROXY 覆盖
 云端翻译兜底仅在显式设置 GROQ_API_KEY / GEMINI_API_KEY 时启用。
 """
@@ -22,7 +22,7 @@ from pathlib import Path
 
 from newsreader import __version__
 from newsreader import cluster, daily, diff, fetch_list, fetch_rss, merge, summarize, translate
-from newsreader.core import load_env_file
+from newsreader.core import load_env_file, local_llm_model
 
 # 写作链：以单一真源方式挂接（agents → 深度评论 → 审校 → 发布 → 分发）。
 from writing_agent import cli as writing_cli
@@ -116,7 +116,7 @@ def _add_fetch_args(parser):
 
 
 def _add_translate_args(parser):
-    parser.add_argument("--model", default="qwen2.5:7b-instruct")
+    parser.add_argument("--model", default=None, help="本地生成模型；默认取 NEWSRADAR_LOCAL_MODEL")
     parser.add_argument("--limit", type=int, default=0, help="只翻前 N 条，0 为全部")
     parser.add_argument(
         "--provider",
@@ -127,7 +127,7 @@ def _add_translate_args(parser):
 
 def _add_cluster_args(parser):
     parser.add_argument("--emb", default="bge-m3")
-    parser.add_argument("--llm", default="qwen2.5:7b-instruct")
+    parser.add_argument("--llm", default=None, help="本地生成模型；默认取 NEWSRADAR_LOCAL_MODEL")
     parser.add_argument("--recall", type=float, default=0.55)
 
 
@@ -167,11 +167,13 @@ def _fetch_args(a):
 
 
 def _translate_args(a):
-    return ["--model", a.model, "--provider", a.provider, "--limit", str(a.limit)]
+    return ["--model", a.model or local_llm_model(),
+            "--provider", a.provider, "--limit", str(a.limit)]
 
 
 def _cluster_args(a):
-    return ["--emb", a.emb, "--llm", a.llm, "--recall", str(a.recall)]
+    return ["--emb", a.emb, "--llm", a.llm or local_llm_model(),
+            "--recall", str(a.recall)]
 
 
 def cmd_fetch(a):

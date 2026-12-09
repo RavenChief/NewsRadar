@@ -12,7 +12,7 @@
 """
 import argparse, json, os, re, subprocess
 
-MODEL = "qwen2.5:7b-instruct"
+from newsreader.core import load_env_file, local_llm_model
 
 
 def _env():
@@ -63,6 +63,8 @@ def audit_summary(sm, title, body):
 
 
 def gen(title_zh, title_en, body, source=""):
+    load_env_file()
+    model = local_llm_model()
     terms = re.findall(r"[\u4e00-\u9fff]{2,4}|[A-Z][a-zA-Z]{2,}|(\d+[-/]\d+|\d+)", title_zh)
     terms = [t for t in terms if len(t) >= 2][:4]
     terms_str = "、".join(terms) if terms else title_zh[:15]
@@ -94,7 +96,7 @@ def gen(title_zh, title_en, body, source=""):
 
     for attempt in range(2):
         r = subprocess.run(
-            ["ollama", "run", MODEL, prompt],
+            ["ollama", "run", model, prompt],
             capture_output=True, text=True, timeout=30, env=_env(),
         )
         out = r.stdout.strip()
@@ -132,6 +134,8 @@ def main(argv=None):
         sm = summary_map.get(url, "")
         title = zh_map.get(url, "") or d["title"]
         body = d.get("body", "") or ""
+        # 少数正文抓到二进制内容（如 PDF），其中的 NUL 会让 ollama 子进程报错中断。
+        body = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", " ", body)
         src = d.get("source", "")
 
         if a.source and a.source not in src:

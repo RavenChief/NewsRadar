@@ -11,6 +11,19 @@ OLLAMA_EMBED_URL = "http://127.0.0.1:11434/api/embeddings"
 
 DEFAULT_PROXY = "http://127.0.0.1:17890"
 
+#: 采集链「本地 Ollama 生成模型」的唯一真源（写作链走 writing_agent/llm.py 的
+#: NEWSRADAR_MODEL，两者是不同通道，不可混用）。
+#:
+#: 用函数而非模块级常量：cli.py 顶层就 import 各 stage，而 .env 是在 cmd_*()
+#: 里才 load 的。若做成模块级常量，import 时会早于 .env 加载而拿到默认值。
+LOCAL_MODEL_ENV = "NEWSRADAR_LOCAL_MODEL"
+DEFAULT_LOCAL_MODEL = "qwen2.5:14b-instruct"
+
+
+def local_llm_model() -> str:
+    """返回采集链本地生成模型名；换模型只需改 .env 的 NEWSRADAR_LOCAL_MODEL。"""
+    return os.environ.get(LOCAL_MODEL_ENV, "").strip() or DEFAULT_LOCAL_MODEL
+
 
 def nums(text):
     return set(re.findall(r"\d+(?:\.\d+)?", text))

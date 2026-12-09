@@ -7,9 +7,7 @@
 """
 import argparse, json, re, sys, time
 
-from newsradar_core import ollama_generate
-
-LLM_MODEL = "qwen2.5:7b-instruct"
+from newsradar_core import load_env_file, local_llm_model, ollama_generate
 
 # R8 地区分组
 # 注：方案 2 —— 「其他华语（新加坡）」临时并入 A 组，只为验证 L4 功能。
@@ -27,9 +25,10 @@ REGION_GROUP = {
 
 # ---------- LLM 调用 ----------
 
-def _llm(prompt, model=LLM_MODEL, timeout=180):
+def _llm(prompt, model=None, timeout=180):
     try:
-        return ollama_generate(prompt, model, timeout=timeout)
+        load_env_file()
+        return ollama_generate(prompt, model or local_llm_model(), timeout=timeout)
     except Exception as e:
         print(f"  [LLM 调用失败] {e}", file=sys.stderr)
         return ""

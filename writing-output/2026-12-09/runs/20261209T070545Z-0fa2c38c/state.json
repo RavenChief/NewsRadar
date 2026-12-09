@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "20261209T070545Z-0fa2c38c",
+  "date": "2026-12-09",
+  "stage": "proposed",
+  "created_at": "2026-12-09T07:05:45.915914Z",
+  "updated_at": "2026-12-09T07:06:54.560259Z",
+  "candidate_count": 20,
+  "requested_count": 20,
+  "shortlist": [],
+  "final_selection": null,
+  "shortfall": 0,
+  "selected_ids": [
+    "d76ae82c1fe2",
+    "ea3ad115e975",
+    "393bda023f9b",
+    "f290cd45d901",
+    "584453c9ced5",
+    "fe6a0802554c",
+    "c5ecf194c276",
+    "5bc3a521213b",
+    "efa9d3bd55fa",
+    "2df001d7d487",
+    "5fb2e0ba0fb2",
+    "66576d890b23",
+    "c4561626c699",
+    "2e5ce21bb9cb",
+    "b8401b37ae9a",
+    "0e89eb2e8533",
+    "4c43653cccd9",
+    "8aafba53638e",
+    "1ff9bba5b5ee",
+    "cc8896796db2"
+  ],
+  "input_sha256": {
+    "clusters-hybrid.json": "e25fda3e5388f4e6dcc7e1956759cd4cd175049323969d785df60bbed39abf84",
+    "daily-digest-zh.json": "de2c6e87ba27fc213ad4e9548ab18eff2fe7148d04fe50f478b20f9db5805abf",
+    "clusters-hybrid-diff.json": "3f912f2afcf2db832a4e1f1689b09540ae35e47ac1540a7bd37462a0f0b5abc7",
+    "summary-zh.json": "d91696c013157af091f785b0bd940a394445aaa4351016debe387f2dcfd3abc9"
+  },
+  "candidates_sha256": "20b4ad385862c0c6ce7706657c943c857bbc1c54185bf910c782b32555dbd70b"
+}
