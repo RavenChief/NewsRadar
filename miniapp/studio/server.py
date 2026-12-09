@@ -255,6 +255,22 @@ class StudioHandler(BaseHTTPRequestHandler):
     def do_POST(self) -> None:  # noqa: N802
         path = self.path.split("?", 1)[0]
         try:
+            if path == "/api/review/publish":
+                # 发布审核通过的草稿（独立 AI 简报产物，不动 content.json 真源）。
+                raw = self._read_body()
+                try:
+                    payload = json.loads(raw.decode("utf-8"))
+                except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                    raise ApiError(400, f"请求体不是合法 UTF-8 JSON：{exc}") from exc
+                day = str(payload.get("date") or "")
+                run_id = str(payload.get("runId") or "")
+                if not day or not run_id:
+                    raise ApiError(400, "缺少 date / runId")
+                result = review_api.publish(day, run_id)
+                if not result.get("ok"):
+                    raise ApiError(422, result.get("reason", "发布失败"))
+                self._json(200, {"ok": True, **result})
+                return
             if path in ("/api/review/patch", "/api/review/decision"):
                 # 审核操作：字段级修改 / 通过驳回。只写草稿层，不碰 content.json。
                 raw = self._read_body()

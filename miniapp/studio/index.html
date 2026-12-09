@@ -669,6 +669,7 @@ td.num { font-family: var(--serif); font-size: 17px; }
         <div class="tools" style="margin-top:12px">
           <button class="btn btn-sm" id="btnRvApprove">通过本类</button>
           <button class="btn btn-sm" id="btnRvReject">驳回本类</button>
+          <button class="btn btn-sm btn-primary" id="btnRvPublish">发布简报（三类全通过）</button>
           <span class="hint" id="rvEditMsg" style="margin-left:8px"></span>
         </div>
       </div>
@@ -1650,6 +1651,7 @@ async function initReview() {
   $('#btnRvLoad').addEventListener('click', loadReviewRuns);
   $('#btnRvApprove').addEventListener('click', () => submitReview('approved'));
   $('#btnRvReject').addEventListener('click', () => submitReview('rejected'));
+  $('#btnRvPublish').addEventListener('click', publishBrief);
   document.querySelectorAll('[data-rv-kind]').forEach(a => {
     a.addEventListener('click', () => {
       document.querySelectorAll('[data-rv-kind]').forEach(x => x.classList.toggle('on', x === a));
@@ -1768,6 +1770,22 @@ async function submitReview(decision) {
     renderReviewReviews();
   } catch (e) {
     $('#rvEditMsg').textContent = '失败：' + e.message;
+  }
+}
+
+async function publishBrief() {
+  if (!rvState.runId) { alert('请先载入草稿'); return; }
+  if (!confirm('确认发布？将生成独立 AI 简报产物（data/ai-brief.js），不修改 content.json 真源。')) return;
+  try {
+    const res = await fetch('/api/review/publish', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ date: rvState.date, runId: rvState.runId })
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || '发布失败');
+    $('#rvEditMsg').textContent = data.skipped ? '已发布（幂等跳过）' : '发布成功';
+  } catch (e) {
+    $('#rvEditMsg').textContent = '发布失败：' + e.message;
   }
 }
 

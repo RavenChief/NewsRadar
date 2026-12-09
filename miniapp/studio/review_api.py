@@ -69,3 +69,11 @@ def review(date: str, run_id: str, kind: str, decision: str, note: str = "") -> 
 def approved(date: str, run_id: str) -> dict[str, Any]:
     """返回已通过草稿（供发布链路），不触发发布。"""
     return drafts.approved_payloads(date, run_id, root=DRAFTS_ROOT)
+
+
+def publish(date: str, run_id: str, *, dry_run: bool = False) -> dict[str, Any]:
+    """发布审核通过的草稿为独立简报产物（不动 content.json 真源）。"""
+    from newsreader import publish_brief
+
+    publish_brief.DRAFTS_ROOT = DRAFTS_ROOT
+    return publish_brief.publish(date, run_id, dry_run=dry_run)
