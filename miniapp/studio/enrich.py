@@ -36,7 +36,26 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "studio" / "corpus.json"
 OLLAMA = "http://127.0.0.1:11434/api/generate"
-MODEL = "qwen2.5:7b-instruct"
+
+
+def _local_model() -> str:
+    """采集链本地模型的唯一真源：仓库根 .env 的 NEWSRADAR_LOCAL_MODEL。
+
+    与 src/newsreader/core.py::local_llm_model 同一约定，换模型只改 .env 一处。
+    这里直接读 .env 文件（而非 os.environ），避免依赖调用方预先 load_env。
+    """
+    env_path = ROOT.parent / ".env"
+    if env_path.is_file():
+        for line in env_path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line.startswith("NEWSRADAR_LOCAL_MODEL="):
+                value = line.split("=", 1)[1].strip().strip("'\"")
+                if value and not value.startswith("#"):
+                    return value
+    return "qwen2.5:14b-instruct"
+
+
+MODEL = _local_model()
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
 KANA = re.compile(r"[\u3040-\u30ff]")
