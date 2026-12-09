@@ -135,6 +135,11 @@ input[type=text]:focus, input[type=search]:focus { border-color: var(--accent); 
 .hot-row.included { border-left-color: var(--accent); }
 .hot-row .check.on { background: var(--accent); border-color: var(--accent); }
 .hot-row .check.on::after { opacity: 1; }
+/* 热榜封面：取自源网页 og:image，无图条目不渲染 */
+.hot-thumb {
+  width: 88px; height: 60px; object-fit: cover; flex-shrink: 0;
+  border-radius: 4px; background: var(--bg); margin-top: 8px;
+}
 /* 原文入口链接：不抢标题视觉，但一眼可见可点 */
 .origin-link {
   display: inline-block;
@@ -727,12 +732,23 @@ function editionDate() {
   return m.editionDate || m.date || '';
 }
 
-/** 当前展示范围内的新闻（本期 / 全部日期） */
+/** 当前展示范围内的新闻（本期 / 全部日期）
+ * 期次按北京时间，条目 time 为 UTC。时差会让相邻 UTC 日的报道实际属于同一期次，
+ * 故本期窗口放宽到 期次日 ±1 天；无发布时间的条目无法判断，仍不纳入本期。
+ */
 function scopeNews() {
   const all = (content && content.news) || [];
   const d = editionDate();
   if (SCOPE_ALL || !d) return all;
-  return all.filter(x => String(x.time || '').slice(0, 10) === d);
+  const lo = new Date(d + 'T00:00:00Z'); lo.setUTCDate(lo.getUTCDate() - 1);
+  const hi = new Date(d + 'T00:00:00Z'); hi.setUTCDate(hi.getUTCDate() + 1);
+  const loS = lo.toISOString().slice(0, 10), hiS = hi.toISOString().slice(0, 10);
+  return all.filter(x => {
+    const t = String(x.time || '');
+    if (!t) return false;
+    const day = t.slice(0, 10);  // UTC 日期
+    return day >= loS && day <= hiS;
+  });
 }
 
 /** 当前范围内出现过的来源数（按条目重算，不用全量 sources 的长度） */
@@ -1001,6 +1017,7 @@ function renderHot() {
         <div class="hot-title">${esc(x.title)}${x.url ? originLink(x.url) : ''}</div>
         <div class="hot-sum">${esc(x.summary || '')}</div>
       </div>
+      ${x.image ? `<img class="hot-thumb" src="${esc(x.image)}" alt="封面" loading="lazy">` : ''}
       <div class="right">
         <div class="ord">序 <input type="number" data-act="hot-order" value="${x.order}" min="0"></div>
       </div>

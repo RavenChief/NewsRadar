@@ -422,7 +422,7 @@ module.exports = {
     },
     {
      "id": "c080",
-     "title": "The AfD Takes Power",
+     "title": "德国另类选择党上台",
      "titleEn": "The AfD Takes Power",
      "summary": "In Saxony-Anhalt, the far-right party has broken Germany’s firewall.",
      "source": "Foreign Policy",
@@ -1105,7 +1105,7 @@ module.exports = {
    },
    {
     "id": "c083",
-    "title": "Bose’s new $99 earbuds let me stay wired – without giving up ANC",
+    "title": "博斯新款99美元耳机让我保持连接——无需牺牲降噪功能",
     "titleEn": "Bose’s new $99 earbuds let me stay wired – without giving up ANC",
     "summary": "Bose’s wired earbuds blend the best parts of a digital and analog experience for $100.",
     "source": "ZDNet",
@@ -1501,7 +1501,7 @@ module.exports = {
    },
    {
     "id": "c083",
-    "title": "Bose’s new $99 earbuds let me stay wired – without giving up ANC",
+    "title": "博斯新款99美元耳机让我保持连接——无需牺牲降噪功能",
     "titleEn": "Bose’s new $99 earbuds let me stay wired – without giving up ANC",
     "summary": "Bose’s wired earbuds blend the best parts of a digital and analog experience for $100.",
     "source": "ZDNet",
