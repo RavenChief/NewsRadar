@@ -28,4 +28,9 @@ EDITION_DATE="$(TZ=Asia/Shanghai date '+%Y-%m-%d')"
 echo "--- AI 梳理（期次 ${EDITION_DATE}）---"
 "$PY" -m newsreader.curate --date "$EDITION_DATE" --engine auto
 
+# 翻译写回检查：只跑 dry-run 报告可补译文的条目，不写 content.json（人工排版真源）。
+# 需要补时人工执行：python3 miniapp/studio/sync_translation.py --apply --sync-derived
+echo "--- 翻译写回检查（dry-run，不写真源）---"
+"$PY" miniapp/studio/sync_translation.py || true
+
 echo "=== 完成 $(date '+%Y-%m-%d %H:%M:%S') ==="

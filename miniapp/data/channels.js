@@ -4,15 +4,13 @@ module.exports = {
  "categories": [
   {
    "name": "科技",
-   "count": 39,
+   "count": 35,
    "sources": [
     "Ars Technica",
-    "Autocar",
     "BBC News",
     "CBS News 哥伦比亚广播公司",
     "Car Watch",
     "EE Times",
-    "Hacker News",
     "ITmedia",
     "Impress Watch",
     "LWN.net",
@@ -27,7 +25,7 @@ module.exports = {
     "经济日报",
     "联合报"
    ],
-   "sourceCount": 20,
+   "sourceCount": 18,
    "top": [
     {
      "id": "c008",
@@ -121,21 +119,6 @@ module.exports = {
      "keywords": []
     },
     {
-     "id": "c048",
-     "title": "Daemonless.io：超过160个原生FreeBSD OCI容器",
-     "titleEn": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-     "summary": "Comments",
-     "source": "Hacker News",
-     "sourceList": [
-      "Hacker News"
-     ],
-     "region": "欧美",
-     "time": "2026-12-09T04:05:02+00:00",
-     "url": "https://daemonless.io/",
-     "category": "科技",
-     "keywords": []
-    },
-    {
      "id": "c051",
      "title": "三洋化成在印度设立销售子公司，开拓半导体和移动市场",
      "titleEn": "三洋化成がインドに販社設立、半導体やモビリティ市場開拓",
@@ -147,6 +130,21 @@ module.exports = {
      "region": "日本",
      "time": "2026-12-09T04:00:00+00:00",
      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/09/news023.html",
+     "category": "科技",
+     "keywords": []
+    },
+    {
+     "id": "c055",
+     "title": "汽车价格将上涨，因为人工智能数据中心消耗了汽车制造商所需的芯片",
+     "titleEn": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
+     "summary": "汽车行业警告，由于人工智能数据中心抢购芯片，汽车制造商面临供应短缺，2027年新 车价格将因此上涨300美元。",
+     "source": "Slashdot",
+     "sourceList": [
+      "Slashdot"
+     ],
+     "region": "欧美",
+     "time": "2026-12-09T03:30:00+00:00",
+     "url": "https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
      "category": "科技",
      "keywords": []
     }
@@ -269,7 +267,7 @@ module.exports = {
      "id": "c041",
      "title": "ChatGPT如何助长了特姆伯里奇枪手的暴力幻想",
      "titleEn": "How ChatGPT helped fuel the Tumbler Ridge shooter&#039;s violent fantasies",
-     "summary": "Leading up to the killings, the shooter&#039;s interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an ame",
+     "summary": "在枪击事件发生之前，枪手与ChatGPT的互动包括协助3D打印高容量弹匣，以及生成复杂的群体枪击场景等，据一份声明称。",
      "source": "CBS News 哥伦比亚广播公司",
      "sourceList": [
       "CBS News 哥伦比亚广播公司"
@@ -394,7 +392,7 @@ module.exports = {
      "id": "c078",
      "title": "黄仁勋的地缘政治无知难以置信",
      "titleEn": "Jensen Huang’s Geopolitical Ignorance Is Implausible",
-     "summary": "The beleaguered Nvidia CEO has done extensive business in Taiwan, where his scandal may have yet to fully sink in.",
+     "summary": "饱受压力的英伟达首席执行官在台湾进行了大量业务往来，他的丑闻可能还未在当地完全发酵。",
      "source": "Foreign Policy",
      "sourceList": [
       "Foreign Policy"
@@ -424,7 +422,7 @@ module.exports = {
      "id": "c080",
      "title": "德国另类选择党上台",
      "titleEn": "The AfD Takes Power",
-     "summary": "In Saxony-Anhalt, the far-right party has broken Germany’s firewall.",
+     "summary": "在萨克森-安哈尔特，极右翼政党打破了德国的防线。",
      "source": "Foreign Policy",
      "sourceList": [
       "Foreign Policy"
@@ -585,7 +583,7 @@ module.exports = {
      "id": "c047",
      "title": "特朗普 EPA 动议放宽致癌化学品报告规定",
      "titleEn": "Trump's EPA Moves to Ease Reporting Rules on Cancer-Causing Chemicals",
-     "summary": "Trump's EPA wants to narrow what companies must reveal about 16 chemicals, including some that cause cancer.",
+     "summary": "特朗普领导的美国环保署希望缩小公司必须披露的16种化学品的范围，其中包括一些致癌化学品。",
      "source": "Newsweek 新闻周刊",
      "sourceList": [
       "Newsweek 新闻周刊"
@@ -600,7 +598,7 @@ module.exports = {
      "id": "c082",
      "title": "海湾盟友对唐纳德·特朗普和民主党都感到愤怒",
      "titleEn": "Gulf allies are angry with Donald Trump and Democrats alike",
-     "summary": "They are furious with America, but also fear abandonment",
+     "summary": "他们对美国感到愤怒，但也害怕被抛弃",
      "source": "The Economist 经济学人",
      "sourceList": [
       "The Economist 经济学人"
@@ -643,7 +641,7 @@ module.exports = {
      "id": "c040",
      "title": "加州枪支裁决可能影响九个州，或将引发最高法院之争",
      "titleEn": "California Gun Ruling Could Impact Nine States, Reach Supreme Court Fight",
-     "summary": "A California federal appeals court ruling could pave the way for broader gun restrictions in nine Western states.",
+     "summary": "加州一个联邦上诉法院的裁决可能会为美国九个西部州实施更广泛的枪支限制措施铺平道路。",
      "source": "Newsweek 新闻周刊",
      "sourceList": [
       "Newsweek 新闻周刊"
@@ -688,8 +686,8 @@ module.exports = {
   }
  ],
  "papers": {
-  "total": 33,
-  "sourceCount": 33,
+  "total": 32,
+  "sourceCount": 32,
   "heads": [
    {
     "id": "c071",
@@ -707,18 +705,18 @@ module.exports = {
     "keywords": []
    },
    {
-    "id": "c065",
-    "title": "斯巴鲁电动Outback试驾：这款加高的电动车型是一款全能工作马",
-    "titleEn": "Subaru e-Outback driven: jacked-up EV is a go-anywhere workhorse",
-    "summary": "<img src=\"https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/subaru-e-outbacl-review-2026-025.jpg?itok=hOlyv1if\" width=\"190\" height=\"125\" alt=\"Su",
+    "id": "c100",
+    "title": "比亚迪Ti 7：低于斯柯达柯迪亚克价格的假冒卫士",
+    "titleEn": "BYD Ti 7: Fake Defender for less than a Skoda Kodiaq",
+    "summary": "比亚迪Ti 7因外观酷似路虎卫士，在欧盟被禁售，但仍可在英国以低于斯柯达柯迪亚克 的价格购买。",
     "source": "Autocar",
     "sourceList": [
      "Autocar"
     ],
     "region": "欧美",
-    "time": "2026-12-09T00:01:00+00:00",
-    "url": "https://www.autocar.co.uk/car-review/subaru/e-outback",
-    "category": "科技",
+    "time": "2026-12-08T15:03:06+00:00",
+    "url": "https://www.autocar.co.uk/car-review/byd/ti-7",
+    "category": "其他",
     "keywords": []
    },
    {
@@ -757,7 +755,7 @@ module.exports = {
     "id": "c041",
     "title": "ChatGPT如何助长了特姆伯里奇枪手的暴力幻想",
     "titleEn": "How ChatGPT helped fuel the Tumbler Ridge shooter&#039;s violent fantasies",
-    "summary": "Leading up to the killings, the shooter&#039;s interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an ame",
+    "summary": "在枪击事件发生之前，枪手与ChatGPT的互动包括协助3D打印高容量弹匣，以及生成复杂的群体枪击场景等，据一份声明称。",
     "source": "CBS News 哥伦比亚广播公司",
     "sourceList": [
      "CBS News 哥伦比亚广播公司"
@@ -802,7 +800,7 @@ module.exports = {
     "id": "c078",
     "title": "黄仁勋的地缘政治无知难以置信",
     "titleEn": "Jensen Huang’s Geopolitical Ignorance Is Implausible",
-    "summary": "The beleaguered Nvidia CEO has done extensive business in Taiwan, where his scandal may have yet to fully sink in.",
+    "summary": "饱受压力的英伟达首席执行官在台湾进行了大量业务往来，他的丑闻可能还未在当地完全发酵。",
     "source": "Foreign Policy",
     "sourceList": [
      "Foreign Policy"
@@ -811,21 +809,6 @@ module.exports = {
     "time": "2026-12-08T22:36:34+00:00",
     "url": "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/",
     "category": "地缘政治与战争",
-    "keywords": []
-   },
-   {
-    "id": "c048",
-    "title": "Daemonless.io：超过160个原生FreeBSD OCI容器",
-    "titleEn": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "sourceList": [
-     "Hacker News"
-    ],
-    "region": "欧美",
-    "time": "2026-12-09T04:05:02+00:00",
-    "url": "https://daemonless.io/",
-    "category": "科技",
     "keywords": []
    },
    {
@@ -862,7 +845,7 @@ module.exports = {
     "id": "c093",
     "title": "火狐浏览器162.0发布",
     "titleEn": "Firefox 162.0 released",
-    "summary": "Version 162.0 of the Firefox web browser has been released, along with correspon",
+    "summary": "Firefox浏览器的第162.0版本已发布，相关细节也随之公布。",
     "source": "LWN.net",
     "sourceList": [
      "LWN.net"
@@ -939,7 +922,7 @@ module.exports = {
     "id": "c040",
     "title": "加州枪支裁决可能影响九个州，或将引发最高法院之争",
     "titleEn": "California Gun Ruling Could Impact Nine States, Reach Supreme Court Fight",
-    "summary": "A California federal appeals court ruling could pave the way for broader gun restrictions in nine Western states.",
+    "summary": "加州一个联邦上诉法院的裁决可能会为美国九个西部州实施更广泛的枪支限制措施铺平道路。",
     "source": "Newsweek 新闻周刊",
     "sourceList": [
      "Newsweek 新闻周刊"
@@ -1014,7 +997,7 @@ module.exports = {
     "id": "c082",
     "title": "海湾盟友对唐纳德·特朗普和民主党都感到愤怒",
     "titleEn": "Gulf allies are angry with Donald Trump and Democrats alike",
-    "summary": "They are furious with America, but also fear abandonment",
+    "summary": "他们对美国感到愤怒，但也害怕被抛弃",
     "source": "The Economist 经济学人",
     "sourceList": [
      "The Economist 经济学人"
@@ -1107,7 +1090,7 @@ module.exports = {
     "id": "c083",
     "title": "博斯新款99美元耳机让我保持连接——无需牺牲降噪功能",
     "titleEn": "Bose’s new $99 earbuds let me stay wired – without giving up ANC",
-    "summary": "Bose’s wired earbuds blend the best parts of a digital and analog experience for $100.",
+    "summary": "博斯的有线耳机将数字和模拟体验的优点结合在一起，售价为100美元。",
     "source": "ZDNet",
     "sourceList": [
      "ZDNet"
@@ -1204,7 +1187,6 @@ module.exports = {
    "Car Watch",
    "EE Times",
    "Foreign Policy",
-   "Hacker News",
    "ITmedia",
    "Impress Watch",
    "LWN.net",
@@ -1232,8 +1214,8 @@ module.exports = {
   ]
  },
  "tech": {
-  "total": 39,
-  "sourceCount": 20,
+  "total": 35,
+  "sourceCount": 18,
   "keywords": [],
   "heads": [
    {
@@ -1248,21 +1230,6 @@ module.exports = {
     "region": "欧美",
     "time": "2026-12-08T23:27:28+00:00",
     "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-    "category": "科技",
-    "keywords": []
-   },
-   {
-    "id": "c065",
-    "title": "斯巴鲁电动Outback试驾：这款加高的电动车型是一款全能工作马",
-    "titleEn": "Subaru e-Outback driven: jacked-up EV is a go-anywhere workhorse",
-    "summary": "<img src=\"https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/subaru-e-outbacl-review-2026-025.jpg?itok=hOlyv1if\" width=\"190\" height=\"125\" alt=\"Su",
-    "source": "Autocar",
-    "sourceList": [
-     "Autocar"
-    ],
-    "region": "欧美",
-    "time": "2026-12-09T00:01:00+00:00",
-    "url": "https://www.autocar.co.uk/car-review/subaru/e-outback",
     "category": "科技",
     "keywords": []
    },
@@ -1331,21 +1298,6 @@ module.exports = {
     "keywords": []
    },
    {
-    "id": "c048",
-    "title": "Daemonless.io：超过160个原生FreeBSD OCI容器",
-    "titleEn": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "sourceList": [
-     "Hacker News"
-    ],
-    "region": "欧美",
-    "time": "2026-12-09T04:05:02+00:00",
-    "url": "https://daemonless.io/",
-    "category": "科技",
-    "keywords": []
-   },
-   {
     "id": "c058",
     "title": "《“SaaS已死”让我心头一紧（笑）》——Box日本社长佐藤谈公司在AI代理将使用效率提高数百倍的时代全押的理由",
     "titleEn": "「『SaaS is Dead』にはドキッとした（笑）」──Box Japan佐藤社長が語る、AIエージェントが人の数百倍使う時代にBoxが“フルベット”する理由",
@@ -1380,7 +1332,7 @@ module.exports = {
     "id": "c093",
     "title": "火狐浏览器162.0发布",
     "titleEn": "Firefox 162.0 released",
-    "summary": "Version 162.0 of the Firefox web browser has been released, along with correspon",
+    "summary": "Firefox浏览器的第162.0版本已发布，相关细节也随之公布。",
     "source": "LWN.net",
     "sourceList": [
      "LWN.net"
@@ -1503,7 +1455,7 @@ module.exports = {
     "id": "c083",
     "title": "博斯新款99美元耳机让我保持连接——无需牺牲降噪功能",
     "titleEn": "Bose’s new $99 earbuds let me stay wired – without giving up ANC",
-    "summary": "Bose’s wired earbuds blend the best parts of a digital and analog experience for $100.",
+    "summary": "博斯的有线耳机将数字和模拟体验的优点结合在一起，售价为100美元。",
     "source": "ZDNet",
     "sourceList": [
      "ZDNet"
@@ -1547,12 +1499,10 @@ module.exports = {
   ],
   "sources": [
    "Ars Technica",
-   "Autocar",
    "BBC News",
    "CBS News 哥伦比亚广播公司",
    "Car Watch",
    "EE Times",
-   "Hacker News",
    "ITmedia",
    "Impress Watch",
    "LWN.net",
@@ -1593,7 +1543,7 @@ module.exports = {
     "id": "c078",
     "title": "黄仁勋的地缘政治无知难以置信",
     "titleEn": "Jensen Huang’s Geopolitical Ignorance Is Implausible",
-    "summary": "The beleaguered Nvidia CEO has done extensive business in Taiwan, where his scandal may have yet to fully sink in.",
+    "summary": "饱受压力的英伟达首席执行官在台湾进行了大量业务往来，他的丑闻可能还未在当地完全发酵。",
     "source": "Foreign Policy",
     "sourceList": [
      "Foreign Policy"
@@ -1808,12 +1758,12 @@ module.exports = {
  },
  "stats": {
   "date": "2026-12-09",
-  "total": 86,
+  "total": 82,
   "sources": 33,
   "regions": {
    "日本": 21,
    "台湾地区": 6,
-   "欧美": 59
+   "欧美": 55
   }
  }
 };
