@@ -22,4 +22,10 @@ echo "log=$LOG_FILE"
 # --no-daily 且不加 --with-summary：保持定时链与人工步骤的边界。
 "$PY" "$ROOT/build/entry.py" pipeline --workdir "$ROOT" --no-daily
 
+# AI 梳理：采集聚类 → 三类草稿写入草稿层（PRD 上线顺序第 1 步，内部运行无出口）。
+# 期次日期按北京时间口径（utc+8），与 daily.py 一致；只写草稿层，不发布不推送。
+EDITION_DATE="$(TZ=Asia/Shanghai date '+%Y-%m-%d')"
+echo "--- AI 梳理（期次 $EDITION_DATE）---"
+"$PY" -m newsreader.curate --date "$EDITION_DATE" --engine auto
+
 echo "=== 完成 $(date '+%Y-%m-%d %H:%M:%S') ==="
