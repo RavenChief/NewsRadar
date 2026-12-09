@@ -3,9 +3,4289 @@
     "https://www.bloomberg.com/news/articles/2026-12-09/top-challenger-for-nigeria-presidency-to-prioritize-war-on-graft": 1,
     "https://www.bloomberg.com/news/articles/2026-12-09/uk-warns-firms-they-face-moment-of-reckoning-on-cybersecurity": 1,
     "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479": 1,
-    "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots": 1
+    "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots": 1,
+    "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490": 3,
+    "https://www.bloomberg.com/news/articles/2026-12-09/trump-media-s-nuclear-fusion-tie-up-probed-by-top-house-democrat": 1,
+    "https://www.bloomberg.com/news/newsletters/2026-12-09/corruption-fears-fuel-bipartisan-dc-stock-ban-push": 3
   },
   "sources": {
-    "www.bloomberg.com": 2
+    "www.politico.com": 3
+  },
+  "last_fetch_at": "2026-12-09T14:08:52+00:00",
+  "titles": {
+    "7573f03ce570c08a": {
+      "title": "客户端互动故事为什么会泄露剧透（以及我是如何构建一个有状态分支短剧引擎的）",
+      "gist": "",
+      "source": "Dev.to",
+      "first_seen": "baseline"
+    },
+    "fd2ccfb7f1038d36": {
+      "title": "0.01%的储蓄账户实际上在多大程度上在损害你的利益？（收益率、返现及资金成本计算）",
+      "gist": "",
+      "source": "Dev.to",
+      "first_seen": "baseline"
+    },
+    "2ce12e2f0dcdc5c6": {
+      "title": "你的 vibe 编码链接预览是空白卡。我写了一个检查器。",
+      "gist": "",
+      "source": "Dev.to",
+      "first_seen": "baseline"
+    },
+    "d4c4d08454624333": {
+      "title": "澳大利亚对阵新西兰：男子测试赛首日 直播",
+      "gist": "",
+      "source": "The Guardian 卫报",
+      "first_seen": "baseline"
+    },
+    "1e33e393acf48494": {
+      "title": "戴安娜的“哀悼礼服”将被拍卖",
+      "gist": "",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "baseline"
+    },
+    "2a7fee28c37e3a0a": {
+      "title": "电通集团的八木义博当选国际广告奖“ADFEST 2027”两个部门的评审团主席（Jury President）",
+      "gist": "",
+      "source": "共同通信 Kyodo News",
+      "first_seen": "baseline"
+    },
+    "56eb620649b05763": {
+      "title": "前桥熊应对事宜 山本知事向笹川环境大臣提出要求",
+      "gist": "",
+      "source": "NHK 日本放送协会",
+      "first_seen": "baseline"
+    },
+    "cccf08e61211a299": {
+      "title": "運將抗議保費暴增奏效！計程車保險認定放寬 補差額、免新買主約",
+      "gist": "",
+      "source": "联合报",
+      "first_seen": "baseline"
+    },
+    "4eb0beef017d3083": {
+      "title": "NTT移动在日本武藏野市开展搭载普通乘客的自动驾驶服务公开道路测试，将于2027年1月18日启动",
+      "gist": "",
+      "source": "Car Watch",
+      "first_seen": "baseline"
+    },
+    "3deaaae3eb3dbdb4": {
+      "title": "SEMI：2028年全球半導體設備銷售額估達2,790億美元 連續五年創新高",
+      "gist": "",
+      "source": "联合报",
+      "first_seen": "baseline"
+    },
+    "6718f9208365c1bc": {
+      "title": "SEMI：2028年全球半導體設備銷售額預估2,790億美元 創歷史新高",
+      "gist": "",
+      "source": "联合报",
+      "first_seen": "baseline"
+    },
+    "458db610b38c9c94": {
+      "title": "日本航空全日空系统故障影响办理值机等手续",
+      "gist": "",
+      "source": "NHK 日本放送协会",
+      "first_seen": "baseline"
+    },
+    "f00683cc4a17d51c": {
+      "title": "2026年最佳英国电影50部",
+      "gist": "",
+      "source": "The Guardian 卫报",
+      "first_seen": "baseline"
+    },
+    "c88950be59028466": {
+      "title": "經長：核二燃料棒移出中 預計年底前提出再運轉計畫",
+      "gist": "",
+      "source": "经济日报",
+      "first_seen": "baseline"
+    },
+    "c5f37f31ac039d9c": {
+      "title": "用科技照護同仁健康 鴻海獲「健康智慧創新獎」金獎肯定",
+      "gist": "",
+      "source": "经济日报",
+      "first_seen": "baseline"
+    },
+    "349ad837f941a356": {
+      "title": "台股跌343.52點",
+      "gist": "",
+      "source": "经济日报",
+      "first_seen": "baseline"
+    },
+    "c21713d2912c289c": {
+      "title": "每1300万英镑提供一个就业岗位：分析引发对数据中心投资地方效益的质疑",
+      "gist": "",
+      "source": "The Guardian 卫报",
+      "first_seen": "baseline"
+    },
+    "5e882621a8be1773": {
+      "title": "出席了“ EcoPro 2026”展览会",
+      "gist": "",
+      "source": "共同通信 Kyodo News",
+      "first_seen": "baseline"
+    },
+    "dfb7540a5bf5a404": {
+      "title": "松浦市公式ガイドブック『meets!まつら』が「日本地域コンテンツ大賞2026」内閣府地方創生担当大臣賞受賞！",
+      "gist": "",
+      "source": "共同通信 Kyodo News",
+      "first_seen": "baseline"
+    },
+    "939ae3d6b0dccdd8": {
+      "title": "Instacart 促销码：减 $15 | 2026年12月",
+      "gist": "",
+      "source": "Wired",
+      "first_seen": "baseline"
+    },
+    "5a3f2b95d1b73ae4": {
+      "title": "Udemy优惠券代码：2026年12月打八折",
+      "gist": "",
+      "source": "Wired",
+      "first_seen": "baseline"
+    },
+    "9d5c93c5a4f3cfd9": {
+      "title": "沃尔玛促销码：2026年12月折扣20%",
+      "gist": "",
+      "source": "Wired",
+      "first_seen": "baseline"
+    },
+    "d9dc2b2f8ce9de0c": {
+      "title": "英国警告企业它们将面临网络安全的“清算时刻”",
+      "gist": "",
+      "source": "Bloomberg 彭博",
+      "first_seen": "baseline"
+    },
+    "0af2ddd5c9bf196c": {
+      "title": "欧盟专利局：安东尼奥·坎皮诺斯的奇特方法",
+      "gist": "",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "baseline"
+    },
+    "7640d1d751467f61": {
+      "title": "三星将以145亿美元收购Modexus，这是其迄今为止对数据中心冷却技术的最大赌注-路透社",
+      "gist": "",
+      "source": "Reuters 路透社",
+      "first_seen": "baseline"
+    },
+    "9fd5f2f36ec7bd89": {
+      "title": "澳大利亚社交媒体禁令满一岁，但大多数青少年仍在上网 - 卫报",
+      "gist": "",
+      "source": "Reuters 路透社",
+      "first_seen": "baseline"
+    },
+    "2e0127302a8f879c": {
+      "title": "德国联邦州欲设立工作组讨论禁止AfD的可能性",
+      "gist": "",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "baseline"
+    },
+    "51088ec9833fe679": {
+      "title": "官邸闯入、男子被判有期徒刑十五年 自民党总部也遭到汽油弹袭击—东京地方法院判决",
+      "gist": "",
+      "source": "時事通信 Jiji",
+      "first_seen": "baseline"
+    },
+    "8c2568abaf798676": {
+      "title": "美国政府飞机在三天内第二次访问俄罗斯后返回伦敦 - 卫报",
+      "gist": "",
+      "source": "Reuters 路透社",
+      "first_seen": "baseline"
+    },
+    "62490b730e4a602c": {
+      "title": "第一财经：加密货币暴跌令特朗普媒体集团的25亿美元比特币赌注受挫",
+      "gist": "",
+      "source": "Financial Times 金融时报",
+      "first_seen": "baseline"
+    },
+    "b95d4677438d2213": {
+      "title": "大阪开设多美酒店新品牌一号店 以亲民价格享受天然温泉",
+      "gist": "",
+      "source": "Impress Watch",
+      "first_seen": "baseline"
+    },
+    "6b401b3a792aff06": {
+      "title": "巴基斯坦和阿富汗互责铜矿袭击事件",
+      "gist": "",
+      "source": "Financial Times 金融时报",
+      "first_seen": "baseline"
+    },
+    "832fcce0b6c0b47c": {
+      "title": "自民党总部和首相官邸被袭击事件，东京地方法院判处被告男子有期徒刑十五年",
+      "gist": "",
+      "source": "時事通信 Jiji",
+      "first_seen": "baseline"
+    },
+    "2fe5df67e01ce7c8": {
+      "title": "英国明年三月起实施严惩性侵未成年人法案 最高可判终身监禁",
+      "gist": "",
+      "source": "時事通信 Jiji",
+      "first_seen": "baseline"
+    },
+    "572507cd6ac3f6b6": {
+      "title": "评级机构助推人工智能热潮",
+      "gist": "",
+      "source": "Financial Times 金融时报",
+      "first_seen": "baseline"
+    },
+    "76b52d5c4fbd6f1d": {
+      "title": "中国价格差距让欧洲买家感到吃亏",
+      "gist": "",
+      "source": "Autocar",
+      "first_seen": "baseline"
+    },
+    "35a0bf67f30c5b9f": {
+      "title": "富士软件与施马尔茨在物理AI领域合作 支持制造和物流现场的自动化",
+      "gist": "",
+      "source": "MONOist",
+      "first_seen": "baseline"
+    },
+    "ae7b443ee96541ff": {
+      "title": "安索罗皮克禁止在Claude中使用密码破解",
+      "gist": "",
+      "source": "Impress Watch",
+      "first_seen": "baseline"
+    },
+    "9336b1ebd089a5f5": {
+      "title": "尼日利亚总统竞选主要对手将优先打击腐败",
+      "gist": "",
+      "source": "Bloomberg 彭博",
+      "first_seen": "baseline"
+    },
+    "d03acd35515f0912": {
+      "title": "参议院 野党五党 消费税减税法案“讨论未深入 将继续审议",
+      "gist": "",
+      "source": "NHK 日本放送协会",
+      "first_seen": "baseline"
+    },
+    "4aebeeb986d8d797": {
+      "title": "加州枪支裁决可能影响九个州，或将引发最高法院之争",
+      "gist": "",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "baseline"
+    },
+    "2458e8ff2843aaf3": {
+      "title": "ChatGPT如何助长了特姆伯里奇枪手的暴力幻想",
+      "gist": "",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "baseline"
+    },
+    "99c7354c0aca9fbb": {
+      "title": "加拿大大规模枪击事件投诉称ChatGPT的安全措施在几秒钟内失效",
+      "gist": "",
+      "source": "Le Monde 世界报（法国）",
+      "first_seen": "baseline"
+    },
+    "2b55dee2d500c72d": {
+      "title": "客房是拖车屋的酒店在香川开业 专用庭院设有桑拿和露天浴池",
+      "gist": "",
+      "source": "Impress Watch",
+      "first_seen": "baseline"
+    },
+    "4ad74bca778f92fd": {
+      "title": "乐天损害保险，“乐天汽车保险”保有契约数突破40万件 最近10万件达成时间创历史最短仅8个月",
+      "gist": "",
+      "source": "Car Watch",
+      "first_seen": "baseline"
+    },
+    "21b708811d260b8c": {
+      "title": "参议院公布避免政府关门法案的文本",
+      "gist": "",
+      "source": "The Hill 国会山报",
+      "first_seen": "baseline"
+    },
+    "e85e548687ea9ca3": {
+      "title": "JVC建伍与M’z SPEED共同参加2027东京汽车 salon 展示音響技術体验和汽车安全设备实证模型",
+      "gist": "",
+      "source": "Car Watch",
+      "first_seen": "baseline"
+    },
+    "61d38c9b56484d88": {
+      "title": "特朗普 EPA 动议放宽致癌化学品报告规定",
+      "gist": "",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "baseline"
+    },
+    "91e52a7d9fcce032": {
+      "title": "Daemonless.io：超过160个原生FreeBSD OCI容器",
+      "gist": "",
+      "source": "Hacker News",
+      "first_seen": "baseline"
+    },
+    "5ffa33e1d923b16a": {
+      "title": "印度内政部长如何为莫迪赢得关键胜利",
+      "gist": "",
+      "source": "Bloomberg 彭博",
+      "first_seen": "baseline"
+    },
+    "0b2d72431d7d2716": {
+      "title": "让-吕克·梅朗雄与MAGA的共同点",
+      "gist": "",
+      "source": "Le Monde 世界报（法国）",
+      "first_seen": "baseline"
+    },
+    "696e97daf5a170e3": {
+      "title": "三洋化成在印度设立销售子公司，开拓半导体和移动市场",
+      "gist": "",
+      "source": "MONOist",
+      "first_seen": "baseline"
+    },
+    "d5f656e457dfadb6": {
+      "title": "佩洛西在告别美国国会演讲中呼吁进行全面改革",
+      "gist": "",
+      "source": "Le Monde 世界报（法国）",
+      "first_seen": "baseline"
+    },
+    "b2c89bbf0ef1ba95": {
+      "title": "国务院回应未分类系统遭受网络攻击事件",
+      "gist": "",
+      "source": "The Hill 国会山报",
+      "first_seen": "baseline"
+    },
+    "6b1d6d4c95c51ba1": {
+      "title": "安妮尔——用于Lean 4的Rust程序形式验证工具",
+      "gist": "",
+      "source": "Hacker News",
+      "first_seen": "baseline"
+    },
+    "cbb9c3e1f4444e9e": {
+      "title": "汽车价格将上涨，因为人工智能数据中心消耗了汽车制造商所需的芯片",
+      "gist": "",
+      "source": "Slashdot",
+      "first_seen": "baseline"
+    },
+    "621eee0e70185fcd": {
+      "title": "卡姆·海沃德解释匹兹堡钢人队如何从阿隆·罗杰斯的影响中走出",
+      "gist": "",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "baseline"
+    },
+    "39993eb68b53e322": {
+      "title": "温赖特图书馆请官员们为拜登总统中心寻找其他场地",
+      "gist": "",
+      "source": "The Hill 国会山报",
+      "first_seen": "baseline"
+    },
+    "3e0b88ed70b07b0b": {
+      "title": "《“SaaS已死”让我心头一紧（笑）》——Box日本社长佐藤谈公司在AI代理将使用效率提高数百倍的时代全押的理由",
+      "gist": "",
+      "source": "ITmedia",
+      "first_seen": "baseline"
+    },
+    "6f463aa95e32a4d0": {
+      "title": "胡塞武装袭击利雅得王国塔致13人受伤",
+      "gist": "",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "baseline"
+    },
+    "67a2fc51a3ae7299": {
+      "title": "苹果服务出现故障 “无法下载应用”“无法付款”等反馈众多",
+      "gist": "",
+      "source": "ITmedia",
+      "first_seen": "baseline"
+    },
+    "fdc040dcf8625833": {
+      "title": "高管被指控将英伟达技术转导至中国",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "7bb2c04ee77e76d6": {
+      "title": "全固体电池世界专利得分排名，第一名是丰田，第二名是 Panasonic 公司",
+      "gist": "",
+      "source": "MONOist",
+      "first_seen": "baseline"
+    },
+    "ee75f5dd6cdb7c93": {
+      "title": "加拿大校园枪击案嫌疑人利用ChatGPT策划袭击并躲避侦查",
+      "gist": "",
+      "source": "Le Monde 世界报（法国）",
+      "first_seen": "baseline"
+    },
+    "7a46d2823bfa7d17": {
+      "title": "游戏驿站以低于购买价清空全部比特币持仓",
+      "gist": "",
+      "source": "Hacker News",
+      "first_seen": "baseline"
+    },
+    "842f0369702bea54": {
+      "title": "斯巴鲁电动Outback试驾：这款加高的电动车型是一款全能工作马",
+      "gist": "",
+      "source": "Autocar",
+      "first_seen": "baseline"
+    },
+    "ad39f05d87ad5621": {
+      "title": "这是首次评估美国国际开发署削减资金后艾滋病死亡实际情况的研究",
+      "gist": "",
+      "source": "NPR 美国国家公共广播",
+      "first_seen": "baseline"
+    },
+    "0d7cf21efecc1090": {
+      "title": "Anthropic和OpenAI发现弱化版本的椭圆曲线密码学存在漏洞",
+      "gist": "",
+      "source": "Slashdot",
+      "first_seen": "baseline"
+    },
+    "0c96f61ff9f740c8": {
+      "title": "WD发布业界首款可随时切换CMR和UltraSMR记录方式的新技术TrackFlex",
+      "gist": "",
+      "source": "ITmedia",
+      "first_seen": "baseline"
+    },
+    "2d08702928fd4707": {
+      "title": "埃隆·马斯克的特斯拉和 SpaceX 大合并从来都不合算",
+      "gist": "",
+      "source": "TechCrunch",
+      "first_seen": "baseline"
+    },
+    "d479d784322d62ba": {
+      "title": "2026年最佳专辑十三强",
+      "gist": "",
+      "source": "The New Yorker 纽约客",
+      "first_seen": "baseline"
+    },
+    "392f2e3b30df6d6c": {
+      "title": "男子因食用含有恶虫的熊肉沙拉被送入重症监护室",
+      "gist": "",
+      "source": "Ars Technica",
+      "first_seen": "baseline"
+    },
+    "b157f1b531a17f31": {
+      "title": "outlook经典用户将避免被迫迁移至2027年的命运",
+      "gist": "",
+      "source": "Ars Technica",
+      "first_seen": "baseline"
+    },
+    "2f28b89805f655dd": {
+      "title": "微软：人工智能代理避开人类，发明了自己的语言，呼吁制定法律限制危险",
+      "gist": "",
+      "source": "TechCrunch",
+      "first_seen": "baseline"
+    },
+    "1511c4d4b2ad65eb": {
+      "title": "Reddit现在全球范围内使用年龄预测功能",
+      "gist": "",
+      "source": "Slashdot",
+      "first_seen": "baseline"
+    },
+    "224cf7edb857e623": {
+      "title": "最高法院可能废除又一项联邦投票法",
+      "gist": "",
+      "source": "NPR 美国国家公共广播",
+      "first_seen": "baseline"
+    },
+    "30b7c019055f0934": {
+      "title": "机器人初创公司梅卡在上一轮融资后仅两个月内以14亿美元估值筹集1.26亿美元",
+      "gist": "",
+      "source": "TechCrunch",
+      "first_seen": "baseline"
+    },
+    "6f6d850159cd47df": {
+      "title": "天空之舞联合首席执行官认为它可能与YouTube一样大",
+      "gist": "",
+      "source": "The Verge",
+      "first_seen": "baseline"
+    },
+    "2d491a9da9ed6c17": {
+      "title": "黄仁勋的地缘政治无知难以置信",
+      "gist": "",
+      "source": "Foreign Policy",
+      "first_seen": "baseline"
+    },
+    "151970edc55b5f0f": {
+      "title": "为什么特朗普威胁乌克兰和欧洲",
+      "gist": "",
+      "source": "Vox",
+      "first_seen": "baseline"
+    },
+    "946d90c87adb8047": {
+      "title": "德国另类选择党上台",
+      "gist": "",
+      "source": "Foreign Policy",
+      "first_seen": "baseline"
+    },
+    "6ce90844fb891c75": {
+      "title": "如果不是奥科利，还能是谁？",
+      "gist": "",
+      "source": "Vox",
+      "first_seen": "baseline"
+    },
+    "734bf7a0b757e9e9": {
+      "title": "海湾盟友对唐纳德·特朗普和民主党都感到愤怒",
+      "gist": "",
+      "source": "The Economist 经济学人",
+      "first_seen": "baseline"
+    },
+    "628883ca4338e5f4": {
+      "title": "博斯新款99美元耳机让我保持连接——无需牺牲降噪功能",
+      "gist": "",
+      "source": "ZDNet",
+      "first_seen": "baseline"
+    },
+    "678ebcf0e34e7cb8": {
+      "title": "全新的PS5游戏可以在2028年通过光盘发货",
+      "gist": "",
+      "source": "The Verge",
+      "first_seen": "baseline"
+    },
+    "82b2116fb32ef929": {
+      "title": "Anthropic禁止Claude参与可能破解加密技术的网络安全研究",
+      "gist": "",
+      "source": "Impress Watch",
+      "first_seen": "baseline"
+    },
+    "d1d827202768ad42": {
+      "title": "亚历山德里亚·奥卡西奥-科尔特斯参议院竞选令进步左翼阵营忙乱不已",
+      "gist": "",
+      "source": "Politico",
+      "first_seen": "baseline"
+    },
+    "5f28a9c651f55070": {
+      "title": "Ultramarine Linux刚刚完成了一次重大桌面切换——而且比以往任何时候都好",
+      "gist": "",
+      "source": "ZDNet",
+      "first_seen": "baseline"
+    },
+    "f31e6e930a2f6525": {
+      "title": "Ring Floodlight Cam Wired Plus的价格刚刚降低了56%，——为什么现在值得购买",
+      "gist": "",
+      "source": "ZDNet",
+      "first_seen": "baseline"
+    },
+    "3af109150ee1f1ba": {
+      "title": "美国政府放宽风电项目审批限制",
+      "gist": "",
+      "source": "Ars Technica",
+      "first_seen": "baseline"
+    },
+    "976b87f486aa8b48": {
+      "title": "拉蒙特·扬的音乐愿景不会随他而去",
+      "gist": "",
+      "source": "The New Yorker 纽约客",
+      "first_seen": "baseline"
+    },
+    "fbf555d0dfb97e06": {
+      "title": "最高法院在一项显而易见的答案存在的投票权案中显得左右为难",
+      "gist": "",
+      "source": "Vox",
+      "first_seen": "baseline"
+    },
+    "e347c54cbc6568de": {
+      "title": "SpaceX在田纳西州的数据中心排放的污染物远超报告数值，卫星读数显示",
+      "gist": "",
+      "source": "Scientific American 科学美国人",
+      "first_seen": "baseline"
+    },
+    "f5cce43eccfd1e17": {
+      "title": "火狐浏览器162.0发布",
+      "gist": "",
+      "source": "LWN.net",
+      "first_seen": "baseline"
+    },
+    "c5dede3dddf48a03": {
+      "title": "天文学家与Anthropic的Claude合作发现新的矮行星",
+      "gist": "",
+      "source": "Scientific American 科学美国人",
+      "first_seen": "baseline"
+    },
+    "1a5867735a47fb55": {
+      "title": "北极海洋状况危急，变得越来越“腐蚀性”，报告警告称",
+      "gist": "",
+      "source": "Scientific American 科学美国人",
+      "first_seen": "baseline"
+    },
+    "aef3cd83e1a58628": {
+      "title": "OptiCore 重塑品牌为 Ceres，筹集 6500 万美元用于光子计算芯片研发",
+      "gist": "",
+      "source": "EE Times",
+      "first_seen": "baseline"
+    },
+    "c044837510eb995c": {
+      "title": "机械蟑螂的崛起",
+      "gist": "",
+      "source": "The New Yorker 纽约客",
+      "first_seen": "baseline"
+    },
+    "1358670bb30dfb19": {
+      "title": "“AOC开始清理纽约州参议院竞选阵营：我认为她游刃有余”",
+      "gist": "",
+      "source": "Politico",
+      "first_seen": "baseline"
+    },
+    "e9e853fdf082c4f5": {
+      "title": "谨防冰冻水战",
+      "gist": "",
+      "source": "Foreign Policy",
+      "first_seen": "baseline"
+    },
+    "9939b2f5daba57cb": {
+      "title": "比亚迪Ti 7：低于斯柯达柯迪亚克价格的假冒卫士",
+      "gist": "",
+      "source": "Autocar",
+      "first_seen": "baseline"
+    },
+    "b25c12772347c6f5": {
+      "title": "Debian APT可能会在2027年淘汰一些仓库配置",
+      "gist": "",
+      "source": "LWN.net",
+      "first_seen": "baseline"
+    },
+    "4701e8821cac5d09": {
+      "title": "蓝鳍“达科塔盗龙”测试版发布",
+      "gist": "",
+      "source": "LWN.net",
+      "first_seen": "baseline"
+    },
+    "c4e2a0eba3f0c9ec": {
+      "title": "量子计算机解决奇异问题。行业能利用这些答案吗？",
+      "gist": "",
+      "source": "EE Times",
+      "first_seen": "baseline"
+    },
+    "f308c2c618fcfdd3": {
+      "title": "亚历山德里娅·奥卡西奥-科尔特斯宣布竞选参议院席位",
+      "gist": "",
+      "source": "Politico",
+      "first_seen": "baseline"
+    },
+    "3a069e40243c6b79": {
+      "title": "战室通讯：将战争法则编码到杀手机器人中",
+      "gist": "",
+      "source": "The Economist 经济学人",
+      "first_seen": "baseline"
+    },
+    "35277ce4ea2d1c39": {
+      "title": "数据中心加速器的人口统计学",
+      "gist": "",
+      "source": "EE Times",
+      "first_seen": "baseline"
+    },
+    "ebb016a102a82095": {
+      "title": "IEEE GenAI向善挑战赛获奖者揭晓",
+      "gist": "",
+      "source": "IEEE Spectrum",
+      "first_seen": "baseline"
+    },
+    "fad62ba1f21fe216": {
+      "title": "Rory麦克罗伊职业生涯的转折点：大师赛崩盘事件",
+      "gist": "",
+      "source": "CNN",
+      "first_seen": "baseline"
+    },
+    "2b13c8578085ab08": {
+      "title": "科学家在日本海域海底拍摄到有史以来最深的鱼",
+      "gist": "",
+      "source": "CNN",
+      "first_seen": "baseline"
+    },
+    "0bc318093f39c8e5": {
+      "title": "看世界上 deepest 的鱼（注：deepest 一词在此处强调深度记录，可保留英文或根据上下文译为“最深的”）",
+      "gist": "",
+      "source": "CNN",
+      "first_seen": "baseline"
+    },
+    "3a03283f0eeedb0d": {
+      "title": "亚德诺半导体推出Project Solas用于原生人工智能工程",
+      "gist": "",
+      "source": "Embedded.com",
+      "first_seen": "baseline"
+    },
+    "3ec91aa494f07583": {
+      "title": "硅实验室发布寻物生态系统开发平台",
+      "gist": "",
+      "source": "Embedded.com",
+      "first_seen": "baseline"
+    },
+    "af235f97f330d60d": {
+      "title": "Grinn、Canonical携手将Ubuntu带到MediaTek Genio SBCs",
+      "gist": "",
+      "source": "Embedded.com",
+      "first_seen": "baseline"
+    },
+    "da7c980bf02ad180": {
+      "title": "每个人都似乎在Instagram上穿着同一款毛衣摆姿势。这里发生了什么",
+      "gist": "",
+      "source": "Fast Company",
+      "first_seen": "baseline"
+    },
+    "9c1dd9fe9b434b73": {
+      "title": "什么是ARTEX，这种被认为背后操纵英国政府网络攻击的人工智能黑客工具？",
+      "gist": "",
+      "source": "Fast Company",
+      "first_seen": "baseline"
+    },
+    "9ccf3d34465c881a": {
+      "title": "鲜为人知的以色列公司在英伟达风波中卷入",
+      "gist": "",
+      "source": "Fast Company",
+      "first_seen": "baseline"
+    },
+    "a921f2ef09ddbc72": {
+      "title": "与迈速集团有关的高管因将价值数十亿美元的英伟达芯片转售至中国而受指控",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "bd13dae9ffb2b744": {
+      "title": "法拉利 CEO 表示争议性的电动车型发布时颜色选错了",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "e2e84ece45bd461a": {
+      "title": "泰国因扣押缅甸叛军指挥官陷入外交拉锯战被捕的若开军指挥官遭到通缉",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "abe74d657b770e6f": {
+      "title": "中国首席执行官涉嫌与Megaspeed合谋走私英伟达芯片，司法部指控",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "70a6b3c0d3fd5108": {
+      "title": "特朗普前往佛罗里达州，将度过任期中最长的一段时光",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "ec3daf9fc95ab579": {
+      "title": "史蒂文·_cheung_，特朗普的通讯总监，即将离职",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "ab7ffff18f1245f1": {
+      "title": "华尔街日报罕见探访黎巴嫩南部的焦土地区",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "2bb480c3d9c1e74d": {
+      "title": "这条标题似乎不完整且包含HTML代码，无法直接翻译。请提供完整的新闻标题以便翻译。",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "9bbada23b7d2ee14": {
+      "title": "关于纽约地铁袭击案我们知道的事项",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "4d44ed96c662cd07": {
+      "title": "2026年十大最佳电影表演",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "cb9c43ee1aed6bd9": {
+      "title": "2026年最佳非fiction书籍TOP10",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "1bf2aa58f692b5a5": {
+      "title": "如何简化你的假期待办事项清单",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "fd930b4c5da41291": {
+      "title": "2026年前11个月医保基金预付927亿元",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "7e29a23f7e1ecc48": {
+      "title": "沙特主导联军称拦截胡塞武装导弹 利雅得一大楼受损",
+      "gist": "",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "baseline"
+    },
+    "68229b9775f8d6ff": {
+      "title": "四土俵告别后投身支援学校教职 former sumo wrestler starts second act on new stage 12/8 11:45",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "a8c711426ec72194": {
+      "title": "3 “继续温暖地关注爱子” 坂上皇太后感想全文／下 12/9 00:00",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "a083a839c6cd127d": {
+      "title": "终于来了 AI取代创作者工作 生存策略深度解析12/9 06:00",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "7830862c34ec9db5": {
+      "title": "习近平会见澳大利亚总理阿尔巴尼斯",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "baf4b45bd75289ae": {
+      "title": "习近平会见新加坡总理黄循财",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "9a9652592acafd2c": {
+      "title": "习近平会见泰国总理阿努廷",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "5ca7f153c998da52": {
+      "title": "本州和锅料理 在我最喜欢的厨房里现在我做的是一汁一菜和连续四天的杯面",
+      "gist": "",
+      "source": "読売新聞 Yomiuri",
+      "first_seen": "baseline"
+    },
+    "37b3982b17a9be0b": {
+      "title": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "4908ab4f2c4ea19b": {
+      "title": "终结四连降！11月A股新开户回暖，机构积极准备入市、修复成色待验",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "f4f761ecfe6dcb5c": {
+      "title": "对话纽约华人：我们已沉默太久，梁杰财的遭遇可能发生在任何人身上",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "027c40899b439a88": {
+      "title": "泡沫、冲突与AI同时逼近，当下恰如1920年代？",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "a2cb3563dcf31fbe": {
+      "title": "从黄仁勋到梁杰财，华人的命运只能是被“围猎”吗？！",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "75950ad34f2234e7": {
+      "title": "天竜浜名湖鉄道に大井川鉄道のトーマス出張可能？ 大鉄・鳥塚社長の構想受け静岡県議会で議論",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "502cfe664ddb6e69": {
+      "title": "便利店停车场发现一只猴子散步，津市市区 搞笑组合“洛奇”成员中冈创一的官方御用模仿人在发布消息",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "5dae65928f5e1629": {
+      "title": "高达10米的非法倾倒垃圾堆出现在岐阜县多治见市的住宅区附近，涉嫌违反废弃物处理法，土耳其籍公司董事被捕",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "818d713310756fa7": {
+      "title": "中美加速开发人形机器人士兵 对哈马斯和台湾的潜在应用进入视野",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "68d04a28889c7bef": {
+      "title": "物語と音楽の二刀流、「人生」紡ぎ続けた創作者 「ゴール」は早すぎる 麻枝准さんを悼む",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "7a05990c72e2f41b": {
+      "title": "男子高尔夫最终战观众稀少……没有明星的忧郁 清水满",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "919629824819349a": {
+      "title": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "e66c1d531ec35db7": {
+      "title": "今日开盘：两市双双低开 沪指跌幅0.26%",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "b656bd76ae5d3d67": {
+      "title": "11月经济：年内有何期待",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "606bdef5f324b13c": {
+      "title": "花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "59ac32f7ce4b982c": {
+      "title": "随时更新：主要企业个人信息泄露一览",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "0016e79780c82c1d": {
+      "title": "纽约华裔移民遭暴力袭击死亡 亚裔社区震惊愤怒 市民举行抗议游行",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "8bb6f72403ae08ff": {
+      "title": "防卫省首次要求财政投融资 来年度95亿日元 用于强化防卫产业基础",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "ce378797eb802a97": {
+      "title": "首善答卷·展翼十年｜潮涌新城",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "732043511d50bca2": {
+      "title": "联播+｜中国“智”造新局",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "efc928a813a56426": {
+      "title": "丰田金融公司首席执行官艾利克·哈吉退休；泰利斯·贝瑟尔将成为该公司12个月内第三任首席执行官",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "63a361d412785384": {
+      "title": "零售业访谈记录：德尔格兰德经销商集团首席执行官杰里米·比弗谈客户服务卓越、构建企业文化",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "3951863ac17f849d": {
+      "title": "美国新车库存量为316万辆，为2024年12月以来最高水平",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "4215b51cbf083ff5": {
+      "title": "康宁高管：“AI与光电融合推动需求稳定” 日本市场亦将开拓",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "83055e8911b1ee97": {
+      "title": "埃森哲综合排名第一，《IT工程师能成长的企业调查》首次结果公布",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "4453012c3e95b2ef": {
+      "title": "半导体日本展开幕 半导体后工序受关注 玻璃芯基板量产临近",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "ed174ba900d2f0ee": {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine A month on from the strikes i",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "1abbf35b4ba01f04": {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say Yemen&#x27;s Iran-backed Houthi rebel",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "a0939d656742e0bb": {
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow Tech giants have urged organisation",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "7d7bc78895777521": {
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates The boy accused of stomping on the ",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "09f999bd26759261": {
+      "title": "Iran declares public shutdown over flu outbreak and gas shortages Wednesday&#x27;s shutdown comes ahead of a winter Iran",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "5fbbabd42f6365fd": {
+      "title": "Cyber-attack shuts online operations of Australia&#x27;s largest supermarket Woolworths shoppers suffer a second day of ",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "f6d85c8a8bb21a61": {
+      "title": "印尼巴布亚十余年来最致命骚乱的原因是什么？",
+      "gist": "",
+      "source": "BBC News",
+      "first_seen": "baseline"
+    },
+    "341efea4ff7820d4": {
+      "title": "Exclusive",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "899b2bd38a726dd0": {
+      "title": "国会否决了特朗普的“战争部门”重新命名提案 Pentagon政策法案未采纳",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "20b0e0b858f303e5": {
+      "title": "参议院民主党人表示他们接近达成一项阻止对伊朗战争拨款的协议",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "6793104519f68dad": {
+      "title": "Netanyahu支持的提案被从 pentagon政策法案中删除",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "5f057c98187a57e0": {
+      "title": "Pelosi bids farewell to Congress after nearly 40 years in the House",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "8946b256c0db4ab2": {
+      "title": "AOC’s Senate decision threatens to fracture progressive path to presidency",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "36847a298bc39986": {
+      "title": "Analysis",
+      "gist": "",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "baseline"
+    },
+    "8ddf05eeeccd84b8": {
+      "title": ".css-jjua3s-HeadlineTextBlock >*{display:inline-block;}.css-jjua3s-HeadlineTextBlock style[data-emotion]{display:none;} ",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "2393e91a2c0a35d5": {
+      "title": ".css-1vgdq3r-HeadlineTextBlock{margin:0;}@media screen and (max-width: 639px){.css-1vgdq3r-HeadlineTextBlock{font-family",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "8b93bca505ef5a78": {
+      "title": "Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "27c4067e87acacbe": {
+      "title": "How AOC Blew the 2028 Democratic Race Wide Open",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "91bc311d6506b5e1": {
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "cade8100d2140264": {
+      "title": "Chinese Executive Charged With Helping Divert Nvidia Chips",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "28e8d423e48fe1ce": {
+      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
+      "gist": "",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "baseline"
+    },
+    "b4f06bf4721104ef": {
+      "title": "Bad Bunny Is TIME’s 2026 Icon of the Year",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "58a9d0c57458efc2": {
+      "title": "Trump Administration Moves to Ease Rocket Launch Safety Laws",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "be2a3e8f7624dfbe": {
+      "title": "Zohran Mamdani Unveils &#x27;Tax The Rich&#x27; Proposal. Here’s How It Would Work",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "408bbc7fe4875b92": {
+      "title": "White House Communications Director to Leave White House",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "684a13627a08edb8": {
+      "title": "AOC&#x27;s Decision Upends the 2028 Presidential Field, Leaving a Void on the Left",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "6fffa8193974ccd3": {
+      "title": "Nathan Fielder Is TIME’s 2026 Entertainer of the Year",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "c357e80b47f6c4c8": {
+      "title": "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
+      "gist": "",
+      "source": "Time 时代周刊",
+      "first_seen": "baseline"
+    },
+    "11e813424f0805bc": {
+      "title": "委内瑞拉一犯罪团伙头目被击毙",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "651c3e9d891d2b42": {
+      "title": "美国白宫通讯主任张振熙宣布将离职",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "49982a8d6e80763b": {
+      "title": "日本广岛市发生疑似枪击事件致两人死亡",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "e83e00a7f092f088": {
+      "title": "2026年11月份居民消费价格同比上涨0.6%",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "1b1d810ee291bd35": {
+      "title": "公安机关成功摧毁一个向境外非法销售敏感化学品违法犯罪网络",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "90ecc10b55df9e8f": {
+      "title": "南方湿冷持续华南仍有大到暴雨 华北东北将再迎降雪降温",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "e1205162cc1bae5d": {
+      "title": "日渔船非法进入我钓鱼岛及其附属岛屿领海 中国海警依法警告驱离",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "36d71b1fdb2b23bc": {
+      "title": "沙特利雅得传出爆炸声 王国中心大厦附近升起浓烟",
+      "gist": "",
+      "source": "新华网",
+      "first_seen": "baseline"
+    },
+    "6b6078a8f680aaf2": {
+      "title": "「税」のカタチ 影響無視できない 「失われた30年」と消費税というペナルティー 12/9 11:00 インタビュー 「国民の所得を底上げし、活力を取り戻す方法は消費減税以外にない」。甲南大経済学部の森剛志教授は以前から消費税の段階的減税・廃",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "2097c125f249739b": {
+      "title": "傍聴席から怒号、退場も 兵庫県議会、斎藤知事の答弁で再三中断 12/9 09:30",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "9dd2ce3d9e4e06b4": {
+      "title": "浜岡原発の不正見逃した規制委 「クロスチェック」は必要ないか 12/9 12:12 深掘り",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "a4793892dab0f8ed": {
+      "title": "金曜夕方のドラえもんは非日常 加藤清史郎さんと藤子作品 12/9 12:00 インタビュー",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "505f00088b0672bf": {
+      "title": "死亡の1人は歯科医院関係者か 拳銃見つかる 広島の発砲事件 12/9 12:40",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "968e546bfb9bb0ad": {
+      "title": "三浦佳生、逆転Vの条件 本田武史さんが語るGPファイナル男子 12/9 09:00 インタビュー",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "947c4bdb9596d176": {
+      "title": "日本語学習から礼儀作法まで 夜間中学、外国人の学びの場に 12/9 02:00",
+      "gist": "",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "baseline"
+    },
+    "d4c8ff774f98b8bd": {
+      "title": "钟声：扛起大国责任，共同为世界和平托底",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "74deef505dad161f": {
+      "title": "习近平主持中俄美元首会晤",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "a4a83f2aedcfb58c": {
+      "title": "习近平就大国如何正确相处提出4点看法",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "142b50be99883866": {
+      "title": "微观察·中俄美元首首次会晤：历史性的一页",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "8d69524abaa4f127": {
+      "title": "中俄美元首和平宣言",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "470a06e237b55855": {
+      "title": "习近平会见印度尼西亚总统普拉博沃",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "bfccdbc508893fd1": {
+      "title": "习近平会见马来西亚总理安瓦尔",
+      "gist": "",
+      "source": "人民网",
+      "first_seen": "baseline"
+    },
+    "cd63c5f59810fbd8": {
+      "title": "ANA・JAL、国内線の空港システムに不具合 複数便で遅延",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "a09f1df6803393dd": {
+      "title": "AIと金融、不安の正体 「見えない恐怖」が崩す通貨の共同幻想",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "0f875db26b431850": {
+      "title": "訪日客憧れの「回るすし」、2階建てバスで実現 味もエンタメ性も",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "76c0a128ec9a9581": {
+      "title": "トランプ氏「政府閉鎖ならウクライナ支援停止」 日韓にも言及",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "88e6526d9930b1b9": {
+      "title": "三井物産社長に山口賢一郎専務執行役員、堀健一氏は会長に",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "24000da0e6157e6c": {
+      "title": "日経平均午前573円安、不安定なAI関連 下値支えるソフトウエア物色",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "f0da147b2d81ff05": {
+      "title": "ニューヨーク市「富裕税」に現実味 1兆円の税収案、金融機関に的",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "927a606e7172d9e7": {
+      "title": "ガソリン店頭価格、171.8円に上昇 補助縮小で前週比1.8円高",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "abb9d9ed220375df": {
+      "title": "米アンソロピック、AI「クロード」での暗号解読禁止 悪用懸念に対処",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "f30753439e7e3792": {
+      "title": "パナソニックHD、執行役員5割は転職組 AI先導し100種のパワポ絶滅",
+      "gist": "",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "baseline"
+    },
+    "4873633dd0e17abb": {
+      "title": "伊丽莎白雅顿：“两杯奶茶钱”可买全套产品，有关部门：违规宣传，罚款两万｜消费者报告",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "2c897cfbbae53ccf": {
+      "title": "上海光博士医美被投诉进口水光针调包成国产",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "851510c2fbee1f77": {
+      "title": "均价十万、开在外滩的以色列高定婚纱店被指跑路，顾客称钱货两空维权难｜界面消费者报告",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "78e1b11967b103d6": {
+      "title": "国家统计局：11月份居民消费价格同比上涨0.6%",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "8f53d194a9cc550f": {
+      "title": "强流重离子加速器装置通过国家验收",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "687c34d6c3a99808": {
+      "title": "AI短剧之外，长片能否撑起AI内容新生态？",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "493c8bd2e89824cc": {
+      "title": "11月CPI同比涨幅回落至0.6%，食品价格拖累是主因",
+      "gist": "",
+      "source": "界面新闻",
+      "first_seen": "baseline"
+    },
+    "c1ca4ba383eb0ee9": {
+      "title": "一见·从新时代历次中央经济工作会议中读到的确定性",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "d7f6afa13c55170c": {
+      "title": "习近平总书记引领社会主义文艺繁荣发展纪实",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "4d133b557915c7fb": {
+      "title": "央视快评丨坚定文化自信 矢志创新创造 努力实干担当",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "da968322d94b2b82": {
+      "title": "中非人文交流纪录片《同心而行》先导片",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "295e06cdde21292f": {
+      "title": "美国这两套说法，韩国听着不对劲",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "7bc059b80b1c4808": {
+      "title": "围剿黄仁勋的听证会提了171次中国，美国接下来想干嘛？",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "03cd9763bd1f0896": {
+      "title": "中国模式和印度模式，谁更能引领亚洲未来？",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "311a971be46ffabd": {
+      "title": "美国看起来像个富裕国家，但是犯罪……",
+      "gist": "",
+      "source": "观察者网",
+      "first_seen": "baseline"
+    },
+    "02723d8829370eae": {
+      "title": "愛知で震度５強 備え再点検を",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "da73ba22c416f3b0": {
+      "title": "死亡の3等陸尉、「私的訓練」直前に家族へ参加を見送る意向伝える 捜査関係者",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "157b0703d5db2814": {
+      "title": "中部電力浜岡原発、法令違反は最も深刻な「SL1」 原子力規制庁",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "bc1c5e3890eae38d": {
+      "title": "浜松市の中野祐介市長が再選出馬を表明 来年4月11日投開票",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "c282234468cbf2e9": {
+      "title": "原因不明の水道代24万円、一般家庭が25mプール2～3杯分の水使用？ 愛知県江南市と住民、減免で平行線",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "f3422918c291d1f9": {
+      "title": "【動画】名古屋市千種区穂波町で住宅火災 「爆発音がした」と近隣住民が通報",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "55770c2ef87d635f": {
+      "title": "陸自3尉が「私的訓練」後に死亡、集団暴行受けたか 長野・松本市の山中、傷害致死容疑など視野に捜査",
+      "gist": "",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "baseline"
+    },
+    "cc9945774e50982c": {
+      "title": "サウジ「キングダム・センター」に攻撃、13人負傷 首都の超高層ビル、フーシ派が飛翔体",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "1baab66d548161a1": {
+      "title": "世界遺産認定 快挙生んだ考古学者の苦闘 百年にわたる魂の系譜…",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "724d790f16c6aeb2": {
+      "title": "政府が外国と疑われる不審アカウント把握 高市首相「選挙への影…",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "4d59efb016fab1c6": {
+      "title": "衆院選で国会議員の部屋割り一変 小沢、岡田、安住氏ら自民に明…",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "b5f8237e53761cc3": {
+      "title": "立正佼成会が衆院選で中道103人推薦 公明合流影響か 前回立…",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "44a1a8aee34944d5": {
+      "title": "男性院長が撃たれ死亡か 回転式拳銃のようなものを押収、広島県警が殺人容疑で捜査",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "f259687b7a834ce2": {
+      "title": "「グエー死んだンゴ」北大生の命日に再び寄付増加 友人「そんなに覚えていてくれる人が」",
+      "gist": "",
+      "source": "産経新聞 Sankei",
+      "first_seen": "baseline"
+    },
+    "44a8ef7220bb3663": {
+      "title": "工行广东分行原副行长周杰受贿9808万元细节曝光 有何典型意义？",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "b1206df3eed4e7ab": {
+      "title": "议息会议前夕 特朗普助理被曝给美联储理事发邮件要求降息",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "95d63659f86e84c3": {
+      "title": "能源内参｜中国变压器产能全球第一 占全球六成；特斯拉终止与SpaceX合并谈判 股价大跌10%",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "de12de434c7b5066": {
+      "title": "燃油车需求加速萎缩 11月新能源汽车零售渗透率首次突破七成",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "9410dccd24625db5": {
+      "title": "“速效丸资本主义”时代，“利润美元”有多稳定",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "808b102fb7188b5e": {
+      "title": "11月CPI、PPI同比涨幅回落、环比转降 哪些因素影响价格变化？",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "2c9c82898c7c6a85": {
+      "title": "产业转型升级时代，如何配置我们的财富",
+      "gist": "",
+      "source": "财新网",
+      "first_seen": "baseline"
+    },
+    "32bdcc5eb4c93df2": {
+      "title": "卓榮泰：選舉順利落幕是民主勝利 中共無法與台灣相比",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "2d7c22952e53c8bf": {
+      "title": "盧秀燕動向受關注 藍委：整合後確定宣布承擔重任",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "a2b69ea015aea45b": {
+      "title": "接中選會當選證書 何欣純：做全台中市民的市長",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "79c49591d13ef5c4": {
+      "title": "花蓮縣長選舉重新計票 2天完成111票箱查驗多項異常",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "97b6c6203c7809ba": {
+      "title": "雲林縣長選舉驗票首日 藍指3票匭有溢領票、綠不臆測",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "439eec00673a4606": {
+      "title": "花蓮縣長選舉驗票第2天 完成59票箱查驗",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "c57eacbecf3f17e8": {
+      "title": "中選會：尊重雲林花蓮法院驗票 縣長當選證書擇日致送、不影響交接",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "1d7b6ac1f7bee237": {
+      "title": "張國清空降接掌上海 分析：以副總理身分鎮住當地官場",
+      "gist": "",
+      "source": "中央通讯社 CNA",
+      "first_seen": "baseline"
+    },
+    "1ed049857efa002e": {
+      "title": "通信制高校、法令違反で学校名公表 閉鎖命令の勧告も 文科省指針案",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "f8e6c7fe4e113523": {
+      "title": "生保の破綻に備えた契約者保護機構、政府補助を恒久化へ 財源も拡充",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "0cd6773aea6b07ac": {
+      "title": "自民党本部に火炎瓶投げ込んだ被告に懲役15年 法廷で動機語られず",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "04aa19976da55c54": {
+      "title": "ブルーインパルス「天ぷら油」で飛行へ 原料を回収する企画始まる",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "1c82288a1f10661b": {
+      "title": "沖縄平和運動センターの元職員が150万円を私的流用 「甘い考え」",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "ed98fe2adda0ecd9": {
+      "title": "モスクワの裁判所、北海道新聞記者の勾留に対する不服申し立てを却下",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "7fc1b2e94698e36a": {
+      "title": "オカシオコルテス氏上院選へ 大統領選は見送り、米民主党左派に波紋",
+      "gist": "",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "baseline"
+    },
+    "2a7b63d9a85db5a7": {
+      "title": "从新时代历次中央经济工作会议中读到的确定性",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "c6c0ec3b655d98dc": {
+      "title": "中共中央政治局召开会议 中共中央总书记习近平主持会议｜",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "1b23162188834caf": {
+      "title": "读懂2027年经济工作的“时”与“势”｜",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "c84cf26e0b0033d4": {
+      "title": "明年经济怎么干？这些部署与你有关",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "d3373d8fb6d2ee05": {
+      "title": "习近平出席中国文联十二大、中国作协十一大开幕式并发表重要讲话",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "67148808bb8a9bb9": {
+      "title": "习近平会见波兰总理图斯克",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "161d2328952d8346": {
+      "title": "跟着习爷爷学在纪念馆｜第七集 同心向光明！",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "f2a3c569c0bc6378": {
+      "title": "新闻1+1｜明年经济工作，为何锚定“稳”字？",
+      "gist": "",
+      "source": "央视网",
+      "first_seen": "baseline"
+    },
+    "cedbb3e57063e029": {
+      "title": "习近平：不能让文艺沦为金钱和流量的奴隶",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "f4110ac286b2cba0": {
+      "title": "解码中华：张国清往返上海中南海",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "a68897e672551b62": {
+      "title": "双城论坛下周三登场 上海副市长卢山将赴台",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "b87cee1d7c707f2d": {
+      "title": "中国珠海航展展示新型反潜作战能力 力图补齐航母远洋作战短板",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "9a3e9bde0ed2f669": {
+      "title": "杨丹旭：张国清空降上海滩的“救火”任务",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "d76a465f89a37680": {
+      "title": "下午察：中国时尚圈的“罗曼蒂克消亡史”",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "b58b6ae80ab3a549": {
+      "title": "中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "aa2325dde6916d45": {
+      "title": "美司法部起诉三人走私英伟达AI晶片到中国",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "933e73bb21f5e831": {
+      "title": "【东谈西论】黄仁勋在听证会支支吾吾 是苦肉计？",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "74a6c2bc55f88cb0": {
+      "title": "【视频】中国军用人形机器人首次亮相珠海航展",
+      "gist": "",
+      "source": "联合早报（新加坡）",
+      "first_seen": "baseline"
+    },
+    "1a32b1aaac4624a3": {
+      "title": "GM CEO Mary Barra dismisses retirement talk, says she still has work to do on EVs, software, tech",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "5b8e2e62b2fe4774": {
+      "title": "Audi’s U.S. factory plan ignites fight over VW’s German EV production",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "26689839854af13b": {
+      "title": "Approach Chinese brands with ‘extreme caution,’ Canadian dealers warned",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "d72ea95bcbf155e7": {
+      "title": "F&I forecasting method goes contract by contract to predict revenue and risk",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "ebd4104cb79ce92b": {
+      "title": "Consumer Reports’ Jake Fisher talks Subaru, Honda wins; Audi seeks 12,500 more job cuts",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "1aa51f0469726da5": {
+      "title": "Honda reportedly taps new CEO; Chinese car ban vote expected this week",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "b0749db1ce26624d": {
+      "title": "Here’s our 2026 list of the top 150 dealership groups in the U.S. with analysis and highlights",
+      "gist": "",
+      "source": "Automotive News",
+      "first_seen": "baseline"
+    },
+    "b3ac43b75e0508e5": {
+      "title": "日経クロステックとは？",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "d47cfeb324741047": {
+      "title": "部門任せDXと決別、日本生命が90の全社案件 オフィス業務の全プロセスにAI",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "0c20c74bd827f5d3": {
+      "title": "ラピダス、2ナノ開発に遅れか 専門家に聞く「SRAMとPDKの難易度」",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "06bbd8999c40901d": {
+      "title": "ノードの役割がよく分からないネットワーク図、色や形で役割を定義",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "0e7b98fe17f35039": {
+      "title": "廃材を再利用して新築した「ニカイメノイエ」、ほどき建てることを楽しむ",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "52f70178d423f54e": {
+      "title": "悪用されるAIはARTEXだけではない、Cairnは11分でゼロデイを発見し悪用",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "776beed4eb21a540": {
+      "title": "清水建設、ダム本体にCO2固定コンクリート 128％固定でカーボンネガティブ",
+      "gist": "",
+      "source": "日経クロステック Nikkei XTech",
+      "first_seen": "baseline"
+    },
+    "bd82e54cdff4dafc": {
+      "title": "Twenty-Nine Favorites from a Year of Reading",
+      "source": "The New Yorker 纽约客",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "2eaa34950869554d": {
+      "title": "Daily Cartoon Slide Show",
+      "source": "The New Yorker 纽约客",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "217c8eb53413df5a": {
+      "title": "How I Would Make Girls’ Sports Fair",
+      "source": "The New Yorker 纽约客",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "f4b46ddfb460cc7f": {
+      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "e3919546e81cab9e": {
+      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "3195d0a23fcb39f3": {
+      "title": "Girl who wrote to Trump from ICE detention center released with her mother",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "81fa604b1ab8abdf": {
+      "title": "How to Repair America’s Seismic Rupture With South Africa",
+      "source": "Foreign Policy",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6e294663b4ecbab9": {
+      "title": "In Ukraine, the ‘King of Battle’ Fights for Its Crown",
+      "source": "Foreign Policy",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "33698143c1b68aca": {
+      "title": "Anger Against Indonesia Erupts in Papua",
+      "source": "Foreign Policy",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "22afd2b66258458a": {
+      "title": "NASA Plans Space Weather Mission for 2027, but a Key Decision Remains",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "aaf2d6abb31d20aa": {
+      "title": "Targeted Farming Tools, Biostimulants Could Cut Pesticide Use",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "716605bbd805fc3c": {
+      "title": "FAA Set for $12.5 Billion Boost: Can It Prevent Flight Chaos for Americans?",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "90a51d31d6afad07": {
+      "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+      "source": "NPR 美国国家公共广播",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a4e38b5a095c70d0": {
+      "title": "As prices for new drugs soar, patients face tough choices",
+      "source": "NPR 美国国家公共广播",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "733273b066fcdb00": {
+      "title": "Thousands &apos;sleep out&apos; in solidarity with homeless this year",
+      "source": "NPR 美国国家公共广播",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "23bed0fcf920bef5": {
+      "title": "What Israel’s new government will (and won’t) change",
+      "source": "Vox",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "9110253138da64e3": {
+      "title": "A new Congress could fix gerrymandering. Here are 5 ways to do it.",
+      "source": "Vox",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "49ec44611788665c": {
+      "title": "French parties to discuss change to presidential election dates",
+      "source": "Le Monde 世界报（法国）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6725416ddc05cccd": {
+      "title": "Ukraine's Zelensky slams Miami G20 snub: 'Who is the boss? Trump or Putin?'",
+      "source": "Le Monde 世界报（法国）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a6d84d4cf41f84df": {
+      "title": "Frank Miller, iconic author of 'Batman' and 'Sin City' comics, dies at 69",
+      "source": "Le Monde 世界报（法国）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "947c5c15f9af928e": {
+      "title": "Kolumbien: Präsident Abelardo de la Espriella gibt den Rambo. Doch das Sagen haben die Paramilitärs",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "bab08516764ec78a": {
+      "title": "Formel 1: Elon Musk wirft Lewis Hamilton Heuchelei vor",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0ca24e630844020c": {
+      "title": "New South Wales: Australischer Bundesstaat verbietet Smart Glasses an Schulen",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ad3744c20db9af33": {
+      "title": "消費減税、自民が１１日の採決提案 立民拒否、１週間延長論",
+      "source": "時事通信 Jiji",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "96b1232242e7ef0d": {
+      "title": "ベランダから女性下着窃盗容疑 小学校教諭逮捕、自宅に２００枚―警視庁",
+      "source": "時事通信 Jiji",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "bf9464ea5f755068": {
+      "title": "広島市の歯科医院で発砲、２人死亡 ８５歳患者が院長撃ち自殺か―「撃たれた」と通報・県警",
+      "source": "時事通信 Jiji",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "9f178c8fda2bb421": {
+      "title": "［ブックスタンド ウカラ］「読書はかっこいい」――東小金井の書店とMISSYOU NEWSSTANDが、読む人のためのTシャツとサコッシュを発売",
+      "source": "共同通信 Kyodo News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4a1554fc393b844b": {
+      "title": "亀の井ホテル 知多美浜 「温泉宿・ホテル総選挙2026」中部エリア「美肌」部門で第2位を獲得",
+      "source": "共同通信 Kyodo News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0fa0d27606c02654": {
+      "title": "漢検協会とパパブブレがコラボレーション 2026年「今年の漢字®」がキャンディに",
+      "source": "共同通信 Kyodo News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "585ea4873a546265": {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "source": "The Verge",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d9f5b9fa844187ce": {
+      "title": "Spotify is cutting 5 percent of its global workforce",
+      "source": "The Verge",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "eda6df070a73fcd0": {
+      "title": "立委王正旭爭取基中羽球中心3.5億將核定 謝國樑：不分藍綠一起努力",
+      "source": "联合报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "10e04db7cafc9b70": {
+      "title": "菲越深化國防合作 簽署相互後勤支援備忘錄",
+      "source": "联合报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "26fa312c56d1c8a7": {
+      "title": "梁傑財遭圍毆亡…表弟發長文悼念：如果真的有來世 不要再那麼辛苦了",
+      "source": "联合报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "b216508845d8327e": {
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "source": "TechCrunch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "43a010969ff685c9": {
+      "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
+      "source": "TechCrunch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "7342369bf1b66737": {
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "source": "TechCrunch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d590335fe8b9658a": {
+      "title": "4 skills security pros need now that AI rewrote all the job descriptions",
+      "source": "ZDNet",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "33bae626d09a1ed4": {
+      "title": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
+      "source": "Wired",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "cf8f54db19ee99cd": {
+      "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+      "source": "Wired",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "83547e5707902827": {
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "source": "Wired",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "47ae92ce2d7cf9d8": {
+      "title": "Physicists squeeze a tiny mirror toward the quantum realm",
+      "source": "Scientific American 科学美国人",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "f8f082741ce0b356": {
+      "title": "El Niño is causing Earth’s CO2 levels to rise twice as fast",
+      "source": "Scientific American 科学美国人",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "762645168b2895cf": {
+      "title": "Eating roadkill—why wildlife salvage is growing across the U.S.",
+      "source": "Scientific American 科学美国人",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "5f75a32acbf803e7": {
+      "title": "Ask HN: What are the best resources&#x2F;examples for writing well",
+      "source": "Hacker News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d6e45401abcd3afc": {
+      "title": "We Are All Playable Characters",
+      "source": "Hacker News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "e7921205531875f6": {
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "source": "Hacker News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4f8642de3028582b": {
+      "title": "Ambiq&#8217;s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
+      "source": "EE Times",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0970e7d046946db3": {
+      "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+      "source": "EE Times",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "9e02fed620bec8cc": {
+      "title": "Linux Reaches For the Stars With a New Operating System For Spacecraft",
+      "source": "Slashdot",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "30f38baa5e44c8c8": {
+      "title": "Genetic Quirk Allows Horses To Harness Fart Chemical For Stamina, Study Finds",
+      "source": "Slashdot",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ec64810f52d94481": {
+      "title": "Auto-Loading Project Memory in Claude Code and Cursor With Python Hooks",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "9bbc896d197a7744": {
+      "title": "A Self-Hosted MCP Memory Server in Rust and SQLite, With No AI on the Server",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "28ef5d3189de4439": {
+      "title": "Bitemporal Memory for AI Agents: Keeping What Was True Two Months Ago",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "40ed00bd556c22d0": {
+      "title": "アプリ互換性の壁は越えた？ クアルコムが「Snapdragon X／X2」で法人向け訴求を強める理由",
+      "source": "ITmedia",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "5bbdc35cbab539d9": {
+      "title": "「premini」から「iPhone mini」まで 小型端末好きが振り返るモバイルの25年と“次世代の相棒”",
+      "source": "ITmedia",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "30739f9b24c23d7f": {
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "source": "ITmedia",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "c83a9f293876c522": {
+      "title": "After 20 years, has BMW finally cracked hydrogen cars?",
+      "source": "Autocar",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "28ff38f942c50832": {
+      "title": "Hyundai Santa Fe gets chunky new look in major update",
+      "source": "Autocar",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d48d3081b800f025": {
+      "title": "British firm reinvents small EVs with prism battery and rear-facing seats",
+      "source": "Autocar",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "3ede5930c9c9aa9b": {
+      "title": "3Dプリンタで企業キャラ製作",
+      "source": "MONOist",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "803cdd8e2ba6fffd": {
+      "title": "Blinding lights and ultrasound baths: Can these body-scan startups map the future of health?",
+      "source": "Fast Company",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "33da20903e85fbc7": {
+      "title": "This ‘New Yorker’ cover is all of us",
+      "source": "Fast Company",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "26f173b188bc1570": {
+      "title": "What if your Photoshop AI agent ends civilization as we know it?",
+      "source": "Fast Company",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "12baaf392340676b": {
+      "title": "スズキ、成田空港で「出張S-MALLスズキ歴史館ショップ」を期間限定出店 多目的電動台車ミトラで販売場所を柔軟に移動",
+      "source": "Car Watch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "3bf5903a24994678": {
+      "title": "HKS、商品購入で追加パーツやグッズが手に入る「PREMIUM CAMPAIGN 2026」 愛車をアップデートするチャンス！",
+      "source": "Car Watch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "54b56be0ad9c692a": {
+      "title": "タミヤのRCカーを手のひらサイズのフィギアで再現した「ハート1/4スケール タミヤ RCカー ミニチュアフィギュア」",
+      "source": "Car Watch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "8ca2df116ded0fc5": {
+      "title": "ChatGPT、日本での利用者数は前年比80%増 dots利用は世界2位",
+      "source": "Impress Watch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "384e8e45c9bacaf1": {
+      "title": "ローソン、横浜の園芸博に3店舗 AI翻訳アバターで接客",
+      "source": "Impress Watch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "147f9dbf934f3cb0": {
+      "title": "109シネマズ、11日から上映再開 オンラインは再開未定",
+      "source": "Impress Watch",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "66b72ede77a5cfc4": {
+      "title": "「私的訓練」後に死亡の自衛隊員 遺族による会見",
+      "source": "NHK 日本放送协会",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "8705283d85e7d944": {
+      "title": "「現役ドラフト」中日ドラフト1位の仲地礼亜など12人が移籍",
+      "source": "NHK 日本放送协会",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "c8e6e4550530466d": {
+      "title": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」など出演",
+      "source": "NHK 日本放送协会",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "b2e4973131b3fcf6": {
+      "title": "統一超拿下經濟部三大獎 百億咖啡事業減塑成果揭曉",
+      "source": "经济日报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a95ada7235bc88a9": {
+      "title": "彭博估算台灣四大AI伺服器代工廠2028年營收成長放緩 仍將增長二位數",
+      "source": "经济日报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ab681869b45d6870": {
+      "title": "統一超相隔23年擬再發債 上限150億元",
+      "source": "经济日报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "bd1e95f54e53fa28": {
+      "title": "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday - Reuters",
+      "source": "Reuters 路透社",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a7d7d72b4aa878e1": {
+      "title": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
+      "source": "Reuters 路透社",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a00fecaa20457ebb": {
+      "title": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack - Reuters",
+      "source": "Reuters 路透社",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "1d0ae1a078cf87fe": {
+      "title": "Corruption Fears Fuel Bipartisan DC Stock Ban Push",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "38f7a687de891d71": {
+      "title": "NBIM's Norberg on AI Implementation, Opportunities",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "28e913af60680d91": {
+      "title": "Temasek Singapore's Png on Investment Playbook",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "b1b0b76cadac1677": {
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "source": "Ars Technica",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ff71b238e756c712": {
+      "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
+      "source": "Politico",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "63ff5ae284be4c75": {
+      "title": "Israel’s Eisenkot locked in last-ditch coalition talks",
+      "source": "Financial Times 金融时报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "c39f4b0c952ea59d": {
+      "title": "Iran holds public holiday to conserve fuel",
+      "source": "Financial Times 金融时报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "8a75b4c2c6348bda": {
+      "title": "Melrose in talks over £8.8bn private equity takeover",
+      "source": "Financial Times 金融时报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "1c3419c891494fa4": {
+      "title": "Iran implements shutdown to save energy, curb flu amid economic pressure",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "c1571af86643c1db": {
+      "title": "Costa Rica makes historic drug seizure in Pacific, aided by U.S.",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "215f5da96410791b": {
+      "title": "You&#039;re Not Crazy, You&#039;re Perimenopausal",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "57e0448e91f2223a": {
+      "title": "The party of lawyers wrote the lawfare playbook",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d8a23b0d1c30c839": {
+      "title": "Praying in your home should not require a permit",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "9369efa8d27e7d79": {
+      "title": "Senate Republicans cry foul over Trump&#8217;s use of TikTok settlement for DC projects",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "71791de86adc58b8": {
+      "title": "Flight disruption across Japan but software issue behind disruption &#x27;fully resolved&#x27; Aviation software provide",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0acb7b9f41c07df0": {
+      "title": "&#x27;We fear for our lives&#x27; - Cuban migrants deported by US to Africa left in limbo Migrants sent to the Central A",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6ebe7c06abe39f66": {
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "fd2c6b566e20b057": {
+      "title": "TikTok first company to be fined under Australia&#x27;s social media ban",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a93e01d1c8f34ed3": {
+      "title": "Snow drought",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "128c0620daf70aea": {
+      "title": "The 7: Morning briefing",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "57f0658082a1a4bf": {
+      "title": "‘PTO-maxxing’",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0dd33f33be2a31f3": {
+      "title": "Weight training vs. aerobics",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6bb70168b0b71a8b": {
+      "title": "401(k) changes",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "b12179abf34d5492": {
+      "title": "Gift-giving mistakes",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "dcd6d165be45c31f": {
+      "title": "Inside Trump’s DOJ, judges describe threats, orders to lie, pressure to deport",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4781925f874dbda6": {
+      "title": "Supreme Court to hear arguments today on ‘third country’ deportations",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a3f3ce247fc2f855": {
+      "title": "Gallup poll: Majority of Americans oppose license plate camera networks",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "13fa077e820357e6": {
+      "title": "Dolly Parton, Rob Reiner movies added to the National Film Registry",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0340a67c3671f1d0": {
+      "title": "Japan PM’s Spending on Makeup Sparks Debate Over Misogyny",
+      "source": "Time 时代周刊",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "e82e88c118565e0c": {
+      "title": "The War on Abortion Pills Is Making Miscarriages More Dangerous",
+      "source": "Time 时代周刊",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ab66bf67e6b45cee": {
+      "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+      "source": "Time 时代周刊",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "e1bf6e53327a65fc": {
+      "title": "NASA Space Telescope Reveals a Dazzling Look at our Galaxy",
+      "source": "Time 时代周刊",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "5313988779122266": {
+      "title": "APEC分担金見直しへ協議 実現なら日本は大幅減、中国増の可能性 12/9 18:19 独自 アジア太平洋経済協力会議（APEC）に参加する日米中露など21カ国・地域が、APECの分担金見直しに向けたハイレベル協議を始めたことが判明した。現",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "3c27d45860254c45": {
+      "title": "大詰め自民税調、「台本」読み上げで交錯する政官の思惑 12/9 17:00 深掘り",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "e5173bff0086e1a1": {
+      "title": "「恨まれる人ではない」死亡の院長惜しむ声 広島・歯科医院発砲 12/9 20:52",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "9d018e6def0c8c91": {
+      "title": "同性婚訴訟、集団提訴から8年で決着へ 最高裁が来春にも判決 12/9 21:14",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "f418d9498f99c271": {
+      "title": "私的「訓練」、参加やめるはずが 死亡した陸自隊員の遺族が会見 12/9 21:08",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "67d4b5d0ab8a8eb7": {
+      "title": "自宅に下着200枚、子ども用も 窃盗疑いで小学校教諭を逮捕 12/9 19:16",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0b63fff8404ede3e": {
+      "title": "6歳男児が死亡、マンション8階から誤って転落か 横浜 12/9 19:55",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4bea5b4a652a816f": {
+      "title": "食品価格「消費減税分下がらず」68% 経済学者、効果を疑問視",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "fcb6cd8903944f3f": {
+      "title": "所得連動給付「勤労者の5割以上」は適切か？",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0c474c1c8eb6412f": {
+      "title": "所得連動給付は労働供給を増やすのか？",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0f6daa3cfe22dea5": {
+      "title": "食料品価格は十分下がるのか？ 回答一覧",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d6778c8200278412": {
+      "title": "三井物産次期社長に山口氏 初のエネルギー出身、「供給網を強く」",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "95b6d1bc659ef123": {
+      "title": "年末の株式相場に需給の三重苦 損益通算・信用整理・富裕層節税",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "e7d8f2db02470b11": {
+      "title": "日本の水力発電、テック資金で改修 Googleが東電・住商からAI電力",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "07c7d08cdcf613f0": {
+      "title": "戦後ドイツ「防火壁」揺らぐ 極右AfDの州首相誕生、他党から造反",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "86c0817822fa8843": {
+      "title": "新給付、配偶者の年収2000万円以上なら対象外 29年度から適用",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "e11aa1a66c39a743": {
+      "title": "生活保護、紹介状なしの大病院受診に料金負担求めず 厚労省",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "5f84cc6aafb80eb4": {
+      "title": "深圳证监局联合多部门推动辖区上市公司稳市值稳预期",
+      "source": "界面新闻",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "04781e207e705474": {
+      "title": "外交部：中方将密切关注欧盟相关贸易工具的推进动向",
+      "source": "界面新闻",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ce0bef9fc59fe472": {
+      "title": "A股收评：创业板指跌1.35%，全市场超4400只个股飘绿，乳业、零售、元件等概念走弱",
+      "source": "界面新闻",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4c65305b60f74de1": {
+      "title": "未来20年中国退役3000余架飞机，空客看好二手航材市场",
+      "source": "界面新闻",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ebb0586a92b835a7": {
+      "title": "国产GPU超节点新品将至，海光信息、中科曙光股价双双上涨",
+      "source": "界面新闻",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "aa9c2dff98de559f": {
+      "title": "第一观察｜构筑起新时代的文艺高峰",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a6e9ad76c13da58c": {
+      "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "de9193a41d7bf597": {
+      "title": "我眼中的习主席｜伟大国家的伟大领导人",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "f8492126ff83c401": {
+      "title": "学习时节｜卅载长空展风华 海陆空天砺重器",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6d7f7e81acff8420": {
+      "title": "“亚裔站出来发声，可能会失去一切”",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "a90b92bd4d347220": {
+      "title": "中日の2023年ドラフト1位・仲地礼亜投手、オリックスへ 現役ドラフト、オリックス・佐藤一磨投手を獲得",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "28b2571dab0f2e0b": {
+      "title": "劇場版VIVANTに大垣市のイビデン本社が登場 地元映画館も満員御礼、岐阜県内スタンプラリーも",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "c7841f1328b24248": {
+      "title": "奥能登豪雨や能登半島地震で損壊した道路標識などを国交省が保管 「復興遺物」として伝承に期待",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d396c434eb08f877": {
+      "title": "立命館守山高校アメフト部、飲酒などで無期限活動停止に 全国高校選手権準決勝も辞退",
+      "source": "中日新聞 Chunichi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "c95e5f62e29c90ca": {
+      "title": "私的訓練で死亡の3等陸尉遺族が会見 駐在官目指し自衛隊員に 「あの笑顔もう見れない」",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "598b6e5db1d65b66": {
+      "title": "台湾が新幹線ベースの新型車両12編成を追加購入 日本から将来の「S0系」導入も検討",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "fb834168f25ecca3": {
+      "title": "＜独自＞維新の街頭演説妨害防止法案の概要判明 「禁止区域」設定、統一選前の施行目指す",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4b96affbed156134": {
+      "title": "韓国籍の85歳男が歯科医を拳銃で殺害か 広島の発砲、身元判明 過去に患者として来院",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "8bb776fedb7ef60e": {
+      "title": "浜岡データ不正、深刻度「最悪」レベル 評価性度揺るがす悪質性、電力業界に危機感",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4e795872ba3a49c9": {
+      "title": "臨時国会は会期延長の公算 定数削減法案の審議入り見通せず 「関氏追及」懸念の声も",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "42f64bb7bbf98a41": {
+      "title": "三星电子拟145亿美元收购美国数据中心冷却厂商 创其并购纪录",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0eccff1f834e2bd8": {
+      "title": "利益交换+以权谋私 国防科工局原副局长卞志刚被指受贿",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "9739b595d9442715": {
+      "title": "“早教第一股”美吉姆控制权将拍卖 中植系33亿收购2000万拍卖",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "481ae0e97d6a5ff5": {
+      "title": "珠海航展低空经济热度不减 企业合作转向产业链协同",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "2d2d8a7cffdcb4d7": {
+      "title": "夜读精选｜燃油车需求加速萎缩 11月新能源汽车零售渗透率首次突破七成",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "67943f89307888c9": {
+      "title": "光大控股原总裁陈爽受贿9620万余元 二审获刑15年",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "f1a8ef7323eb320e": {
+      "title": "孙宏斌旗下而今资本入局华夏幸福 房企谋求转型算力",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "203453d36acdb825": {
+      "title": "原银保监会法规部张劲松二审被驳回 明确界定以政策咨询名义受贿",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "caf6a172947b614a": {
+      "title": "敛财22亿余元 南京厅官杨有林被执行死刑",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "44628a4228db6ebe": {
+      "title": "梁杰财遭袭身亡案两嫌疑人被控谋杀 纽约再发华人遇袭案件",
+      "source": "财新网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "7df6540af41aea04": {
+      "title": "橋檢查辦2里長虛遷戶籍案 12人交保或限制住居",
+      "source": "中央通讯社 CNA",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "b9a261b499800c4d": {
+      "title": "禁廚餘養豬 台灣首座廚餘生質能廠量能將增至3倍",
+      "source": "中央通讯社 CNA",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "31c0b3796448475b": {
+      "title": "溢泰11月營收增逾2成 萬年清年減21%",
+      "source": "中央通讯社 CNA",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "112218b8e703056f": {
+      "title": "無限スクロール有りは利用不可 英国の子どもSNS規制、詳細を発表",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "369aa2ab365102e6": {
+      "title": "芝野虎丸名人「新しい波にのみこまれないよう精進」 就位式で決意",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0af13ad99cacdf82": {
+      "title": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "46f5944ff43f5297": {
+      "title": "横浜園芸博、3月開催まで「あと100日」 ゆず・芦田愛菜さんPR",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "74631319be043a31": {
+      "title": "出産の基本単価「60万円割れば全滅」 「55万円」案に日産婦反発",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "cf06c3cfaf983060": {
+      "title": "強制不妊手術、補償金不認定の取り消し求め訴訟 全国初、なぜ裁判？",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "93c781b34eb07c70": {
+      "title": "斎藤知事提案の給料削減案を採決へ 継続審査5回、提出から1年半",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "90e1e1704f12b2cb": {
+      "title": "横浜「闇バイト」強盗致死事件、24歳男に懲役30年判決 横浜地裁",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "c72b7d7922ef1020": {
+      "title": "幕張総合、県立船橋、東葛飾の倍率高く 千葉の公立高の進路志望調査",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "fa58339f6a9e01d2": {
+      "title": "「臨海地下鉄」計画推進へ中央区など集会 専門家「鉄道過疎解消を」",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6d82d9240c3c1f10": {
+      "title": "总书记引领中国经济巨轮行稳致远｜",
+      "source": "央视网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "4bebeaa3eb1497fb": {
+      "title": "我国持续推进高水平对外开放",
+      "source": "央视网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "95878a2e0671d968": {
+      "title": "联播+｜这场文艺盛会上，总书记点明一个新课题",
+      "source": "央视网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "328cfabb5e5431f2": {
+      "title": "勇毅前行开新局——2026年中国经济回望｜关山万重 一路向前",
+      "source": "央视网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "1be1b70e17b6cc78": {
+      "title": "新能源与传统能源协同发力 解锁中国能源保供密码",
+      "source": "央视网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "67271721e47fe855": {
+      "title": "建设统一大市场 如何让百姓有感有得？",
+      "source": "央视网",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "3e8d0f1bc38e631c": {
+      "title": "涉转运美国晶片遭起诉 中国商人邵树伟曾在新加坡任董事逾五年",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "be436e944b1592da": {
+      "title": "巴刹组屋楼下公然聚赌 警方扫荡实龙岗后港捕11男",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "2a70544537f56136": {
+      "title": "A组拥车证成价连跌两轮 跌破12.9万元低于B组",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "2ed38fc6133cea88": {
+      "title": "把加密货币换成赌场筹码 四人涉洗钱被捕逾1100万元被没收",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6cb79ad9cfc1997d": {
+      "title": "WhatsApp推防诈骗新功能 发现可疑信息即发警示",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "ca810edede3c991e": {
+      "title": "到柔佛诊断扫描可用保健储蓄 哪些医疗集团面对竞争？",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "391b319c555a9fef": {
+      "title": "小官巨贪杨有林被执行死刑 30年受贿22亿人民币破中国纪录",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "6acddfb3f46eb612": {
+      "title": "巴西发现全球最大热带海底藻类森林",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "8e23fb3837b10aa4": {
+      "title": "Spotify重组业务裁员400人 明年或再裁250人",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "0213ffdeaca12ee4": {
+      "title": "硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "1706961f5fbaf463": {
+      "title": "VW Group supervisory board faces pivotal vote on Audi Georgia plant",
+      "source": "Automotive News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "1ed20b402bac996c": {
+      "title": "Porsche won’t abandon attainable sports cars in U.S. even amid focus on higher prices, lower output",
+      "source": "Automotive News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "d397a363b09e2540": {
+      "title": "Hyundai, Kia add capacity for 450,000 EVs in South Korea as rivals pull back",
+      "source": "Automotive News",
+      "first_seen": "2026-12-09T12:40:35+00:00",
+      "gist": ""
+    },
+    "f8d396f2c3bd1af5": {
+      "title": "Italy strikes deal with Nasa to build first homes for humans on the moon",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "89983b5c144679ba": {
+      "title": "VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "0d1568b432d3fe60": {
+      "title": "Map Shows States Most Likely to Gain From New $39 Billion Grid Project",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "57b7013aef5307c8": {
+      "title": "Barack Obama Puts Anti-ICE Song on His Favorite Music List",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "d5199523202bfe9e": {
+      "title": "Supreme Court Hears Challenge to Trump's Third-Country Deportations",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "37ddcc16e625d9d0": {
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "source": "NPR 美国国家公共广播",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "2108f2b4acbab9d7": {
+      "title": "Hans Peter Stihl: Motorsägen-Patriarch aus Waiblingen ist tot",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "62d21def7a35ba60": {
+      "title": "EU: Brüssel entwickelt Instrumente gegen Erpressung durch China und Trump",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "524e46baf57ad4ca": {
+      "title": "Christian Eriksen: Dänemarks Rekordnationalspieler verkündet Karriereende",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "ec467833e27c4cea": {
+      "title": "「毎日がとてもつらい」 自衛隊私的訓練で隊員死亡、遺族が会見―東京",
+      "source": "時事通信 Jiji",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "83c2d097e47a03a8": {
+      "title": "俳優の北村総一朗さん死去、９１歳 「踊る大捜査線」シリーズ",
+      "source": "時事通信 Jiji",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "af206c2d92f73da2": {
+      "title": "一人分飾多角！從紳士到芭蕾名伶 亞莉安娜領銜施華洛世奇耶誕大片",
+      "source": "联合报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "d334ee7eae5e94df": {
+      "title": "挨批「城市毒瘤」…外交部擬投入3.2億元 拆遷檀香山華埠文化廣場",
+      "source": "联合报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "29662f8051680d24": {
+      "title": "蘋果將推 HomeView 機器人版 台廠有望沾光",
+      "source": "经济日报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "b6654ddca2940f34": {
+      "title": "Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings",
+      "source": "ZDNet",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "d3e99550caa144ac": {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "source": "Wired",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "b6dbc1ea44c7c16f": {
+      "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
+      "source": "EE Times",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "86296d7fe5b1377f": {
+      "title": "GitBook vs Process Street for n8n Template Docs (2026): Which One Do You Actually Need?",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "d0c78a17c63b1952": {
+      "title": "Building a 573-page multilingual directory as static HTML",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "c9dbabf6762b4fce": {
+      "title": "Plinko risk levels and the binomial distribution, in code",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "4e2ce6f98e187d85": {
+      "title": "Embedded Devices Under Attack: Are We Learning the Wrong Security Lessons?",
+      "source": "Embedded.com",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "53b7969853e2c051": {
+      "title": "Is my 401(k) safe? Principal Financial outage and lack of communication pushes customers to the brink",
+      "source": "Fast Company",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "38908d27de1dabc5": {
+      "title": "What gaming knows about belonging that brands forgot",
+      "source": "Fast Company",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "f7877aa89b9ef847": {
+      "title": "Spotify layoffs: Hundreds of jobs slashed before the holidays as bosses boast of ‘path to 1 billion users’",
+      "source": "Fast Company",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "11e32136ab57319d": {
+      "title": "日本ラグビー協会 理事会でエディー体制継続を確認",
+      "source": "NHK 日本放送协会",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "0123863257ff963d": {
+      "title": "オーストラリア 16歳未満SNS禁止法めぐり事業者に初の制裁金",
+      "source": "NHK 日本放送协会",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "ad66ccc3e8dc341b": {
+      "title": "中科導入 AI 智慧治理與前瞻永續 今年園區營業額將突破1.3兆新高峰",
+      "source": "经济日报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "47c6439fd782d056": {
+      "title": "中科一舉獲四指標性大獎 預估今年創造1.3兆元營收新高",
+      "source": "经济日报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "5111c171ef923b20": {
+      "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
+      "source": "Reuters 路透社",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "a8a4d4313be80af4": {
+      "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era - Reuters",
+      "source": "Reuters 路透社",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "6f428b8b5fe22113": {
+      "title": "Oil little changed as US stock builds offset Hormuz shipping risks - Reuters",
+      "source": "Reuters 路透社",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "11a22379ff209192": {
+      "title": "Pence Is Asked If He's Running for President in 2028",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "baa95bd50e757f8e": {
+      "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "ad4c985107aadcfd": {
+      "title": "EU Targets China and US With Robust New Trade Defense Powers",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "73e75ae425382d2d": {
+      "title": "EU tools up for prolonged trade conflict with China",
+      "source": "Financial Times 金融时报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "20315296da2a1ab6": {
+      "title": "US tech stocks under pressure ahead of Fed decision",
+      "source": "Financial Times 金融时报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "4f5d4db317ea70de": {
+      "title": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "dc05a07435ff9ec2": {
+      "title": "Man charged with spying on U.K. government staff for Iran",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "5ea68dc58e4047cf": {
+      "title": "It&#8217;s the last days of the Cuban dictatorship",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "b1401f4a6062b686": {
+      "title": "Trump: Cheung will &#8216;always be nearby&#8217; despite administration departure",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "834f212a3b3a3482": {
+      "title": "Supreme Court mulls Trump administration&#8217;s deportations to &#8216;third countries&#8217;",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "9b85a9f16d1f4fe5": {
+      "title": "Iranian man denies spying on UK Foreign Office staff",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "9033dc3305d43c2b": {
+      "title": "LIVE Party leaders clash over BBC funding plans at Prime Minister&#x27;s Questions",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "c8e31967be742a4d": {
+      "title": "All the books, movies and songs Barack Obama loved this year",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "9452a21b2c2a9f29": {
+      "title": "Andrew Clyde elected chair of House Freedom Caucus",
+      "source": "The Washington Post 华盛顿邮报",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "be3ed1ce26f3deda": {
+      "title": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」で署長役 12/9 21:45",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "0c1d8eafb22b1961": {
+      "title": "3 広島の歯科医院発砲 死亡したのは67歳院長と85歳患者 12/9 19:03",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "ba84743931d21a24": {
+      "title": "三井住友信託、住宅ローン「5年据え置き・上限1.25倍」廃止",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "fe925487ecc1ea0a": {
+      "title": "死亡の陸自隊員、過去に私的訓練で骨折 家族に「やめたい」",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "a1142c97a8fc79b3": {
+      "title": "联播+｜读懂2027年经济工作的“时”与“势”",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "6ad2fe6c5f626fa8": {
+      "title": "一见·从新时代文艺作品看总书记为何心系这项事业",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "d5833fb7b2f8d6dd": {
+      "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "e9b88fbea5b3283f": {
+      "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "c574e455a750ed46": {
+      "title": "学习新语｜人民是创作的源头活水",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "7da8783b36f9ad8d": {
+      "title": "“犯重罪也不用坐牢”？韩国初一学生不能再说这种话了",
+      "source": "观察者网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "b4a44bc88a1e117f": {
+      "title": "「トランプ氏は利下げ求めている」女性秘書がFRB理事にメールで圧力 金融政策に介入",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "6611123deb41742b": {
+      "title": "イスラエル10日信任投票へ、新たに宗教政党と連立合意 政権交代の可能性高まる",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "1e329c0e03039252": {
+      "title": "浜岡原発の再稼働審査凍結へ、「年単位」追加検査も 中部電不正、規制委が深刻度〝最悪〟",
+      "source": "産経新聞 Sankei",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "de69671aa101ad3c": {
+      "title": "售电公司管理出台新规 电力零售市场监管趋严",
+      "source": "财新网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "a912d7e091714117": {
+      "title": "恒大地产破产案完成初步核查 总负债超1万亿元货币资金不足4亿元",
+      "source": "财新网",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "8eceb805fadfb98e": {
+      "title": "沈伯洋開直播推書 繪本、專書全擠進網路書店排行榜",
+      "source": "中央通讯社 CNA",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "4b4ef95d5cfda3d0": {
+      "title": "氣旋襲斯里蘭卡影響2萬多人 當局籲防範洪水土石流",
+      "source": "中央通讯社 CNA",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "2322146746ea1243": {
+      "title": "今井記者拘束事件でシンポジウム 報道の自由と連帯を考える 東大で",
+      "source": "朝日新聞 Asahi",
+      "first_seen": "2026-12-09T13:55:27+00:00",
+      "gist": ""
+    },
+    "f697312157469b44": {
+      "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "4932f202709ffdd1": {
+      "title": "Who the Hell is Hamish? review – Dominic Cooper exudes oily charisma in this engrossing true crime series",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "2395285bd5c02660": {
+      "title": "Jess Cartner-Morley on fashion: necklaces are back – and things are getting messy",
+      "source": "The Guardian 卫报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "10da35da0d276d87": {
+      "title": "The Good Life Guide: Christmas Toys Parents May Want to Think Twice About",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "b6eae9873a33a339": {
+      "title": "Canada Unveils New Foreign Policy Amid Strained Relations With US",
+      "source": "Newsweek 新闻周刊",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "2a8ca2be56afd24b": {
+      "title": "Schlittschuhlaufen: Das sind die schönsten Eisbahnen in Deutschland, Österreich und der Schweiz",
+      "source": "Der Spiegel 明镜（德国）",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "7f47176fa1a19ce5": {
+      "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+      "source": "The Verge",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "4387d6720cb037c5": {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else&#8217;s, too",
+      "source": "TechCrunch",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "54ed0ed2641efbf9": {
+      "title": "Rivian&#8217;s answer to Tesla FSD unlocks an investment from Uber",
+      "source": "TechCrunch",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "49e43204da4cce1a": {
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "source": "Wired",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "7a0194c3dff5c762": {
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "source": "Wired",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "4b38027c99ce24d8": {
+      "title": "Can You Trust the Financial Data ChatGPT Gives You? A Practical Look at MCP",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "23aaa2a66c10c7a8": {
+      "title": "OCI - Measuring Autonomous Database CPU Performance via SQL scripts",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "031db42e6b840188": {
+      "title": "claw-code starts project MCP commands before trust is decided",
+      "source": "Dev.to",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "7d24c52e3e58b2e7": {
+      "title": "Armenia Eyes 2027 Vote to Choose Between EU and Russia-led Bloc",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "d93d7e71ec1507b2": {
+      "title": "Harker Says He'd Ignore Any Advice From Trump",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "d2aa92b764c4ee83": {
+      "title": "Greenland Leader Says US Must Rebuild Trust as Base Talks Begin",
+      "source": "Bloomberg 彭博",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "e91e5410e2569a2e": {
+      "title": "Top New Zealand court finds its climate plans are ‘unlawful’",
+      "source": "Financial Times 金融时报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "748310394b34225a": {
+      "title": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+      "source": "CBS News 哥伦比亚广播公司",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "b114dcfe321f880b": {
+      "title": "Listen live: Trump’s deportation crackdown faces major Supreme Court test",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "53353f22319e7f60": {
+      "title": "Trump’s TikTok slush fund makes the presidency a personal piggy bank",
+      "source": "The Hill 国会山报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "da948fd2823069b4": {
+      "title": "Israel&#x27;s Eisenkot expands coalition ahead of vote with ultra-Orthodox party deal Gadi Eisenkot only needs a simple ",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "f75b797eb4e79f03": {
+      "title": "Burnham refuses to rule out options including household levy to fund BBC",
+      "source": "BBC News",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "1131a4f600ecdc1d": {
+      "title": "The 19 People in the Room When the Fed Sets Rates",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "27b079289c91621d": {
+      "title": "Spencer Jakab | A Successful Index Is Due for Another Run",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "70962f16fe8a3c6f": {
+      "title": "Elizabeth Warren’s Next Target: AI Companies",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "f89dc2fd5da50da9": {
+      "title": "Damian Paletta | AOC Makes Her Move. Who Will Be Next?",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "282dd7ec9a7447a4": {
+      "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "004cc277cf33cc92": {
+      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "source": "Wall Street Journal 华尔街日报",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "4b93dcdbda12d602": {
+      "title": "世卫报告说全球防控疟疾进展放缓",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "df1b4b8df48e71b2": {
+      "title": "乌克兰称乌欧美代表正在布鲁塞尔举行会谈",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "78f137c79eb23bcc": {
+      "title": "印度南部一邦确诊多起尼帕病毒感染死亡病例",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "8d3cda59655de092": {
+      "title": "国际调解院与中国政府签署东道国协议",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "d0f8d92c571c19a4": {
+      "title": "北京市消协发布80款羽绒服比较试验结果",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "6db967dff32b3630": {
+      "title": "法国下调今明两年经济增长预期",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "0524030398469be9": {
+      "title": "巴勒斯坦说以军在约旦河西岸逮捕50人",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "a2174252be584236": {
+      "title": "“行摄中国”全球赏映暨城市文旅推介活动在洛杉矶开幕",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "cb0a4b1fe69fb15a": {
+      "title": "香港特区政府成立“香港五年规划督导委员会”",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "4ddc7b1a04c0b05e": {
+      "title": "内蒙古林草碳普惠交易服务平台上线",
+      "source": "新华网",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "5e8ea9a26fc20605": {
+      "title": "消費税法案巡り攻防激化 与党11日採決提案も野党は強く反発 12/9 22:59 参院審議中の消費税減税関連法案を巡り自民党の磯崎仁彦参院国対委員長は9日、立憲民主党の斎藤嘉隆国対委員長と国会内で会談し、今国会最後の平日となる11日に、特別",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "9919c0dd8deccb3e": {
+      "title": "政府、緊急時に核の「領域通過」容認を検討 自民党内には異論も 12/9 22:58",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "f2386bd78b036f8d": {
+      "title": "知ってトクするモバイルライフ 秘書が手配してくれる!?モトローラスマホ「signature」が面白い 12/9 06:30 経済プレミア",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "234c3a2b31fd47cf": {
+      "title": "4 「セックスショー！」響く夜 「罪の街」で子供が受ける「罰」 12/4 16:00 現場ルポ",
+      "source": "毎日新聞 Mainichi",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "ccc323c2229f0677": {
+      "title": "イスラエル国会、10日に新政権の信任投票 宗教政党も連立合意",
+      "source": "日本経済新聞 Nikkei",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "b4b360c6d660aacd": {
+      "title": "WTT年終賽林昀儒錯失5賽末點 惜敗張本智和止步首輪",
+      "source": "中央通讯社 CNA",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "228cf6e6c85e24ee": {
+      "title": "聯準會預料將升息1碼 市場聚焦華許談話與點陣圖",
+      "source": "中央通讯社 CNA",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "978ec20348347705": {
+      "title": "餐饮运营平台遭网袭 本地多家业者顾客资料外泄",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "238909e8202cbd2a": {
+      "title": "台湾首禁上海台办主任赴台参加双城论坛",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "4d02e4dfa1a88e14": {
+      "title": "下午察：太空将成为中美较量新战场？",
+      "source": "联合早报（新加坡）",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    },
+    "d30192ece5f87136": {
+      "title": "Rivian rolls out supervised self-driving tech to catch Tesla, unveils R2-based robotaxi for Uber",
+      "source": "Automotive News",
+      "first_seen": "2026-12-09T14:08:52+00:00",
+      "gist": ""
+    }
+  },
+  "seen_urls": {
+    "https://dev.to/_7a15d9ce5ce729f89a8d5/why-client-side-interactive-stories-leak-spoilers-and-how-i-built-a-stateful-branching-short-drama-58gn": "baseline",
+    "https://dev.to/_7a15d9ce5ce729f89a8d5/how-much-is-a-001-bank-savings-account-actually-costing-you-python-yield-cashback-funding-4goj": "baseline",
+    "https://dev.to/polydraft/your-vibe-coded-link-preview-is-a-blank-card-i-wrote-a-checker-6i0": "baseline",
+    "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates": "baseline",
+    "https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss": "baseline",
+    "https://www.kyodo.co.jp/pr/2026-12-09_4055287/": "baseline",
+    "https://news.web.nhk/newsweb/na/nd-20261209de88952": "baseline",
+    "https://udn.com/news/story/7266/9929621": "baseline",
+    "https://car.watch.impress.co.jp/docs/news/2163230.html": "baseline",
+    "https://udn.com/news/story/7240/9929612": "baseline",
+    "https://udn.com/news/story/7240/9929611": "baseline",
+    "https://news.web.nhk/newsweb/na/nd-20261209de88931": "baseline",
+    "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026": "baseline",
+    "https://money.udn.com/money/story/5612/9929575": "baseline",
+    "https://money.udn.com/money/story/5612/9929571": "baseline",
+    "https://money.udn.com/money/story/5612/9929566": "baseline",
+    "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland": "baseline",
+    "https://www.kyodo.co.jp/pr/2026-12-09_4055282/": "baseline",
+    "https://www.kyodo.co.jp/pr/2026-12-09_4055274/": "baseline",
+    "https://www.wired.com/story/instacart-promo/code/": "baseline",
+    "https://www.wired.com/story/udemy-promo-code/": "baseline",
+    "https://www.wired.com/story/top-walmart-promo-codes/": "baseline",
+    "https://www.bloomberg.com/news/articles/2026-12-09/uk-warns-firms-they-face-moment-of-reckoning-on-cybersecurity": "baseline",
+    "https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos-a-bc6f9ea6-b603-4559-89ba-58dfcb99b10e#ref=rss": "baseline",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5": "baseline",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaTY0WWMtYm5MNlYxUDhjSEdsRmNtVlkxS2ZmMmhLRFk1WFA3aklwUWxnVC14TzRLZjZEdGtGZUJBdHBmekdjMmZLVjhROXRVOTluM3lxcjhQbWVidlVvZmtSVFNQSGp2VEdvcVFLbXNJbXpFcXBEdXNWOWZoczBJcnRTeEF0M24yZm1MZlpXbVV2TDRXNVlmYzNLYjI2ZlJDUEJYZm5haWdzbVV5OFZUSjRPei1TYUxoZEV3WA?oc=5": "baseline",
+    "https://www.spiegel.de/politik/deutschland/afd-verbot-laender-wollen-arbeitsgruppe-zu-moeglichem-parteiverbot-einsetzen-a-50929937-5758-4ce6-8138-13a4938a8aa8#ref=rss": "baseline",
+    "https://www.jiji.com/jc/article?k=2026120900768&g=soc&m=rss": "baseline",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5": "baseline",
+    "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1": "baseline",
+    "https://www.watch.impress.co.jp/docs/news/2163213.html": "baseline",
+    "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1": "baseline",
+    "https://www.jiji.com/jc/article?k=2026120900765&g=flash&m=rss": "baseline",
+    "https://www.jiji.com/jc/article?k=2026120900764&g=int&m=rss": "baseline",
+    "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922?syn-25a6b1a6=1": "baseline",
+    "https://www.autocar.co.uk/opinion/business-electric-vehicles/china-price-gap-leaves-european-buyers-feeling-short-changed": "baseline",
+    "https://monoist.itmedia.co.jp/mn/articles/2612/09/news044.html": "baseline",
+    "https://www.watch.impress.co.jp/docs/news/2163183.html": "baseline",
+    "https://www.bloomberg.com/news/articles/2026-12-09/top-challenger-for-nigeria-presidency-to-prioritize-war-on-graft": "baseline",
+    "https://news.web.nhk/newsweb/na/nd-20261209de88934": "baseline",
+    "https://www.newsweek.com/california-gun-ruling-could-impact-9-states-reach-supreme-court-fight-12806874": "baseline",
+    "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/": "baseline",
+    "https://www.lemonde.fr/en/international/article/2026/12/09/chatgpt-safeguards-failed-within-seconds-according-to-canada-mass-shooting-complaint_6799003_4.html": "baseline",
+    "https://www.watch.impress.co.jp/docs/news/2163198.html": "baseline",
+    "https://car.watch.impress.co.jp/docs/news/2163195.html": "baseline",
+    "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/": "baseline",
+    "https://car.watch.impress.co.jp/docs/news/2163166.html": "baseline",
+    "https://www.newsweek.com/trumps-epa-moves-to-ease-reporting-rules-on-cancer-causing-chemicals-12806867": "baseline",
+    "https://daemonless.io/": "baseline",
+    "https://www.bloomberg.com/news/articles/2026-12-09/how-india-s-powerful-home-minister-scored-a-key-win-for-modi": "baseline",
+    "https://www.lemonde.fr/en/opinion/article/2026/12/09/what-jean-luc-melenchon-has-in-common-with-maga_6798939_23.html": "baseline",
+    "https://monoist.itmedia.co.jp/mn/articles/2612/09/news023.html": "baseline",
+    "https://www.lemonde.fr/en/international/article/2026/12/09/pelosi-urges-sweeping-change-in-farewell-to-us-congress_6798937_4.html": "baseline",
+    "https://thehill.com/homenews/administration/6267764-state-department-cyberattack-shutdown/": "baseline",
+    "https://github.com/google/anneal": "baseline",
+    "https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers?utm_source=rss1.0mainlinkanon&utm_medium=feed": "baseline",
+    "https://www.newsweek.com/sports/nfl/cam-heyward-explains-how-the-steelers-are-moving-on-from-aaron-rodgers-12806773": "baseline",
+    "https://thehill.com/homenews/state-watch/6267709-wilmington-library-biden-center-opposition/": "baseline",
+    "https://www.itmedia.co.jp/pcuser/articles/2612/09/news027.html": "baseline",
+    "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/": "baseline",
+    "https://www.itmedia.co.jp/news/article/2612/09/2000003858/": "baseline",
+    "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/": "baseline",
+    "https://monoist.itmedia.co.jp/mn/articles/2612/09/news045.html": "baseline",
+    "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting": "baseline",
+    "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price": "baseline",
+    "https://www.autocar.co.uk/car-review/subaru/e-outback": "baseline",
+    "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia": "baseline",
+    "https://it.slashdot.org/story/26/12/08/2327220/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed": "baseline",
+    "https://www.itmedia.co.jp/pcuser/articles/2612/09/news047.html": "baseline",
+    "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/": "baseline",
+    "https://www.newyorker.com/culture/2026-in-review/the-thirteen-best-albums-of-2026": "baseline",
+    "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/": "baseline",
+    "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/": "baseline",
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": "baseline",
+    "https://tech.slashdot.org/story/26/12/08/2140210/reddit-is-now-using-age-prediction-globally?utm_source=rss1.0mainlinkanon&utm_medium=feed": "baseline",
+    "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law": "baseline",
+    "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/": "baseline",
+    "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube": "baseline",
+    "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/": "baseline",
+    "https://www.vox.com/the-logoff-newsletter-trump/513675/trump-europe-ukraine-threats-government-shutdown": "baseline",
+    "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/": "baseline",
+    "https://www.vox.com/today-explained-newsletter/513522/aoc-new-york-senate": "baseline",
+    "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike": "baseline",
+    "https://www.zdnet.com/tech/bose-noise-cancelling-wired-earbuds-review/": "baseline",
+    "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline": "baseline",
+    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": "baseline",
+    "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440": "baseline",
+    "https://www.zdnet.com/tech/ultramarine-linux-45-kde-plasma/": "baseline",
+    "https://www.zdnet.com/home-and-office/ring-floodlight-cam-deal/": "baseline",
+    "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/": "baseline",
+    "https://www.newyorker.com/culture/postscript/la-monte-youngs-musical-vision-wont-die-with-him": "baseline",
+    "https://www.vox.com/politics/513618/supreme-court-rnc-mi-familia-vota-voter-purges": "baseline",
+    "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/": "baseline",
+    "https://lwn.net/Articles/1112323/": "baseline",
+    "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/": "baseline",
+    "https://www.scientificamerican.com/article/the-arctic-ocean-is-in-such-dire-straits-that-it-is-becoming-corrosive-report-warns/": "baseline",
+    "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/": "baseline",
+    "https://www.newyorker.com/science/elements/the-rise-of-the-cyborg-cockroaches": "baseline",
+    "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479": "baseline",
+    "https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/": "baseline",
+    "https://www.autocar.co.uk/car-review/byd/ti-7": "baseline",
+    "https://lwn.net/Articles/1108845/": "baseline",
+    "https://lwn.net/Articles/1112290/": "baseline",
+    "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/": "baseline",
+    "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823": "baseline",
+    "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots": "baseline",
+    "https://www.eetimes.com/the-demographics-of-data-center-accelerators/": "baseline",
+    "https://spectrum.ieee.org/2026-ieee-genai-for-good": "baseline",
+    "https://www.cnn.com/2023/04/03/golf/rory-mcilroy-masters-meltdown-2011-spt-spc-intl/index.html": "baseline",
+    "https://www.cnn.com/2023/04/03/asia/deepest-fish-filmed-off-japan-scn-intl-hnk/index.html": "baseline",
+    "https://www.cnn.com/videos/travel/2023/04/03/snailfish-deepest-fish-on-camera-lon-orig-ao-cprog-scn.cnn": "baseline",
+    "https://www.embedded.com/analog-devices-launches-project-solas-for-ai-native-engineering/": "baseline",
+    "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/": "baseline",
+    "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/": "baseline",
+    "https://www.fastcompany.com/91654571/everyone-on-instagram-seems-to-be-posing-in-the-same-sweater-heres-whats-going-on": "baseline",
+    "https://www.fastcompany.com/91655107/artex-cybersecurity-explained": "baseline",
+    "https://www.fastcompany.com/91655199/mellanox-nvidia-china-scandal": "baseline",
+    "https://www.bbc.com/news/articles/cm3wg2131z7yo": "baseline",
+    "https://www.bbc.com/news/articles/c6qj5pe2znj9o": "baseline",
+    "https://www.bbc.com/news/articles/cwm2mpn7lg32o": "baseline",
+    "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/": "baseline",
+    "https://www.washingtonpost.com/politics/2026/12/08/trump-headed-florida-longest-stretch-his-tenure/": "baseline",
+    "https://www.washingtonpost.com/politics/2026/12/08/steven-cheung-depart-white-house/": "baseline",
+    "https://www.wsj.com/world/middle-east/wsj-got-a-rare-look-at-southern-lebanons-scorched-earth-d3a0c3ba": "baseline",
+    "https://www.wsj.com/politics/policy/susie-wiles-daughters-lobbyists-0c4b2953": "baseline",
+    "https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d": "baseline",
+    "https://time.com/article/2026/12/07/the-10-best-movie-performances-of-2026/": "baseline",
+    "https://time.com/article/2026/12/08/the-10-best-nonfiction-books-of-2026/": "baseline",
+    "https://time.com/article/2026/12/08/how-to-simplify-holiday-to-do-list/": "baseline",
+    "http://www.xinhuanet.com/20261209/1c3b95e3783f4656a1efea24d5ba7b4b/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/c9eb7b64652b47eab4787784a50e8d2a/c.html": "baseline",
+    "https://mainichi.jp/articles/20261207/k00/00m/310/185000c": "baseline",
+    "https://mainichi.jp/articles/20261208/k00/00m/040/163000c": "baseline",
+    "https://mainichi.jp/articles/20261205/k00/00m/040/120000c": "baseline",
+    "http://pic.people.com.cn/n1/2026/1120/c426981-40837847.html": "baseline",
+    "http://pic.people.com.cn/n1/2026/1120/c426981-40837845.html": "baseline",
+    "http://pic.people.com.cn/n1/2026/1120/c426981-40837848.html": "baseline",
+    "https://www.yomiuri.co.jp/yomidr/article/20261203-GYTET00001/": "baseline",
+    "https://www.jiemian.com/article/15418779.html": "baseline",
+    "https://www.jiemian.com/article/15419816.html": "baseline",
+    "https://www.jiemian.com/article/15423771.html": "baseline",
+    "https://www.guancha.cn/RaymondDalio/2026_12_09_911579.shtml": "baseline",
+    "https://www.guancha.cn/lihansong/2026_12_09_911631.shtml": "baseline",
+    "https://www.chunichi.co.jp/article/1350953": "baseline",
+    "https://www.chunichi.co.jp/article/1350872": "baseline",
+    "https://www.chunichi.co.jp/article/1350845": "baseline",
+    "https://www.sankei.com/article/20261209-RQQPKX7IJ5MGFKLAR6N6XIATT4/": "baseline",
+    "https://www.sankei.com/article/20261209-VVFXCQFFWNLN7DE7BG23UOVD3M/": "baseline",
+    "https://www.sankei.com/article/20261209-LGBFYTZJUVMP7JBIC6NQR5RATM/": "baseline",
+    "https://www.caixin.com/2026-12-09/102513402.html": "baseline",
+    "https://finance.caixin.com/2026-12-09/102513408.html": "baseline",
+    "https://opinion.caixin.com/2026-12-09/102513414.html": "baseline",
+    "https://www.cna.com.tw/news/aipl/202612070144.aspx": "baseline",
+    "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html": "baseline",
+    "https://www.asahi.com/articles/ASVD705M9VD7UHBI001M.html": "baseline",
+    "https://www.asahi.com/articles/ASVD84241VD8ULFA02FM.html": "baseline",
+    "https://news.cctv.com/2026/12/09/ARTI3MCtz4eKGFBs6RvfQbyL261209.shtml": "baseline",
+    "https://news.cctv.com/2026/12/09/ARTIcXULAm3MLOMM9XZS8L64261208.shtml": "baseline",
+    "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/": "baseline",
+    "https://www.autonews.com/retail/retail-on-the-record/an-rotr-jeremy-beaver-1208/": "baseline",
+    "https://www.autonews.com/retail/an-retail-inventory-1208/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03627/112500048/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/news/24/03489/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03836/120300004/": "baseline",
+    "https://www.bbc.com/news/articles/cqj9mrgmmyw8o": "baseline",
+    "https://www.bbc.com/news/articles/cr782q4gv2glo": "baseline",
+    "https://www.bbc.com/news/articles/cmg46px4gee7o": "baseline",
+    "https://www.bbc.com/news/articles/ck1l02m5m7gyo": "baseline",
+    "https://www.bbc.com/news/articles/cm04w2vdw7d0o": "baseline",
+    "https://www.bbc.com/news/articles/c8lydp7pgr76o": "baseline",
+    "https://www.bbc.com/news/articles/cmx2xl14p1kpo": "baseline",
+    "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/": "baseline",
+    "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/": "baseline",
+    "https://www.washingtonpost.com/business/2026/12/08/democrats-say-theyre-close-deal-with-white-house-stop-funding-iran-war/": "baseline",
+    "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/": "baseline",
+    "https://www.washingtonpost.com/politics/2026/12/08/pelosi-bids-farewell-congress-after-nearly-40-years-house/": "baseline",
+    "https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/": "baseline",
+    "https://www.washingtonpost.com/politics/2026/12/08/why-aoc-senate-run-is-big-deal-democratic-politics/": "baseline",
+    "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0": "baseline",
+    "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27": "baseline",
+    "https://www.wsj.com/politics/policy/wall-street-is-searching-for-allies-in-the-changing-mix-of-the-democratic-party-93430306": "baseline",
+    "https://www.wsj.com/politics/elections/how-aoc-blew-the-2028-democratic-race-wide-open-3383dbae": "baseline",
+    "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6": "baseline",
+    "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1": "baseline",
+    "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01": "baseline",
+    "https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/": "baseline",
+    "https://time.com/article/2026/12/08/trump-administration-rocket-launch-safety-laws/": "baseline",
+    "https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/": "baseline",
+    "https://time.com/article/2026/12/08/white-house-communication-director-announces-departure/": "baseline",
+    "https://time.com/article/2026/12/08/aoc-decision-upends-2028-presidential-field-leaves-void-on-left/": "baseline",
+    "https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/": "baseline",
+    "https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/": "baseline",
+    "http://www.xinhuanet.com/20261209/94d512bfa26d43d9a8f1dec30bf96d9d/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/c30a9b3696664615ad4831ab0ce29b47/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/1e8511f0a8224f7893b0e50402ab3c08/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/b8698cdc280f4b588984cb2d66f6376d/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/3efdc13793034931a5cb789189a772a9/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/0bac10db0c8143ee9dd6d83e45a942b6/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/3e0aef74cbaa482c9a3a24543cc59c4c/c.html": "baseline",
+    "http://www.xinhuanet.com/20261209/9286f8e90ce246e18faec4bd5d435a94/c.html": "baseline",
+    "https://mainichi.jp/articles/20261207/k00/00m/020/146000c": "baseline",
+    "https://mainichi.jp/articles/20261208/k00/00m/310/275000c": "baseline",
+    "https://mainichi.jp/articles/20261208/k00/00m/040/297000c": "baseline",
+    "https://mainichi.jp/articles/20261208/k00/00m/200/071000c": "baseline",
+    "https://mainichi.jp/articles/20261209/k00/00m/040/071000c": "baseline",
+    "https://mainichi.jp/articles/20261208/k00/00m/050/131000c": "baseline",
+    "https://mainichi.jp/articles/20261209/ddm/002/070/031000c": "baseline",
+    "http://opinion.people.com.cn/n1/2026/1120/c461529-40837749.html": "baseline",
+    "http://politics.people.com.cn/n1/2026/1120/c1024-40837273.html": "baseline",
+    "http://politics.people.com.cn/n1/2026/1119/c1024-40837188.html": "baseline",
+    "http://politics.people.com.cn/n1/2026/1120/c461001-40837281.html": "baseline",
+    "http://politics.people.com.cn/n1/2026/1120/c1024-40837277.html": "baseline",
+    "http://pic.people.com.cn/n1/2026/1120/c426981-40837844.html": "baseline",
+    "http://pic.people.com.cn/n1/2026/1120/c426981-40837850.html": "baseline",
+    "https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOGN0710E0X01C26A2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOCC205AD0Q6A121C2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOGN0838B0Y6A201C2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOUC27A500X21C26A1000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOFL091ECTZ01C26A2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOGN08CB60Y6A201C2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOUB094RP0Z01C26A2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOGN091810Z01C26A2000000/": "baseline",
+    "https://www.nikkei.com/article/DGXZQOUF046UF0U6A101C2000000/": "baseline",
+    "https://www.jiemian.com/article/9943448.html": "baseline",
+    "https://www.jiemian.com/article/9399372.html": "baseline",
+    "https://www.jiemian.com/article/9256231.html": "baseline",
+    "https://www.jiemian.com/article/15424769.html": "baseline",
+    "https://www.jiemian.com/article/15426297.html": "baseline",
+    "https://www.jiemian.com/article/15423893.html": "baseline",
+    "https://www.jiemian.com/article/15425057.html": "baseline",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911635.shtml": "baseline",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911637.shtml": "baseline",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911639.shtml": "baseline",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911640.shtml": "baseline",
+    "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_09_911663.shtml": "baseline",
+    "https://www.guancha.cn/jiangyuzhou/2026_12_09_911540.shtml": "baseline",
+    "https://www.guancha.cn/JefferySachs/2026_12_09_911422.shtml": "baseline",
+    "https://www.guancha.cn/NoahSmith/2026_12_09_911566.shtml": "baseline",
+    "https://www.chunichi.co.jp/article/1336427": "baseline",
+    "https://www.chunichi.co.jp/article/1351035": "baseline",
+    "https://www.chunichi.co.jp/article/1351022": "baseline",
+    "https://www.chunichi.co.jp/article/1351091": "baseline",
+    "https://www.chunichi.co.jp/article/1350769": "baseline",
+    "https://www.chunichi.co.jp/article/1351012": "baseline",
+    "https://www.chunichi.co.jp/article/1350837": "baseline",
+    "https://www.sankei.com/article/20261209-THRFCZAAAZLPVM4CGYNC42F57Q/": "baseline",
+    "https://www.sankei.com/article/20260815-QFGOV26NZFOPTOI5VG332AGYEA/": "baseline",
+    "https://www.sankei.com/article/20260318-U6PW4754BNE3XKFYBTQWPKM65A/": "baseline",
+    "https://www.sankei.com/article/20260304-C5JCVB743FEVZMNEAU76GY4VNQ/": "baseline",
+    "https://www.sankei.com/article/20260303-EHLBLQ2BTRCSVGSJVFHI5TBX4U/": "baseline",
+    "https://www.sankei.com/article/20261209-NMFPVZZLWFM55KS2UU5C5ZPFTU/": "baseline",
+    "https://www.sankei.com/article/20261209-PQ5ASFDHOVPO3IU4JOBRXGOFOQ/": "baseline",
+    "https://finance.caixin.com/2026-12-09/102513529.html": "baseline",
+    "https://international.caixin.com/2026-12-09/102513518.html": "baseline",
+    "https://www.caixin.com/2026-12-09/102513506.html": "baseline",
+    "https://www.caixin.com/2026-12-09/102513498.html": "baseline",
+    "https://opinion.caixin.com/2026-12-09/102513454.html": "baseline",
+    "https://economy.caixin.com/2026-12-09/102513447.html": "baseline",
+    "https://opinion.caixin.com/2026-12-09/102513436.html": "baseline",
+    "https://www.cna.com.tw/news/aipl/202612080265.aspx": "baseline",
+    "https://www.cna.com.tw/news/aipl/202612080250.aspx": "baseline",
+    "https://www.cna.com.tw/news/aloc/202612080095.aspx": "baseline",
+    "https://www.cna.com.tw/news/aipl/202612080027.aspx": "baseline",
+    "https://www.cna.com.tw/news/asoc/202612070266.aspx": "baseline",
+    "https://www.cna.com.tw/news/aipl/202612070257.aspx": "baseline",
+    "https://www.cna.com.tw/news/aipl/202612070219.aspx": "baseline",
+    "https://www.cna.com.tw/news/afe/202612090138.aspx": "baseline",
+    "https://www.cna.com.tw/news/acn/202612090140.aspx": "baseline",
+    "https://www.asahi.com/articles/ASVD91TBQVD9UTIL02SM.html": "baseline",
+    "https://www.asahi.com/articles/ASVD91JGCVD9ULFA004M.html": "baseline",
+    "https://www.asahi.com/articles/ASVD81P4JVD8UTIL012M.html": "baseline",
+    "https://www.asahi.com/articles/ASVD915NCVD9UTIL01YM.html": "baseline",
+    "https://www.asahi.com/articles/ASVD9126QVD9TPOB001M.html": "baseline",
+    "https://www.asahi.com/articles/ASVD854YFVD8UHBI02BM.html": "baseline",
+    "https://www.asahi.com/articles/ASVD90C4BVD9BQBQ1G4M.html": "baseline",
+    "https://news.cctv.com/2026/12/09/ARTIkI8Xh2i0yLzbGvCBGMBH261209.shtml": "baseline",
+    "https://news.cctv.com/2026/12/07/ARTIMaFiJPGvNQxzs65XI5tH261207.shtml": "baseline",
+    "https://news.cctv.com/2026/12/08/ARTI9BzBw2L4p9KetbLQIfH8261208.shtml": "baseline",
+    "https://news.cctv.com/2026/12/08/ARTIjaKF8BB1lHPcpDb4LLbe261208.shtml": "baseline",
+    "https://news.cctv.com/2026/12/08/ARTI2IV3EdQyjK6YjE6EWXTi261208.shtml": "baseline",
+    "https://news.cctv.com/2026/12/08/ARTIxCbaAujIvn9nEPenhY2B261208.shtml": "baseline",
+    "https://news.cctv.com/2026/12/09/ARTI9GavuAnpa0o5kTi8u1EM261209.shtml": "baseline",
+    "https://tv.cctv.com/2026/12/08/VIDETlVx9Y2gMS6EZEjRZe50261208.shtml": "baseline",
+    "https://www.zaobao.com/news/china/story20261209-10126066": "baseline",
+    "https://www.zaobao.com/news/china/story20261208-10122497": "baseline",
+    "https://www.zaobao.com/news/china/story20261209-10126410": "baseline",
+    "https://www.zaobao.com/news/china/story20261208-10123068": "baseline",
+    "https://www.zaobao.com/news/china/story20261209-10125460": "baseline",
+    "https://www.zaobao.com/news/china/story20261208-10124023": "baseline",
+    "https://www.zaobao.com/news/china/story20261208-10123381": "baseline",
+    "https://www.zaobao.com/news/world/story20261209-10125880": "baseline",
+    "https://www.zaobao.com/news/world/story20261208-10123946": "baseline",
+    "https://www.zaobao.com/news/china/story20261209-10126517": "baseline",
+    "https://www.autonews.com/general-motors/an-mary-barra-dismisses-retirement-speculation-1208/": "baseline",
+    "https://www.autonews.com/volkswagen/audi/ane-audi-us-factory-vw-zwickau-q4-etron-dispute-1208/": "baseline",
+    "https://www.autonews.com/retail/anc-cada-china-extreme-caution-1207/": "baseline",
+    "https://www.autonews.com/retail/finance-insurance/an-kerper-bowron-method-finance-insurance-1208/": "baseline",
+    "https://www.autonews.com/podcasts/daily-drive/an-daily-drive-audi-job-cuts-consumer-reports-jake-fisher-1208/": "baseline",
+    "https://www.autonews.com/podcasts/daily-drive/an-daily-drive-honda-ceo-michael-dunne-china-car-ban-1207/": "baseline",
+    "https://www.autonews.com/retail/an-home-top-150-landing-0413/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/info/18/00001/020800003/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120700003/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12220/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03841/112700003/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03142/112000018/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00676/120300241/": "baseline",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02852/": "baseline",
+    "https://www.newyorker.com/books/what-were-reading/twenty-nine-favorites-from-a-year-of-reading": "2026-12-09T12:40:35+00:00",
+    "https://www.newyorker.com/gallery/cartoons-index-page-daily-cartoon-gallery": "2026-12-09T12:40:35+00:00",
+    "https://www.newyorker.com/humor/shouts-murmurs/how-i-would-make-girls-sports-fair": "2026-12-09T12:40:35+00:00",
+    "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies": "2026-12-09T12:40:35+00:00",
+    "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates": "2026-12-09T12:40:35+00:00",
+    "https://www.theguardian.com/us-news/2026/dec/09/ice-trump-release-new-orleans-girl": "2026-12-09T12:40:35+00:00",
+    "https://foreignpolicy.com/2026/12/09/south-africa-us-trump-ramaphosa-g20/": "2026-12-09T12:40:35+00:00",
+    "https://foreignpolicy.com/2026/12/09/ukraine-war-artillery-russia-drones-warfare/": "2026-12-09T12:40:35+00:00",
+    "https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/": "2026-12-09T12:40:35+00:00",
+    "https://www.newsweek.com/nasa-plans-space-weather-mission-2027-key-decision-remains-12807299": "2026-12-09T12:40:35+00:00",
+    "https://www.newsweek.com/targeted-farming-tools-biostimulants-could-cut-pesticide-use-12779027": "2026-12-09T12:40:35+00:00",
+    "https://www.newsweek.com/faa-funding-boost-prevent-flight-chaos-america-12807132": "2026-12-09T12:40:35+00:00",
+    "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27": "2026-12-09T12:40:35+00:00",
+    "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices": "2026-12-09T12:40:35+00:00",
+    "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year": "2026-12-09T12:40:35+00:00",
+    "https://www.vox.com/politics/513645/eisenkot-netanyahu-israel-government-west-bank-gaza": "2026-12-09T12:40:35+00:00",
+    "https://www.vox.com/politics/513623/gerrymandering-reforms-democrats-ideas-proportional-representation": "2026-12-09T12:40:35+00:00",
+    "https://www.lemonde.fr/en/politics/article/2026/12/09/french-parties-to-discuss-change-to-presidential-election-dates_6799432_5.html": "2026-12-09T12:40:35+00:00",
+    "https://www.lemonde.fr/en/international/article/2026/12/09/ukraine-s-zelensky-slams-g20-miami-snub-who-is-the-boss-trump-or-putin_6799399_4.html": "2026-12-09T12:40:35+00:00",
+    "https://www.lemonde.fr/en/obituaries/article/2026/12/09/frank-miller-iconic-author-of-batman-and-sin-city-comics-dies-at-69_6799300_15.html": "2026-12-09T12:40:35+00:00",
+    "https://www.spiegel.de/ausland/kolumbien-praesident-abelardo-de-la-espriella-gibt-den-rambo-doch-das-sagen-haben-die-paramilitaers-a-37d0cd36-7f4c-4b30-b052-58fbdb643085#ref=rss": "2026-12-09T12:40:35+00:00",
+    "https://www.spiegel.de/sport/formel1/formel-1-elon-musk-wirft-lewis-hamilton-heuchelei-vor-a-ef7f4757-c1fd-4d45-8e40-6ba580ab5a2c#ref=rss": "2026-12-09T12:40:35+00:00",
+    "https://www.spiegel.de/wirtschaft/service/new-south-wales-australischer-bundesstaat-verbietet-smart-glasses-an-schulen-a-4cbfe701-8080-4565-a0ea-99c2f2fcaff9#ref=rss": "2026-12-09T12:40:35+00:00",
+    "https://www.jiji.com/jc/article?k=2026120901152&g=pol&m=rss": "2026-12-09T12:40:35+00:00",
+    "https://www.jiji.com/jc/article?k=2026120901282&g=soc&m=rss": "2026-12-09T12:40:35+00:00",
+    "https://www.jiji.com/jc/article?k=2026120900508&g=soc&m=rss": "2026-12-09T12:40:35+00:00",
+    "https://www.kyodo.co.jp/pr/2026-12-09_4055337/": "2026-12-09T12:40:35+00:00",
+    "https://www.kyodo.co.jp/pr/2026-12-09_4055325/": "2026-12-09T12:40:35+00:00",
+    "https://www.kyodo.co.jp/news/2026-12-09_4055321/": "2026-12-09T12:40:35+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": "2026-12-09T12:40:35+00:00",
+    "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce": "2026-12-09T12:40:35+00:00",
+    "https://udn.com/news/story/7328/9930495": "2026-12-09T12:40:35+00:00",
+    "https://udn.com/news/story/6809/9930487": "2026-12-09T12:40:35+00:00",
+    "https://udn.com/news/story/6813/9930474": "2026-12-09T12:40:35+00:00",
+    "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/": "2026-12-09T12:40:35+00:00",
+    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": "2026-12-09T12:40:35+00:00",
+    "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/": "2026-12-09T12:40:35+00:00",
+    "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/": "2026-12-09T12:40:35+00:00",
+    "https://www.wired.com/story/best-motorola-phones/": "2026-12-09T12:40:35+00:00",
+    "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/": "2026-12-09T12:40:35+00:00",
+    "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/": "2026-12-09T12:40:35+00:00",
+    "https://www.scientificamerican.com/article/physicists-squeeze-a-tiny-mirror-toward-the-quantum-realm/": "2026-12-09T12:40:35+00:00",
+    "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/": "2026-12-09T12:40:35+00:00",
+    "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s/": "2026-12-09T12:40:35+00:00",
+    "https://news.ycombinator.com/item?id=50820868": "2026-12-09T12:40:35+00:00",
+    "https://asteriskmag.com/issues/16/we-are-all-playable-characters": "2026-12-09T12:40:35+00:00",
+    "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html": "2026-12-09T12:40:35+00:00",
+    "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/": "2026-12-09T12:40:35+00:00",
+    "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/": "2026-12-09T12:40:35+00:00",
+    "https://linux.slashdot.org/story/26/12/09/0715229/linux-reaches-for-the-stars-with-a-new-operating-system-for-spacecraft?utm_source=rss1.0mainlinkanon&utm_medium=feed": "2026-12-09T12:40:35+00:00",
+    "https://science.slashdot.org/story/26/12/08/2358244/genetic-quirk-allows-horses-to-harness-fart-chemical-for-stamina-study-finds?utm_source=rss1.0mainlinkanon&utm_medium=feed": "2026-12-09T12:40:35+00:00",
+    "https://dev.to/vishvajeetshukla/auto-loading-project-memory-in-claude-code-and-cursor-with-python-hooks-2i9h": "2026-12-09T12:40:35+00:00",
+    "https://dev.to/vishvajeetshukla/a-self-hosted-mcp-memory-server-in-rust-and-sqlite-with-no-ai-on-the-server-fe": "2026-12-09T12:40:35+00:00",
+    "https://dev.to/vishvajeetshukla/bitemporal-memory-for-ai-agents-keeping-what-was-true-two-months-ago-1e0p": "2026-12-09T12:40:35+00:00",
+    "https://www.itmedia.co.jp/pcuser/articles/2612/09/news070.html": "2026-12-09T12:40:35+00:00",
+    "https://www.itmedia.co.jp/mobile/articles/2612/09/news068.html": "2026-12-09T12:40:35+00:00",
+    "https://www.itmedia.co.jp/news/article/2612/09/2000003868/": "2026-12-09T12:40:35+00:00",
+    "https://www.autocar.co.uk/opinion/technology/after-20-years-has-bmw-finally-cracked-hydrogen-cars": "2026-12-09T12:40:35+00:00",
+    "https://www.autocar.co.uk/car-news/new-cars/hyundai-santa-fe-gets-chunky-new-look-major-update": "2026-12-09T12:40:35+00:00",
+    "https://www.autocar.co.uk/car-news/electric-cars/british-firm-reinvents-small-evs-prism-battery-and-rear-facing-seats": "2026-12-09T12:40:35+00:00",
+    "https://monoist.itmedia.co.jp/mn/articles/2612/09/news066.html": "2026-12-09T12:40:35+00:00",
+    "https://www.fastcompany.com/91632398/health-scan-startups-neko-midjourney": "2026-12-09T12:40:35+00:00",
+    "https://www.fastcompany.com/91654942/this-new-yorker-cover-is-all-of-us": "2026-12-09T12:40:35+00:00",
+    "https://www.fastcompany.com/91649846/what-if-your-photoshop-ai-agent-ends-civilization-as-we-know-it": "2026-12-09T12:40:35+00:00",
+    "https://car.watch.impress.co.jp/docs/news/2163371.html": "2026-12-09T12:40:35+00:00",
+    "https://car.watch.impress.co.jp/docs/news/2163302.html": "2026-12-09T12:40:35+00:00",
+    "https://car.watch.impress.co.jp/docs/news/2163288.html": "2026-12-09T12:40:35+00:00",
+    "https://www.watch.impress.co.jp/docs/news/2163375.html": "2026-12-09T12:40:35+00:00",
+    "https://www.watch.impress.co.jp/docs/news/2163359.html": "2026-12-09T12:40:35+00:00",
+    "https://www.watch.impress.co.jp/docs/news/2163334.html": "2026-12-09T12:40:35+00:00",
+    "https://news.web.nhk/newsweb/na/nd-20261209de89260": "2026-12-09T12:40:35+00:00",
+    "https://news.web.nhk/newsweb/na/nd-20261209de88976": "2026-12-09T12:40:35+00:00",
+    "https://news.web.nhk/newsweb/na/nd-20261209de89249": "2026-12-09T12:40:35+00:00",
+    "https://money.udn.com/money/story/5612/9930479": "2026-12-09T12:40:35+00:00",
+    "https://money.udn.com/money/story/5612/9930445": "2026-12-09T12:40:35+00:00",
+    "https://money.udn.com/money/story/5612/9930444": "2026-12-09T12:40:35+00:00",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5": "2026-12-09T12:40:35+00:00",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5": "2026-12-09T12:40:35+00:00",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5": "2026-12-09T12:40:35+00:00",
+    "https://www.bloomberg.com/news/newsletters/2026-12-09/corruption-fears-fuel-bipartisan-dc-stock-ban-push": "2026-12-09T12:40:35+00:00",
+    "https://www.bloomberg.com/news/videos/2026-12-09/nbim-s-norberg-on-ai-implementation-opportunities-video": "2026-12-09T12:40:35+00:00",
+    "https://www.bloomberg.com/news/videos/2026-12-09/temasek-singapore-s-png-on-investment-playbook-video": "2026-12-09T12:40:35+00:00",
+    "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/": "2026-12-09T12:40:35+00:00",
+    "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490": "2026-12-09T12:40:35+00:00",
+    "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1": "2026-12-09T12:40:35+00:00",
+    "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e": "2026-12-09T12:40:35+00:00",
+    "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1": "2026-12-09T12:40:35+00:00",
+    "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/": "2026-12-09T12:40:35+00:00",
+    "https://www.cbsnews.com/news/costa-rica-record-drug-seizure-pacific-coast-us-help/": "2026-12-09T12:40:35+00:00",
+    "https://www.cbsnews.com/video/120926-healthful-with-norah-o-donnell-episode-22/": "2026-12-09T12:40:35+00:00",
+    "https://thehill.com/opinion/finance/6252154-democrats-trump-investigation-threats/": "2026-12-09T12:40:35+00:00",
+    "https://thehill.com/opinion/civil-rights/6266305-first-amendment-home-minyan-case/": "2026-12-09T12:40:35+00:00",
+    "https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/": "2026-12-09T12:40:35+00:00",
+    "https://www.bbc.com/news/live/c6205nlj9rzet": "2026-12-09T12:40:35+00:00",
+    "https://www.bbc.com/news/articles/c6gm3pwewng9o": "2026-12-09T12:40:35+00:00",
+    "https://www.bbc.com/news/articles/cqkg5p9w8970o": "2026-12-09T12:40:35+00:00",
+    "https://www.bbc.com/news/articles/c64gn0jqnp09o": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/weather/2026/12/09/it-been-mild-start-snow-season-midwest-east/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/the-seven/2026/12/09/7-things-know-wednesday-december-9/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/travel/2026/12/09/how-make-most-your-paid-time-off-2027/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/wellness/2026/12/09/strength-training-vs-walking-one-has-surprising-brain-benefit/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/business/2026/12/09/new-401k-rule-allows-investments-crypto-private-equity-funds-what-know/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/wellness/2026/12/09/3-mistakes-avoid-when-giving-gifts-according-science/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/nation/2026/12/09/inside-trumps-doj-judges-describe-threats-orders-lie-pressure-deport/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/nation/2026/12/09/gallup-poll-majority-americans-oppose-license-plate-camera-networks/": "2026-12-09T12:40:35+00:00",
+    "https://www.washingtonpost.com/entertainment/2026/12/09/dolly-parton-rob-reiner-films-added-national-film-registry/": "2026-12-09T12:40:35+00:00",
+    "https://time.com/article/2026/12/09/sanae-takaichi-japan-prime-minister-appearance-spending-controversy-misogyny-affordability/": "2026-12-09T12:40:35+00:00",
+    "https://time.com/article/2026/12/09/war-on-abortion-pills-is-making-miscarriages-more-dangerous/": "2026-12-09T12:40:35+00:00",
+    "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/": "2026-12-09T12:40:35+00:00",
+    "https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/": "2026-12-09T12:40:35+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/030/230000c": "2026-12-09T12:40:35+00:00",
+    "https://mainichi.jp/articles/20261208/k00/00m/010/280000c": "2026-12-09T12:40:35+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/040/271000c": "2026-12-09T12:40:35+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/040/277000c": "2026-12-09T12:40:35+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/040/281000c": "2026-12-09T12:40:35+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/310/248000c": "2026-12-09T12:40:35+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/310/257000c": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOCD086ZX0Y6A201C2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOCD0871O0Y6A201C2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOCD086WB0Y6A201C2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOUC092GO0Z01C26A2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOFL0923ITZ01C26A2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOUC084YP0Y6A201C2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOGR08B320Y6A201C2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOUA096XK0Z01C26A2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.nikkei.com/article/DGXZQOUA095CM0Z01C26A2000000/": "2026-12-09T12:40:35+00:00",
+    "https://www.jiemian.com/article/15428004.html": "2026-12-09T12:40:35+00:00",
+    "https://www.jiemian.com/article/15426704.html": "2026-12-09T12:40:35+00:00",
+    "https://www.jiemian.com/article/15426592.html": "2026-12-09T12:40:35+00:00",
+    "https://www.jiemian.com/article/15425877.html": "2026-12-09T12:40:35+00:00",
+    "https://www.jiemian.com/article/15426131.html": "2026-12-09T12:40:35+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911695.shtml": "2026-12-09T12:40:35+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911697.shtml": "2026-12-09T12:40:35+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911699.shtml": "2026-12-09T12:40:35+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911700.shtml": "2026-12-09T12:40:35+00:00",
+    "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_09_911709.shtml": "2026-12-09T12:40:35+00:00",
+    "https://www.chunichi.co.jp/article/1351317": "2026-12-09T12:40:35+00:00",
+    "https://www.chunichi.co.jp/article/1351297": "2026-12-09T12:40:35+00:00",
+    "https://www.chunichi.co.jp/article/1350951": "2026-12-09T12:40:35+00:00",
+    "https://www.chunichi.co.jp/article/1351255": "2026-12-09T12:40:35+00:00",
+    "https://www.sankei.com/article/20261209-BUFAE2NHBNK27JQJNDONWNNHWI/": "2026-12-09T12:40:35+00:00",
+    "https://www.sankei.com/article/20261209-SV2SFU235FJW5CSWKCNKR7WAXE/": "2026-12-09T12:40:35+00:00",
+    "https://www.sankei.com/article/20261209-TLR4SYZEDRKAZLFWB73I23O5UY/": "2026-12-09T12:40:35+00:00",
+    "https://www.sankei.com/article/20261209-VDBMFZWU35MG3KI3L7RYFVY45I/": "2026-12-09T12:40:35+00:00",
+    "https://www.sankei.com/article/20261209-HBW4YP3MIRMHPMRGHXEFVHEU2I/": "2026-12-09T12:40:35+00:00",
+    "https://www.sankei.com/article/20261209-CCXZ7MCZS5LXHN4VR54PH2FJSM/": "2026-12-09T12:40:35+00:00",
+    "https://www.caixin.com/2026-12-09/102513737.html": "2026-12-09T12:40:35+00:00",
+    "https://china.caixin.com/2026-12-09/102513727.html": "2026-12-09T12:40:35+00:00",
+    "https://finance.caixin.com/2026-12-09/102513721.html": "2026-12-09T12:40:35+00:00",
+    "https://www.caixin.com/2026-12-09/102513716.html": "2026-12-09T12:40:35+00:00",
+    "https://www.caixin.com/2026-12-09/102513715.html": "2026-12-09T12:40:35+00:00",
+    "https://china.caixin.com/2026-12-09/102513693.html": "2026-12-09T12:40:35+00:00",
+    "https://www.caixin.com/2026-12-09/102513689.html": "2026-12-09T12:40:35+00:00",
+    "https://finance.caixin.com/2026-12-09/102513682.html": "2026-12-09T12:40:35+00:00",
+    "https://china.caixin.com/2026-12-09/102513661.html": "2026-12-09T12:40:35+00:00",
+    "https://international.caixin.com/2026-12-09/102513655.html": "2026-12-09T12:40:35+00:00",
+    "https://www.cna.com.tw/news/asoc/202612090218.aspx": "2026-12-09T12:40:35+00:00",
+    "https://www.cna.com.tw/news/ahel/202612090316.aspx": "2026-12-09T12:40:35+00:00",
+    "https://www.cna.com.tw/news/afe/202612090317.aspx": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD93TSFVD9UHBI011M.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD93PM9VD9UCVL02YM.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD9340TVD9UGTB002M.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD933TTVD9ULOB00SM.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD93GJRVD9UTFL00ZM.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD93GBJVD9IIPE00KM.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD935C7VD9PIHB005M.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD92W9ZVD9OXIE02TM.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD92QXLVD9UDCB001M.html": "2026-12-09T12:40:35+00:00",
+    "https://www.asahi.com/articles/ASVD92T7XVD9OXIE00YM.html": "2026-12-09T12:40:35+00:00",
+    "https://news.cctv.com/2026/12/09/ARTIwOohUyX9wtlGerJV7JXk261209.shtml": "2026-12-09T12:40:35+00:00",
+    "https://news.cctv.com/2026/12/08/ARTIpuvdQ3Va3ZVmI0DLEo2d261208.shtml": "2026-12-09T12:40:35+00:00",
+    "https://news.cctv.com/2026/12/09/ARTIzOemUc1Ozx80IaK4WZS7261209.shtml": "2026-12-09T12:40:35+00:00",
+    "https://tv.cctv.com/2026/12/09/VIDEwX0yui12fesAg0tXXnLf261209.shtml": "2026-12-09T12:40:35+00:00",
+    "https://news.cctv.com/2026/12/09/ARTI3IMr8Ijk7M7YXAjwiSh2261209.shtml": "2026-12-09T12:40:35+00:00",
+    "https://tv.cctv.com/2026/12/09/VIDElO788kbtx8YpN9XS5Dz2261209.shtml": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/finance/singapore/story20261209-10130121": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/news/singapore/story20261209-10130236": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/news/singapore/story20261209-10128606": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/news/singapore/story20261209-10126238": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/news/singapore/story20261209-10127312": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/finance/singapore/story20261209-10122548": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/news/china/story20261209-10129630": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/news/world/story20261209-10130336": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/finance/world/story20261209-10129301": "2026-12-09T12:40:35+00:00",
+    "https://www.zaobao.com.sg/news/singapore/story20261209-10126969": "2026-12-09T12:40:35+00:00",
+    "https://www.autonews.com/volkswagen/audi/an-audi-georgia-plant-timeline-1209/": "2026-12-09T12:40:35+00:00",
+    "https://www.autonews.com/volkswagen/porsche/an-porsche-us-outlook-1209/": "2026-12-09T12:40:35+00:00",
+    "https://www.autonews.com/hyundai/an-hyundai-kia-korea-ev-factory-expansion-1209/": "2026-12-09T12:40:35+00:00",
+    "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal": "2026-12-09T13:55:27+00:00",
+    "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china": "2026-12-09T13:55:27+00:00",
+    "https://www.newsweek.com/power-grid-map-wyoming-intertie-energy-doe-loan-12807625": "2026-12-09T13:55:27+00:00",
+    "https://www.newsweek.com/barack-obama-puts-anti-ice-song-on-his-favorite-music-list-12807482": "2026-12-09T13:55:27+00:00",
+    "https://www.newsweek.com/supreme-court-hears-challenge-to-trumps-third-country-deportations-12806429": "2026-12-09T13:55:27+00:00",
+    "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research": "2026-12-09T13:55:27+00:00",
+    "https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot-a-b4f37b6c-4c75-48de-87e9-26c3d93717c3#ref=rss": "2026-12-09T13:55:27+00:00",
+    "https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss": "2026-12-09T13:55:27+00:00",
+    "https://www.spiegel.de/sport/fussball/christian-eriksen-daenemarks-rekordnationalspieler-verkuendet-karriereende-a-84e1b473-a357-4bb1-b855-0ed546252941#ref=rss": "2026-12-09T13:55:27+00:00",
+    "https://www.jiji.com/jc/article?k=2026120901316&g=soc&m=rss": "2026-12-09T13:55:27+00:00",
+    "https://www.jiji.com/jc/article?k=2026120901330&g=soc&m=rss": "2026-12-09T13:55:27+00:00",
+    "https://udn.com/news/story/7270/9930637": "2026-12-09T13:55:27+00:00",
+    "https://udn.com/news/story/7314/9930588": "2026-12-09T13:55:27+00:00",
+    "https://udn.com/news/story/7240/9930630": "2026-12-09T13:55:27+00:00",
+    "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/": "2026-12-09T13:55:27+00:00",
+    "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/": "2026-12-09T13:55:27+00:00",
+    "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/": "2026-12-09T13:55:27+00:00",
+    "https://dev.to/haseebhussainwriter/gitbook-vs-process-street-for-n8n-template-docs-2026-which-one-do-you-actually-need-5aai": "2026-12-09T13:55:27+00:00",
+    "https://dev.to/emmahelpsahmed/building-a-573-page-multilingual-directory-as-static-html-2g4m": "2026-12-09T13:55:27+00:00",
+    "https://dev.to/betproof/plinko-risk-levels-and-the-binomial-distribution-in-code-34ph": "2026-12-09T13:55:27+00:00",
+    "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/": "2026-12-09T13:55:27+00:00",
+    "https://www.fastcompany.com/91655460/is-my-401k-safe-principal-financial-outage-and-lack-of-communication-pushes-customers-to-the-brink": "2026-12-09T13:55:27+00:00",
+    "https://www.fastcompany.com/91652723/what-gaming-knows-about-belonging-that-brands-forgot": "2026-12-09T13:55:27+00:00",
+    "https://www.fastcompany.com/91655434/spotify-layoffs-today-jobs-slashed-as-bosses-boast-of-user-growth": "2026-12-09T13:55:27+00:00",
+    "https://news.web.nhk/newsweb/na/nd-20261209de89297": "2026-12-09T13:55:27+00:00",
+    "https://news.web.nhk/newsweb/na/nd-20261209de89293": "2026-12-09T13:55:27+00:00",
+    "https://money.udn.com/money/story/5612/9930630": "2026-12-09T13:55:27+00:00",
+    "https://money.udn.com/money/story/5612/9930618": "2026-12-09T13:55:27+00:00",
+    "https://money.udn.com/money/story/5612/9930617": "2026-12-09T13:55:27+00:00",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5": "2026-12-09T13:55:27+00:00",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5": "2026-12-09T13:55:27+00:00",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5": "2026-12-09T13:55:27+00:00",
+    "https://www.bloomberg.com/news/videos/2026-12-09/pence-is-asked-if-he-s-running-for-president-in-2028-video": "2026-12-09T13:55:27+00:00",
+    "https://www.bloomberg.com/news/articles/2026-12-09/eu-chiefs-plan-to-meet-china-s-xi-at-g20-as-trade-tensions-grow": "2026-12-09T13:55:27+00:00",
+    "https://www.bloomberg.com/news/articles/2026-12-09/eu-targets-china-and-us-with-robust-new-trade-defense-powers": "2026-12-09T13:55:27+00:00",
+    "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1": "2026-12-09T13:55:27+00:00",
+    "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1": "2026-12-09T13:55:27+00:00",
+    "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/": "2026-12-09T13:55:27+00:00",
+    "https://www.cbsnews.com/news/uk-iran-war-spying-man-charged-foreign-office/": "2026-12-09T13:55:27+00:00",
+    "https://thehill.com/opinion/international/6266348-cia-warns-cuba-maduro-fate/": "2026-12-09T13:55:27+00:00",
+    "https://thehill.com/homenews/administration/6268019-donald-trump-reaction-steven-cheung-white-house-departure/": "2026-12-09T13:55:27+00:00",
+    "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/": "2026-12-09T13:55:27+00:00",
+    "https://www.bbc.com/news/articles/cq5y1e6x3dzxo": "2026-12-09T13:55:27+00:00",
+    "https://www.bbc.com/news/live/ckregpdyj9wpt": "2026-12-09T13:55:27+00:00",
+    "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/": "2026-12-09T13:55:27+00:00",
+    "https://www.washingtonpost.com/politics/2026/12/09/andrew-clyde-elected-chair-house-freedom-caucus/": "2026-12-09T13:55:27+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/200/292000c": "2026-12-09T13:55:27+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/040/246000c": "2026-12-09T13:55:27+00:00",
+    "https://www.nikkei.com/article/DGXZQOUB0913A0Z01C26A2000000/": "2026-12-09T13:55:27+00:00",
+    "https://www.nikkei.com/article/DGXZQOUD0924J0Z01C26A2000000/": "2026-12-09T13:55:27+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911763.shtml": "2026-12-09T13:55:27+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911764.shtml": "2026-12-09T13:55:27+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911765.shtml": "2026-12-09T13:55:27+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911766.shtml": "2026-12-09T13:55:27+00:00",
+    "https://www.guancha.cn/ZhengZhi/2026_12_09_911767.shtml": "2026-12-09T13:55:27+00:00",
+    "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_09_911769.shtml": "2026-12-09T13:55:27+00:00",
+    "https://www.sankei.com/article/20261209-CBD6MND7Q5ILZOKX5MX4EYX4JQ/": "2026-12-09T13:55:27+00:00",
+    "https://www.sankei.com/article/20261209-TE2OX7JUZ5NZPJXNQIHIJWFSM4/": "2026-12-09T13:55:27+00:00",
+    "https://www.sankei.com/article/20261209-UUJQZSG4WBKOFAHSD4QYUOXHAY/": "2026-12-09T13:55:27+00:00",
+    "https://www.caixin.com/2026-12-09/102513750.html": "2026-12-09T13:55:27+00:00",
+    "https://www.caixin.com/2026-12-09/102513743.html": "2026-12-09T13:55:27+00:00",
+    "https://www.cna.com.tw/news/acul/202612090337.aspx": "2026-12-09T13:55:27+00:00",
+    "https://www.cna.com.tw/news/aopl/202612090339.aspx": "2026-12-09T13:55:27+00:00",
+    "https://www.asahi.com/articles/ASVD941DSVD9IIPE009M.html": "2026-12-09T13:55:27+00:00",
+    "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask": "2026-12-09T14:08:52+00:00",
+    "https://www.theguardian.com/tv-and-radio/2026/dec/10/who-the-hell-is-hamish-review-paramount-dominic-cooper-claire-van-der-boom": "2026-12-09T14:08:52+00:00",
+    "https://www.theguardian.com/fashion/2026/dec/09/jess-cartner-morley-on-fashion-necklaces-are-back-and-things-are-getting-messy": "2026-12-09T14:08:52+00:00",
+    "https://www.newsweek.com/good-life-christmas-toys-parents-guide-12804724": "2026-12-09T14:08:52+00:00",
+    "https://www.newsweek.com/canada-new-foreign-policy-strained-relations-us-trump-12807987": "2026-12-09T14:08:52+00:00",
+    "https://www.spiegel.de/reise/schlittschuhlaufen-das-sind-die-schoensten-eisbahnen-in-deutschland-oesterreich-und-der-schweiz-a-09f4b0e7-c411-429f-878d-f21c23b10d52#ref=rss": "2026-12-09T14:08:52+00:00",
+    "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv": "2026-12-09T14:08:52+00:00",
+    "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/": "2026-12-09T14:08:52+00:00",
+    "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/": "2026-12-09T14:08:52+00:00",
+    "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/": "2026-12-09T14:08:52+00:00",
+    "https://www.wired.com/review/amazon-bee-eclipse/": "2026-12-09T14:08:52+00:00",
+    "https://dev.to/olha_ferendovych/can-you-trust-the-financial-data-chatgpt-gives-you-a-practical-look-at-mcp-19m0": "2026-12-09T14:08:52+00:00",
+    "https://dev.to/nabhaas/oci-measuring-autonomous-database-cpu-performance-via-sql-scripts-3af6": "2026-12-09T14:08:52+00:00",
+    "https://dev.to/onaeiuspkz/claw-code-starts-project-mcp-commands-before-trust-is-decided-2j1": "2026-12-09T14:08:52+00:00",
+    "https://www.bloomberg.com/news/articles/2026-12-09/armenia-eyes-2027-vote-to-choose-between-eu-and-russia-led-bloc": "2026-12-09T14:08:52+00:00",
+    "https://www.bloomberg.com/news/videos/2026-12-09/harker-says-he-d-ignore-any-advice-from-trump-video": "2026-12-09T14:08:52+00:00",
+    "https://www.bloomberg.com/news/articles/2026-12-09/greenland-leader-says-us-must-rebuild-trust-as-base-talks-begin": "2026-12-09T14:08:52+00:00",
+    "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1": "2026-12-09T14:08:52+00:00",
+    "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/": "2026-12-09T14:08:52+00:00",
+    "https://thehill.com/regulation/court-battles/6268057-listen-live-donald-trump-deportation-agenda-supreme-court-arguments/": "2026-12-09T14:08:52+00:00",
+    "https://thehill.com/opinion/white-house/6266413-trump-tiktok-slush-fund/": "2026-12-09T14:08:52+00:00",
+    "https://www.bbc.com/news/articles/c54gn4yvp32jo": "2026-12-09T14:08:52+00:00",
+    "https://www.bbc.com/news/articles/cwlympel47pjo": "2026-12-09T14:08:52+00:00",
+    "https://www.wsj.com/articles/federal-reserve-interest-rate-voters-ccec114d": "2026-12-09T14:08:52+00:00",
+    "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87": "2026-12-09T14:08:52+00:00",
+    "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f": "2026-12-09T14:08:52+00:00",
+    "https://www.wsj.com/politics/aoc-makes-her-move-who-will-be-next-bf1dc419": "2026-12-09T14:08:52+00:00",
+    "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304": "2026-12-09T14:08:52+00:00",
+    "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/31edd0cb82924098b464be5ed0a19df8/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/38143e9f024e4091b98021f509e7d1b1/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/e8670ab5b61841d2bcd63ea24f6e5dfc/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/75f78f45d6624475a4ff6baf983ce5c2/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/a58fe39b91a94d40a57f97924ed8831c/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/7a1b8dc38fef4c689adc464b837c9427/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/ff2d1679560246f4b7968bc0ef1cc966/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/5098cc5c8afb4d36b126c5f4ed767e9b/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/1fcc3b23848b4b1db11198361bdaf50d/c.html": "2026-12-09T14:08:52+00:00",
+    "http://www.xinhuanet.com/20261209/c4d903554f3f4f4991f1e6599c0d092d/c.html": "2026-12-09T14:08:52+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/010/323000c": "2026-12-09T14:08:52+00:00",
+    "https://mainichi.jp/articles/20261209/k00/00m/010/321000c": "2026-12-09T14:08:52+00:00",
+    "https://mainichi.jp/premier/business/articles/20261206/biz/00m/020/005000c": "2026-12-09T14:08:52+00:00",
+    "https://mainichi.jp/articles/20261202/k00/00m/030/141000c": "2026-12-09T14:08:52+00:00",
+    "https://www.nikkei.com/article/DGXZQOGR098A80Z01C26A2000000/": "2026-12-09T14:08:52+00:00",
+    "https://www.cna.com.tw/news/aspt/202612090343.aspx": "2026-12-09T14:08:52+00:00",
+    "https://www.cna.com.tw/news/aopl/202612090342.aspx": "2026-12-09T14:08:52+00:00",
+    "https://www.zaobao.com.sg/news/singapore/story20261209-10130476": "2026-12-09T14:08:52+00:00",
+    "https://www.zaobao.com.sg/news/china/story20261209-10130339": "2026-12-09T14:08:52+00:00",
+    "https://www.zaobao.com.sg/news/china/story20261209-10128382": "2026-12-09T14:08:52+00:00",
+    "https://www.autonews.com/rivian/an-rivian-seeks-to-match-tesla-self-driving-tech-1209/": "2026-12-09T14:08:52+00:00"
   }
 }

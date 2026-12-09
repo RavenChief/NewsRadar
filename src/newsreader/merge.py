@@ -91,9 +91,19 @@ def _bypass_headers(url):
         })
     return base
 
+def safe_url(url):
+    """把 URL 里的非 ASCII 字符（如人民网 path 里的 ·）转成百分号编码，
+    保留 URL 结构字符。否则 http.client 会对 request line 做 encode('ascii')
+    直接抛 UnicodeEncodeError，导致整批抓取中断。"""
+    if not url:
+        return url
+    return quote(url, safe=":/?#[]@!$&'()*+,;=%~._-")
+
+
 def fetch_bytes(url, timeout=15):
     """策略 A: 带 BPC headers 的 Chrome UA"""
     headers = _bypass_headers(url)
+    url = safe_url(url)
     for i in range(2):
         try:
             req = Request(url, headers=headers)
@@ -103,7 +113,7 @@ def fetch_bytes(url, timeout=15):
                     try: raw = gzip.decompress(raw)
                     except: pass
                 return raw, (r.headers.get_content_charset() or "")
-        except (HTTPError, URLError, TimeoutError, ssl.SSLError):
+        except Exception:  # 含 RemoteDisconnected/ConnectionReset 等网络瞬断；与策略 B/C/D/E 一致
             time.sleep(0.8)
     return b"", ""
 
@@ -112,7 +122,7 @@ def fetch_bytes_alt(url, ua_idx=1, timeout=15):
     try:
         headers = _bypass_headers(url)
         headers["User-Agent"] = UAS[ua_idx % len(UAS)]
-        req = Request(url, headers=headers)
+        req = Request(safe_url(url), headers=headers)
         with urlopen(req, timeout=timeout) as r:
             raw = r.read()
             if r.headers.get("Content-Encoding") in ("gzip", "br"):
@@ -149,7 +159,7 @@ def fetch_archive(url, timeout=20):
         snap = data.get("archived_snapshots", {}).get("closest", {})
         if snap.get("available"):
             snap_url = snap["url"]
-            with urlopen(Request(snap_url, headers=_bypass_headers(url)), timeout=timeout) as r:
+            with urlopen(Request(safe_url(snap_url), headers=_bypass_headers(url)), timeout=timeout) as r:
                 raw = r.read()
                 if r.headers.get("Content-Encoding") in ("gzip", "br"):
                     try: raw = gzip.decompress(raw)
