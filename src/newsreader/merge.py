@@ -8,6 +8,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen, ProxyHandler, build_opener, install_opener
 
 from newsreader.core import DEFAULT_PROXY, configure_proxy
+from newsreader import incremental
 
 # ========== 代理配置 ==========
 # 设环境变量让 urllib / subprocess 都走 GeLink
@@ -251,6 +252,8 @@ def main(argv=None):
     ap.add_argument("--per-source", type=int, default=3)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--out", default="daily-digest")
+    ap.add_argument("--no-incremental", action="store_true",
+                    help="关闭增量去重，退回全量采集（原逻辑）")
     a = ap.parse_args(argv)
 
     items = load("rss-digest.json", "RSS") + load("list-digest.json", "列表")
@@ -263,6 +266,23 @@ def main(argv=None):
         seen.add(k)
         merged.append(it)
     print(f"合并 {len(items)} 条 → 去重后 {len(merged)} 条（重复 {dup}）", file=sys.stderr)
+
+    # === 增量判定（在每源截断之前，避免新稿被同源旧稿挤掉）===
+    inc_state = None
+    fetch_at = incremental.now_utc()
+    if not a.no_incremental:
+        inc_state = incremental.load_state()
+        baseline_n = incremental.build_initial_baseline(inc_state)
+        if baseline_n:
+            print(f"  首次基线：以 content.json 建 {baseline_n} 条 url 记录", file=sys.stderr)
+        inc_stats: dict = {}
+        merged = incremental.judge_items(merged, inc_state, fetch_at=fetch_at, stats=inc_stats)
+        print(f"  增量判定：有期新 {inc_stats['l1_new']} / 有期旧 {inc_stats['l1_old']} / "
+              f"无期新 {inc_stats['l2_new']} / 无期重 {inc_stats['l2_dup']} / "
+              f"连载判重 {inc_stats['l3_dup']}（14B 调用 {inc_stats['l3_calls']}）", file=sys.stderr)
+        print(f"  → 新增 {len(merged)} 条进入抓取", file=sys.stderr)
+    else:
+        print("  --no-incremental：跳过增量判定，全量抓取", file=sys.stderr)
 
     # 每个来源按 时间(有则新到旧) → 页面顺序 取前 N
     picked, buckets = [], {}
@@ -400,6 +420,11 @@ def main(argv=None):
 
     json.dump(picked, open(a.out + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(a.out + ".md", "w", encoding="utf-8").write("\n".join(md))
+
+    # 采集产物写出成功后才提交水位（避免采集失败丢掉「昨天抓过」的记录）
+    if inc_state is not None:
+        incremental.commit_fetch(inc_state, fetch_at)
+        print(f"  水位已提交：{incremental.iso(fetch_at)}", file=sys.stderr)
 
     bad = [i for i in picked if i["body_status"] != "ok"]
     print("\n" + " = " * 16)
