@@ -2644,11 +2644,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://www.xinhuanet.com/20261209/1c3b95e3783f4656a1efea24d5ba7b4b/c.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c129",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c130",
@@ -2745,11 +2746,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://pic.people.com.cn/n1/2026/1120/c426981-40837847.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c134",
-      "eventSize": 5
+      "eventSize": 5,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c135",
@@ -2765,11 +2767,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://pic.people.com.cn/n1/2026/1120/c426981-40837845.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c134",
-      "eventSize": 5
+      "eventSize": 5,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c136",
@@ -2785,11 +2788,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://pic.people.com.cn/n1/2026/1120/c426981-40837848.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c134",
-      "eventSize": 5
+      "eventSize": 5,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c137",
@@ -2825,11 +2829,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.jiemian.com/article/15418779.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c138",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c139",
@@ -2845,11 +2850,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.jiemian.com/article/15419816.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c139",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c140",
@@ -2865,11 +2871,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.jiemian.com/article/15423771.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c140",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c141",
@@ -3045,11 +3052,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.caixin.com/2026-12-09/102513402.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c149",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c150",
@@ -3085,11 +3093,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://opinion.caixin.com/2026-12-09/102513414.html",
-      "time": null,
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c151",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c152",
@@ -3965,11 +3974,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://www.xinhuanet.com/20261209/b8698cdc280f4b588984cb2d66f6376d/c.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c195",
-      "eventSize": 3
+      "eventSize": 3,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c196",
@@ -4225,11 +4235,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://politics.people.com.cn/n1/2026/1120/c1024-40837273.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c208",
-      "eventSize": 4
+      "eventSize": 4,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c209",
@@ -4245,11 +4256,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://politics.people.com.cn/n1/2026/1119/c1024-40837188.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c209",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c210",
@@ -4265,11 +4277,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://politics.people.com.cn/n1/2026/1120/c461001-40837281.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c208",
-      "eventSize": 4
+      "eventSize": 4,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c211",
@@ -4285,11 +4298,12 @@
       "heat": 1,
       "multi": false,
       "url": "http://politics.people.com.cn/n1/2026/1120/c1024-40837277.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c208",
-      "eventSize": 4
+      "eventSize": 4,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c212",
@@ -4605,11 +4619,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.jiemian.com/article/15424769.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c195",
-      "eventSize": 3
+      "eventSize": 3,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c228",
@@ -4625,11 +4640,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.jiemian.com/article/15426297.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c228",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c229",
@@ -4665,11 +4681,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.jiemian.com/article/15425057.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c195",
-      "eventSize": 3
+      "eventSize": 3,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c231",
@@ -4785,11 +4802,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.guancha.cn/jiangyuzhou/2026_12_09_911540.shtml",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c236",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c237",
@@ -4805,11 +4823,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.guancha.cn/JefferySachs/2026_12_09_911422.shtml",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c237",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c238",
@@ -5125,11 +5144,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://finance.caixin.com/2026-12-09/102513529.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c253",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c254",
@@ -5185,11 +5205,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://www.caixin.com/2026-12-09/102513498.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c256",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c257",
@@ -5225,11 +5246,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://economy.caixin.com/2026-12-09/102513447.html",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c258",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c259",
@@ -5605,11 +5627,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://news.cctv.com/2026/12/07/ARTIMaFiJPGvNQxzs65XI5tH261207.shtml",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c208",
-      "eventSize": 4
+      "eventSize": 4,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c278",
@@ -5625,11 +5648,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://news.cctv.com/2026/12/08/ARTI9BzBw2L4p9KetbLQIfH8261208.shtml",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c278",
-      "eventSize": 1
+      "eventSize": 1,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c279",
@@ -5645,11 +5669,12 @@
       "heat": 1,
       "multi": false,
       "url": "https://news.cctv.com/2026/12/08/ARTIjaKF8BB1lHPcpDb4LLbe261208.shtml",
-      "time": "",
-      "included": false,
+      "time": "2026-12-09T08:00:00+08:00",
+      "included": true,
       "order": 9999,
       "eventId": "c279",
-      "eventSize": 2
+      "eventSize": 2,
+      "_time_filled": "batch-include-cn"
     },
     {
       "id": "c280",
@@ -6210,13 +6235,604 @@
       "order": 9999,
       "eventId": "c307",
       "eventSize": 1
+    },
+    {
+      "id": "c308",
+      "title": "杰丝·卡特纳-莫尔利谈时尚：项链回归——局面变得复杂了",
+      "titleEn": "Jess Cartner-Morley on fashion: necklaces are back – and things are getting messy",
+      "summary": "Earrings haven’t gone away, but necklaces are now the main event – whether that’s one statement piece or a tangle of chains Earrings have been the leading ladies of the jewellery box for a&nbsp;decade. Necklaces",
+      "sources": [
+        "The Guardian 卫报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.theguardian.com/fashion/2026/dec/09/jess-cartner-morley-on-fashion-necklaces-are-back-and-things-are-getting-messy",
+      "time": "2026-12-09T14:00:41+00:00",
+      "included": false,
+      "order": 308
+    },
+    {
+      "id": "c309",
+      "title": "汉密什到底是谁？评论——多米尼克·库珀在这一扣人心弦的真实犯罪系列中散发出油腻的魅力",
+      "titleEn": "Who the Hell is Hamish? review – Dominic Cooper exudes oily charisma in this engrossing true crime series",
+      "summary": "Inspired by the story of convicted fraudster Hamish McLaren, this six-parter simmers with uncomfortable energy and really ramps up as the walls close in Ah yes, the eternal appeal of the con artist story! There",
+      "sources": [
+        "The Guardian 卫报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/who-the-hell-is-hamish-review-paramount-dominic-cooper-claire-van-der-boom",
+      "time": "2026-12-09T14:00:42+00:00",
+      "included": false,
+      "order": 309
+    },
+    {
+      "id": "c310",
+      "title": "澳大利亚实施“世界领先”的社交媒体禁令一年了，发生了什么变化？这取决于你问谁",
+      "titleEn": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+      "summary": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered Addison Grant hasn’t thought about Australia’s under-16s social media ban in the past fe",
+      "sources": [
+        "The Guardian 卫报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+      "time": "2026-12-09T14:00:42+00:00",
+      "included": false,
+      "order": 310
+    },
+    {
+      "id": "c311",
+      "title": "加拿大公布新的外交政策应对与美国紧张关系",
+      "titleEn": "Canada Unveils New Foreign Policy Amid Strained Relations With US",
+      "summary": "Canada has unveiled a sweeping new foreign policy strategy aimed at reducing its dependence on any single international partner.",
+      "sources": [
+        "Newsweek 新闻周刊"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.newsweek.com/canada-new-foreign-policy-strained-relations-us-trump-12807987",
+      "time": "2026-12-09T13:56:07+00:00",
+      "included": false,
+      "order": 311
+    },
+    {
+      "id": "c312",
+      "title": "滑冰：德国、奥地利和瑞士最美的冰场",
+      "titleEn": "Schlittschuhlaufen: Das sind die schönsten Eisbahnen in Deutschland, Österreich und der Schweiz",
+      "summary": "Sie lieben das Gleiten und das Zischen von Kufen beim Vollbremsen. Aber halten Sie auch Balance, wenn die Aussicht ein gewisses Ablenkungspotenzial hat? Dann führen wir Sie hier auf bezauberndes Glatteis.",
+      "sources": [
+        "Der Spiegel 明镜（德国）"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.spiegel.de/reise/schlittschuhlaufen-das-sind-die-schoensten-eisbahnen-in-deutschland-oesterreich-und-der-schweiz-a-09f4b0e7-c411-429f-878d-f21c23b10d52#ref=rss",
+      "time": "2026-12-09T13:56:00+00:00",
+      "included": false,
+      "order": 312
+    },
+    {
+      "id": "c313",
+      "title": "里维安发布D2，一款专为优步网络打造的机器人出租车",
+      "titleEn": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+      "summary": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its a",
+      "sources": [
+        "The Verge"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+      "time": "2026-12-09T14:07:22+00:00",
+      "included": false,
+      "order": 313
+    },
+    {
+      "id": "c314",
+      "title": "里维安应对特斯拉FSD的功能解锁了优步的投资",
+      "titleEn": "Rivian&#8217;s answer to Tesla FSD unlocks an investment from Uber",
+      "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle nav",
+      "sources": [
+        "TechCrunch"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "time": "2026-12-09T14:00:00+00:00",
+      "included": false,
+      "order": 314
+    },
+    {
+      "id": "c315",
+      "title": "亚马逊这款小巧的粉红色设备监听了我的对话四天，也监听了其他人的对话",
+      "titleEn": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else&#8217;s, too",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "sources": [
+        "TechCrunch"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "time": "2026-12-09T14:00:00+00:00",
+      "included": false,
+      "order": 315
+    },
+    {
+      "id": "c316",
+      "title": "亚马逊蜂 eclipse review：AI 记事助手",
+      "titleEn": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
+      "sources": [
+        "Wired"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.wired.com/review/amazon-bee-eclipse/",
+      "time": "2026-12-09T14:00:00+00:00",
+      "included": false,
+      "order": 316
+    },
+    {
+      "id": "c317",
+      "title": "英国计划斥资1.2亿英镑武装警察",
+      "titleEn": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "summary": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.",
+      "sources": [
+        "Wired"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "time": "2026-12-09T14:02:25+00:00",
+      "included": false,
+      "order": 317
+    },
+    {
+      "id": "c318",
+      "title": "claw-code启动MCP命令项目前决定信任问题",
+      "titleEn": "claw-code starts project MCP commands before trust is decided",
+      "summary": "claw-code starts project MCP commands before trust is decided CVE-2026-128115 affects claw-code versions 0.1.11 through 0.1.16. The tool reads stdio MCP server definitions from project-controlled configurat",
+      "sources": [
+        "Dev.to"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://dev.to/onaeiuspkz/claw-code-starts-project-mcp-commands-before-trust-is-decided-2j1",
+      "time": "2026-12-09T14:01:34+00:00",
+      "included": false,
+      "order": 318
+    },
+    {
+      "id": "c319",
+      "title": "OCI—使用SQL脚本衡量自治数据库CPU性能",
+      "titleEn": "OCI - Measuring Autonomous Database CPU Performance via SQL scripts",
+      "summary": "{Abhilash Kumar Bhattaram : Follow on LinkedIn} <h2",
+      "sources": [
+        "Dev.to"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://dev.to/nabhaas/oci-measuring-autonomous-database-cpu-performance-via-sql-scripts-3af6",
+      "time": "2026-12-09T14:01:35+00:00",
+      "included": false,
+      "order": 319
+    },
+    {
+      "id": "c320",
+      "title": "你能信任ChatGPT提供的财务数据吗？MCP实战分析",
+      "titleEn": "Can You Trust the Financial Data ChatGPT Gives You? A Practical Look at MCP",
+      "summary": "Ask ChatGPT to compare the financial performance of three public companies, and within seconds you can get a detailed table, charts, methodology notes, and links to the original sources. It looks like a finishe",
+      "sources": [
+        "Dev.to"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://dev.to/olha_ferendovych/can-you-trust-the-financial-data-chatgpt-gives-you-a-practical-look-at-mcp-19m0",
+      "time": "2026-12-09T14:02:19+00:00",
+      "included": false,
+      "order": 320
+    },
+    {
+      "id": "c321",
+      "title": "格陵兰领导人表示美国必须重建信任作为基地会谈开始之际",
+      "titleEn": "Greenland Leader Says US Must Rebuild Trust as Base Talks Begin",
+      "summary": "Greenland’s leader said rebuilding trust with the US will take time as talks start on expanding the American military presence on the Arctic island almost a year after a diplomatic crisis took NATO to the brink.",
+      "sources": [
+        "Bloomberg 彭博"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/greenland-leader-says-us-must-rebuild-trust-as-base-talks-begin",
+      "time": "2026-12-09T13:58:51+00:00",
+      "included": false,
+      "order": 321
+    },
+    {
+      "id": "c322",
+      "title": "哈克尔说他会忽略任何特朗普的建议",
+      "titleEn": "Harker Says He'd Ignore Any Advice From Trump",
+      "summary": "Former Philadelphia Fed President Patrick Harker says if he was still on the FOMC and President Donald Trump sent a letter calling for lower interest rates, he would ignore it. Harker expects to see a lot of divergence i",
+      "sources": [
+        "Bloomberg 彭博"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/harker-says-he-d-ignore-any-advice-from-trump-video",
+      "time": "2026-12-09T13:59:47+00:00",
+      "included": false,
+      "order": 322
+    },
+    {
+      "id": "c323",
+      "title": "亚美尼亚展望2027年投票选择加入欧盟或俄罗斯主导的集团",
+      "titleEn": "Armenia Eyes 2027 Vote to Choose Between EU and Russia-led Bloc",
+      "summary": "Armenia will hold a referendum next year on whether to pursue European Union membership or remain in a Russian-led economic bloc, putting a pivotal geopolitical choice to voters.",
+      "sources": [
+        "Bloomberg 彭博"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/armenia-eyes-2027-vote-to-choose-between-eu-and-russia-led-bloc",
+      "time": "2026-12-09T14:00:28+00:00",
+      "included": false,
+      "order": 323
+    },
+    {
+      "id": "c324",
+      "title": "新西兰最高法院裁定其气候计划“违法”",
+      "titleEn": "Top New Zealand court finds its climate plans are ‘unlawful’",
+      "summary": "Judgment cites cases in UK and Ireland as courts around the world are drawn into policy fights",
+      "sources": [
+        "Financial Times 金融时报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
+      "time": "2026-12-09T13:58:55+00:00",
+      "included": false,
+      "order": 324
+    },
+    {
+      "id": "c325",
+      "title": "美联储本周三是否会加息",
+      "titleEn": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+      "summary": "With U.S. inflation remaining well above the Fed&#039;s annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
+      "sources": [
+        "CBS News 哥伦比亚广播公司"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+      "time": "2026-12-09T14:00:30+00:00",
+      "included": false,
+      "order": 325
+    },
+    {
+      "id": "c326",
+      "title": "特朗普的 TikTok 储蓄基金将总统职位变成了个人小金库",
+      "titleEn": "Trump’s TikTok slush fund makes the presidency a personal piggy bank",
+      "summary": "With his second-term agenda in tatters and his Republican majority in Congress shattered, President Trump apparently has nothing else to do but steal from the American taxpayer.",
+      "sources": [
+        "The Hill 国会山报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://thehill.com/opinion/white-house/6266413-trump-tiktok-slush-fund/",
+      "time": "2026-12-09T14:00:00+00:00",
+      "included": false,
+      "order": 326
+    },
+    {
+      "id": "c327",
+      "title": "直播收听：特朗普的驱逐行动面临最高法院的重大考验",
+      "titleEn": "Listen live: Trump’s deportation crackdown faces major Supreme Court test",
+      "summary": "The Supreme Court will hear oral arguments Wednesday in a major legal test of President Trump’s immigration crackdown, weighing the administration’s efforts to deport migrants to &#8220;third countries&#8221; where they",
+      "sources": [
+        "The Hill 国会山报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://thehill.com/regulation/court-battles/6268057-listen-live-donald-trump-deportation-agenda-supreme-court-arguments/",
+      "time": "2026-12-09T14:00:00+00:00",
+      "included": false,
+      "order": 327
+    },
+    {
+      "id": "c328",
+      "title": "伯纳姆拒绝排除包括征收家庭税在内的一切选项以资助英国广播公司",
+      "titleEn": "Burnham refuses to rule out options including household levy to fund BBC",
+      "summary": "",
+      "sources": [
+        "BBC News"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.bbc.com/news/articles/cwlympel47pjo",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 328
+    },
+    {
+      "id": "c329",
+      "title": "以色列埃森科特扩大联盟 面对投票与极端正统派达成协议 加迪·埃森科特只需简单多数",
+      "titleEn": "Israel&#x27;s Eisenkot expands coalition ahead of vote with ultra-Orthodox party deal Gadi Eisenkot only needs a simple ",
+      "summary": "",
+      "sources": [
+        "BBC News"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.bbc.com/news/articles/c54gn4yvp32jo",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 329
+    },
+    {
+      "id": "c330",
+      "title": "OpenAI和Anthropic面临大规模转向廉价中文模型的威胁",
+      "titleEn": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "summary": "",
+      "sources": [
+        "Wall Street Journal 华尔街日报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 330
+    },
+    {
+      "id": "c331",
+      "title": "欧洲准备“断路开关”以应对中国进口",
+      "titleEn": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+      "summary": "",
+      "sources": [
+        "Wall Street Journal 华尔街日报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 331
+    },
+    {
+      "id": "c332",
+      "title": "达米安·帕莱塔 | 阿瓦·奥克西奥-科尔特斯采取行动。下一个会是谁？",
+      "titleEn": "Damian Paletta | AOC Makes Her Move. Who Will Be Next?",
+      "summary": "",
+      "sources": [
+        "Wall Street Journal 华尔街日报"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.wsj.com/politics/aoc-makes-her-move-who-will-be-next-bf1dc419",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 332
+    },
+    {
+      "id": "c333",
+      "title": "内蒙古林草碳普惠交易服务平台上线",
+      "titleEn": "内蒙古林草碳普惠交易服务平台上线",
+      "summary": "",
+      "sources": [
+        "新华网"
+      ],
+      "region": "中国大陆",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "http://www.xinhuanet.com/20261209/c4d903554f3f4f4991f1e6599c0d092d/c.html",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 333
+    },
+    {
+      "id": "c334",
+      "title": "香港特区政府成立“香港五年规划督导委员会”",
+      "titleEn": "香港特区政府成立“香港五年规划督导委员会”",
+      "summary": "",
+      "sources": [
+        "新华网"
+      ],
+      "region": "中国大陆",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "http://www.xinhuanet.com/20261209/1fcc3b23848b4b1db11198361bdaf50d/c.html",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 334
+    },
+    {
+      "id": "c335",
+      "title": "“行摄中国”全球赏映暨城市文旅推介活动在洛杉矶开幕",
+      "titleEn": "“行摄中国”全球赏映暨城市文旅推介活动在洛杉矶开幕",
+      "summary": "",
+      "sources": [
+        "新华网"
+      ],
+      "region": "中国大陆",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "http://www.xinhuanet.com/20261209/5098cc5c8afb4d36b126c5f4ed767e9b/c.html",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 335
+    },
+    {
+      "id": "c336",
+      "title": "4 “性爱表演！”晚上有回声。孩子们在“罪恶之城”受到的“惩罚” 12/4 16:00 现场报道",
+      "titleEn": "4 「セックスショー！」響く夜 「罪の街」で子供が受ける「罰」 12/4 16:00 現場ルポ",
+      "summary": "",
+      "sources": [
+        "毎日新聞 Mainichi"
+      ],
+      "region": "日本",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/030/141000c",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 336
+    },
+    {
+      "id": "c337",
+      "title": "了解并受益于您的移动生活：您的秘书将为您安排！？摩托罗拉智能手机“Signature”有趣 12/9 06:30 经济首发",
+      "titleEn": "知ってトクするモバイルライフ 秘書が手配してくれる!?モトローラスマホ「signature」が面白い 12/9 06:30 経済プレミア",
+      "summary": "",
+      "sources": [
+        "毎日新聞 Mainichi"
+      ],
+      "region": "日本",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://mainichi.jp/premier/business/articles/20261206/biz/00m/020/005000c",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 337
+    },
+    {
+      "id": "c338",
+      "title": "政府考虑在紧急情况下允许核武器通过领土；自民党内有些人不同意 12/9 22:58",
+      "titleEn": "政府、緊急時に核の「領域通過」容認を検討 自民党内には異論も 12/9 22:58",
+      "summary": "",
+      "sources": [
+        "毎日新聞 Mainichi"
+      ],
+      "region": "日本",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/010/321000c",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 338
+    },
+    {
+      "id": "c339",
+      "title": "里维安推出受监督自动驾驶技术追赶特斯拉，发布基于R2的无人驾驶出租车服务优步",
+      "titleEn": "Rivian rolls out supervised self-driving tech to catch Tesla, unveils R2-based robotaxi for Uber",
+      "summary": "",
+      "sources": [
+        "Automotive News"
+      ],
+      "region": "欧美",
+      "category": "其他",
+      "keywords": [],
+      "heat": 1,
+      "multi": false,
+      "url": "https://www.autonews.com/rivian/an-rivian-seeks-to-match-tesla-self-driving-tech-1209/",
+      "time": "2026-12-09T14:08:52+00:00",
+      "included": false,
+      "order": 339
     }
   ],
   "sources": [
     {
-      "name": "BBC News",
-      "count": 12,
+      "name": "新华网",
+      "count": 14,
       "region": "欧美"
+    },
+    {
+      "name": "BBC News",
+      "count": 14,
+      "region": "欧美"
+    },
+    {
+      "name": "Wall Street Journal 华尔街日报",
+      "count": 13,
+      "region": "欧美"
+    },
+    {
+      "name": "毎日新聞 Mainichi",
+      "count": 13,
+      "region": "日本"
     },
     {
       "name": "The Washington Post 华盛顿邮报",
@@ -6224,24 +6840,14 @@
       "region": "欧美"
     },
     {
-      "name": "新华网",
+      "name": "Automotive News",
       "count": 11,
-      "region": "中国大陆"
-    },
-    {
-      "name": "Wall Street Journal 华尔街日报",
-      "count": 10,
       "region": "欧美"
     },
     {
       "name": "Time 时代周刊",
       "count": 10,
       "region": "欧美"
-    },
-    {
-      "name": "毎日新聞 Mainichi",
-      "count": 10,
-      "region": "日本"
     },
     {
       "name": "人民网",
@@ -6289,11 +6895,6 @@
       "region": "中国大陆"
     },
     {
-      "name": "Automotive News",
-      "count": 10,
-      "region": "欧美"
-    },
-    {
       "name": "日経クロステック Nikkei XTech",
       "count": 10,
       "region": "日本"
@@ -6310,7 +6911,52 @@
     },
     {
       "name": "CBS News 哥伦比亚广播公司",
+      "count": 7,
+      "region": "欧美"
+    },
+    {
+      "name": "Dev.to",
       "count": 6,
+      "region": "欧美"
+    },
+    {
+      "name": "The Guardian 卫报",
+      "count": 6,
+      "region": "欧美"
+    },
+    {
+      "name": "Bloomberg 彭博",
+      "count": 6,
+      "region": "欧美"
+    },
+    {
+      "name": "Wired",
+      "count": 5,
+      "region": "欧美"
+    },
+    {
+      "name": "The Verge",
+      "count": 5,
+      "region": "日本"
+    },
+    {
+      "name": "The Hill 国会山报",
+      "count": 5,
+      "region": "欧美"
+    },
+    {
+      "name": "TechCrunch",
+      "count": 5,
+      "region": "欧美"
+    },
+    {
+      "name": "Der Spiegel 明镜（德国）",
+      "count": 4,
+      "region": "欧美"
+    },
+    {
+      "name": "Financial Times 金融时报",
+      "count": 4,
       "region": "欧美"
     },
     {
@@ -6319,7 +6965,7 @@
       "region": "日本"
     },
     {
-      "name": "The Verge",
+      "name": "Newsweek 新闻周刊",
       "count": 4,
       "region": "欧美"
     },
@@ -6331,21 +6977,6 @@
     {
       "name": "NPR 美国国家公共广播",
       "count": 4,
-      "region": "欧美"
-    },
-    {
-      "name": "Dev.to",
-      "count": 3,
-      "region": "欧美"
-    },
-    {
-      "name": "The Guardian 卫报",
-      "count": 3,
-      "region": "欧美"
-    },
-    {
-      "name": "Der Spiegel 明镜（德国）",
-      "count": 3,
       "region": "欧美"
     },
     {
@@ -6374,16 +7005,6 @@
       "region": "台湾地区"
     },
     {
-      "name": "Wired",
-      "count": 3,
-      "region": "欧美"
-    },
-    {
-      "name": "Bloomberg 彭博",
-      "count": 3,
-      "region": "欧美"
-    },
-    {
       "name": "Reuters 路透社",
       "count": 3,
       "region": "欧美"
@@ -6394,11 +7015,6 @@
       "region": "日本"
     },
     {
-      "name": "Financial Times 金融时报",
-      "count": 3,
-      "region": "欧美"
-    },
-    {
       "name": "Autocar",
       "count": 3,
       "region": "欧美"
@@ -6407,16 +7023,6 @@
       "name": "MONOist",
       "count": 3,
       "region": "日本"
-    },
-    {
-      "name": "Newsweek 新闻周刊",
-      "count": 3,
-      "region": "欧美"
-    },
-    {
-      "name": "The Hill 国会山报",
-      "count": 3,
-      "region": "欧美"
     },
     {
       "name": "Hacker News",
@@ -6432,11 +7038,6 @@
       "name": "ITmedia",
       "count": 3,
       "region": "日本"
-    },
-    {
-      "name": "TechCrunch",
-      "count": 3,
-      "region": "欧美"
     },
     {
       "name": "The New Yorker 纽约客",

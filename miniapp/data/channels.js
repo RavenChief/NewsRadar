@@ -152,7 +152,7 @@ module.exports = {
   },
   {
    "name": "其他",
-   "count": 21,
+   "count": 30,
    "sources": [
     "Autocar",
     "Bloomberg 彭博",
@@ -168,10 +168,14 @@ module.exports = {
     "The Hill 国会山报",
     "The New Yorker 纽约客",
     "Vox",
+    "人民网",
     "共同通信 Kyodo News",
-    "時事通信 Jiji"
+    "新华网",
+    "時事通信 Jiji",
+    "界面新闻",
+    "财新网"
    ],
-   "sourceCount": 16,
+   "sourceCount": 20,
    "top": [
     {
      "id": "c006",
@@ -686,8 +690,8 @@ module.exports = {
   }
  ],
  "papers": {
-  "total": 32,
-  "sourceCount": 32,
+  "total": 35,
+  "sourceCount": 35,
   "heads": [
    {
     "id": "c071",
@@ -1102,6 +1106,21 @@ module.exports = {
     "keywords": []
    },
    {
+    "id": "c134",
+    "title": "习近平会见澳大利亚总理阿尔巴尼斯",
+    "titleEn": "习近平会见澳大利亚总理阿尔巴尼斯",
+    "summary": "11月20日上午，国家主席习近平在深圳会见了来华出席亚太经合组织领导人非正式会议 的澳大利亚总理阿尔巴尼斯。",
+    "source": "人民网",
+    "sourceList": [
+     "人民网"
+    ],
+    "region": "中国大陆",
+    "time": "2026-12-09T08:00:00+08:00",
+    "url": "http://pic.people.com.cn/n1/2026/1120/c426981-40837847.html",
+    "category": "其他",
+    "keywords": []
+   },
+   {
     "id": "c005",
     "title": "电通集团的八木义博当选国际广告奖“ADFEST 2027”两个部门的评审团主席（Jury President）",
     "titleEn": "電通グループの八木義博が、国際広告賞「adfest 2027」において２部門の審査委員長（Jury President）に選出",
@@ -1148,6 +1167,21 @@ module.exports = {
     "keywords": []
    },
    {
+    "id": "c138",
+    "title": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+    "titleEn": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+    "summary": "豪威集团宣布以84亿元收购一家年营收仅为1.4亿元且持续亏损的公司，此举意在布局 光芯片领域。",
+    "source": "界面新闻",
+    "sourceList": [
+     "界面新闻"
+    ],
+    "region": "中国大陆",
+    "time": "2026-12-09T08:00:00+08:00",
+    "url": "https://www.jiemian.com/article/15418779.html",
+    "category": "其他",
+    "keywords": []
+   },
+   {
     "id": "c013",
     "title": "經長：核二燃料棒移出中 預計年底前提出再運轉計畫",
     "titleEn": "經長：核二燃料棒移出中 預計年底前提出再運轉計畫",
@@ -1175,6 +1209,21 @@ module.exports = {
     "time": "2026-12-09T06:12:06+00:00",
     "url": "https://udn.com/news/story/7266/9929621",
     "category": "社会与民生",
+    "keywords": []
+   },
+   {
+    "id": "c149",
+    "title": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+    "titleEn": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+    "summary": "T早报｜字节跳动调整组织架构，宣布打破BU制，进行组织架构调整。",
+    "source": "财新网",
+    "sourceList": [
+     "财新网"
+    ],
+    "region": "中国大陆",
+    "time": "2026-12-09T08:00:00+08:00",
+    "url": "https://www.caixin.com/2026-12-09/102513402.html",
+    "category": "其他",
     "keywords": []
    }
   ],
@@ -1206,16 +1255,19 @@ module.exports = {
    "The Washington Post 华盛顿邮报",
    "Vox",
    "ZDNet",
+   "人民网",
    "共同通信 Kyodo News",
    "新华网",
    "時事通信 Jiji",
+   "界面新闻",
    "经济日报",
-   "联合报"
+   "联合报",
+   "财新网"
   ]
  },
  "tech": {
-  "total": 35,
-  "sourceCount": 18,
+  "total": 36,
+  "sourceCount": 19,
   "keywords": [],
   "heads": [
    {
@@ -1495,6 +1547,21 @@ module.exports = {
     "url": "https://udn.com/news/story/7240/9929612",
     "category": "科技",
     "keywords": []
+   },
+   {
+    "id": "c149",
+    "title": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+    "titleEn": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+    "summary": "T早报｜字节跳动调整组织架构，宣布打破BU制，进行组织架构调整。",
+    "source": "财新网",
+    "sourceList": [
+     "财新网"
+    ],
+    "region": "中国大陆",
+    "time": "2026-12-09T08:00:00+08:00",
+    "url": "https://www.caixin.com/2026-12-09/102513402.html",
+    "category": "其他",
+    "keywords": []
    }
   ],
   "sources": [
@@ -1515,12 +1582,13 @@ module.exports = {
    "The Washington Post 华盛顿邮报",
    "ZDNet",
    "经济日报",
-   "联合报"
+   "联合报",
+   "财新网"
   ]
  },
  "geo": {
-  "total": 18,
-  "sourceCount": 10,
+  "total": 27,
+  "sourceCount": 13,
   "heads": [
    {
     "id": "c059",
@@ -1622,6 +1690,22 @@ module.exports = {
     "warScore": 1
    },
    {
+    "id": "c134",
+    "title": "习近平会见澳大利亚总理阿尔巴尼斯",
+    "titleEn": "习近平会见澳大利亚总理阿尔巴尼斯",
+    "summary": "11月20日上午，国家主席习近平在深圳会见了来华出席亚太经合组织领导人非正式会议 的澳大利亚总理阿尔巴尼斯。",
+    "source": "人民网",
+    "sourceList": [
+     "人民网"
+    ],
+    "region": "中国大陆",
+    "time": "2026-12-09T08:00:00+08:00",
+    "url": "http://pic.people.com.cn/n1/2026/1120/c426981-40837847.html",
+    "category": "其他",
+    "keywords": [],
+    "warScore": 0
+   },
+   {
     "id": "c059",
     "title": "胡塞武装袭击利雅得王国塔致13人受伤",
     "titleEn": "Houthi attack on Riyadh&#039;s Kingdom Tower wounds 13",
@@ -1655,6 +1739,22 @@ module.exports = {
     "warScore": 1
    },
    {
+    "id": "c138",
+    "title": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+    "titleEn": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+    "summary": "豪威集团宣布以84亿元收购一家年营收仅为1.4亿元且持续亏损的公司，此举意在布局 光芯片领域。",
+    "source": "界面新闻",
+    "sourceList": [
+     "界面新闻"
+    ],
+    "region": "中国大陆",
+    "time": "2026-12-09T08:00:00+08:00",
+    "url": "https://www.jiemian.com/article/15418779.html",
+    "category": "其他",
+    "keywords": [],
+    "warScore": 0
+   },
+   {
     "id": "c013",
     "title": "經長：核二燃料棒移出中 預計年底前提出再運轉計畫",
     "titleEn": "經長：核二燃料棒移出中 預計年底前提出再運轉計畫",
@@ -1685,6 +1785,22 @@ module.exports = {
     "category": "社会与民生",
     "keywords": [],
     "warScore": 0
+   },
+   {
+    "id": "c149",
+    "title": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+    "titleEn": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+    "summary": "T早报｜字节跳动调整组织架构，宣布打破BU制，进行组织架构调整。",
+    "source": "财新网",
+    "sourceList": [
+     "财新网"
+    ],
+    "region": "中国大陆",
+    "time": "2026-12-09T08:00:00+08:00",
+    "url": "https://www.caixin.com/2026-12-09/102513402.html",
+    "category": "其他",
+    "keywords": [],
+    "warScore": 0
    }
   ],
   "sources": [
@@ -1694,15 +1810,48 @@ module.exports = {
    "NPR 美国国家公共广播",
    "Politico",
    "Vox",
+   "人民网",
    "新华网",
    "時事通信 Jiji",
+   "界面新闻",
    "经济日报",
-   "联合报"
+   "联合报",
+   "财新网"
   ],
   "asia": {
-   "total": 8,
-   "sourceCount": 3,
+   "total": 17,
+   "sourceCount": 7,
    "heads": [
+    {
+     "id": "c134",
+     "title": "习近平会见澳大利亚总理阿尔巴尼斯",
+     "titleEn": "习近平会见澳大利亚总理阿尔巴尼斯",
+     "summary": "11月20日上午，国家主席习近平在深圳会见了来华出席亚太经合组织领导人非正式会议 的澳大利亚总理阿尔巴尼斯。",
+     "source": "人民网",
+     "sourceList": [
+      "人民网"
+     ],
+     "region": "中国大陆",
+     "time": "2026-12-09T08:00:00+08:00",
+     "url": "http://pic.people.com.cn/n1/2026/1120/c426981-40837847.html",
+     "category": "其他",
+     "keywords": []
+    },
+    {
+     "id": "c129",
+     "title": "2026年前11个月医保基金预付927亿元",
+     "titleEn": "2026年前11个月医保基金预付927亿元",
+     "summary": "截至2026年11月，全国医保部门累计向定点医药机构预付医保基金927亿元，以缓解医 疗机构资金压力。",
+     "source": "新华网",
+     "sourceList": [
+      "新华网"
+     ],
+     "region": "中国大陆",
+     "time": "2026-12-09T08:00:00+08:00",
+     "url": "http://www.xinhuanet.com/20261209/1c3b95e3783f4656a1efea24d5ba7b4b/c.html",
+     "category": "其他",
+     "keywords": []
+    },
     {
      "id": "c027",
      "title": "官邸闯入、男子被判有期徒刑十五年 自民党总部也遭到汽油弹袭击—东京地方法院判决",
@@ -1716,6 +1865,21 @@ module.exports = {
      "time": "2026-12-09T05:45:00+00:00",
      "url": "https://www.jiji.com/jc/article?k=2026120900768&g=soc&m=rss",
      "category": "地缘政治与战争",
+     "keywords": []
+    },
+    {
+     "id": "c138",
+     "title": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+     "titleEn": "84亿买一家营收1.4亿的亏损公司，豪威集团的光芯片赌局",
+     "summary": "豪威集团宣布以84亿元收购一家年营收仅为1.4亿元且持续亏损的公司，此举意在布局 光芯片领域。",
+     "source": "界面新闻",
+     "sourceList": [
+      "界面新闻"
+     ],
+     "region": "中国大陆",
+     "time": "2026-12-09T08:00:00+08:00",
+     "url": "https://www.jiemian.com/article/15418779.html",
+     "category": "其他",
      "keywords": []
     },
     {
@@ -1747,23 +1911,43 @@ module.exports = {
      "url": "https://udn.com/news/story/7266/9929621",
      "category": "社会与民生",
      "keywords": []
+    },
+    {
+     "id": "c149",
+     "title": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+     "titleEn": "T早报｜字节跳动调整组织架构；微软总裁呼吁监管AI；谷歌发布全新图像生成模型",
+     "summary": "T早报｜字节跳动调整组织架构，宣布打破BU制，进行组织架构调整。",
+     "source": "财新网",
+     "sourceList": [
+      "财新网"
+     ],
+     "region": "中国大陆",
+     "time": "2026-12-09T08:00:00+08:00",
+     "url": "https://www.caixin.com/2026-12-09/102513402.html",
+     "category": "其他",
+     "keywords": []
     }
    ],
    "sources": [
+    "人民网",
+    "新华网",
     "時事通信 Jiji",
+    "界面新闻",
     "经济日报",
-    "联合报"
+    "联合报",
+    "财新网"
    ]
   }
  },
  "stats": {
   "date": "2026-12-09",
-  "total": 82,
-  "sources": 33,
+  "total": 91,
+  "sources": 39,
   "regions": {
    "日本": 21,
    "台湾地区": 6,
-   "欧美": 55
+   "欧美": 55,
+   "中国大陆": 9
   }
  }
 };
