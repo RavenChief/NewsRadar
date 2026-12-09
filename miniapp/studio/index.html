@@ -457,6 +457,7 @@ td.num { font-family: var(--serif); font-size: 17px; }
       <a class="tab" data-tab="cats" href="cats.html" title="打开「分类清单」页面">分类清单</a>
       <a class="tab" data-tab="sources" href="sources.html" title="打开「来源报纸」页面">来源报纸</a>
       <a class="tab" data-tab="workflow" href="workflow.html" title="打开「选题工作流」页面">选题工作流</a>
+      <a class="tab" data-tab="review" href="review.html" title="打开「待审核」页面">待审核</a>
     </div>
 
     <!-- 新闻 -->
@@ -635,6 +636,45 @@ td.num { font-family: var(--serif); font-size: 17px; }
       <div class="workflow-box">
         <h3>1 篇深度评论</h3>
         <div class="hint" id="wfReviewHint"></div>
+      </div>
+    </section>
+
+    <!-- 待审核 -->
+    <section class="panel" id="panel-review">
+      <div class="sec-head">
+        <div>
+          <h2>待审核 · AI 梳理草稿</h2>
+          <p>AI 梳理产出的简报 / 选题 / 深评草稿在此审核。修改只写草稿层，<b>不影响 content.json 真源</b>；三类全部通过后才能进入发布链路。</p>
+        </div>
+        <div class="tools">
+          <input type="date" id="rvDate" style="padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)">
+          <button class="btn btn-sm" id="btnRvLoad">载入草稿</button>
+        </div>
+      </div>
+      <div class="summary-strip">
+        <div class="summary-card accent"><div class="n" id="rvRunId">—</div><div class="l">运行 ID</div></div>
+        <div class="summary-card"><div class="n" id="rvBrief">—</div><div class="l">简报</div></div>
+        <div class="summary-card"><div class="n" id="rvTopic">—</div><div class="l">选题</div></div>
+        <div class="summary-card"><div class="n" id="rvDeep">—</div><div class="l">深评</div></div>
+        <div class="summary-card"><div class="n" id="rvStatus">—</div><div class="l">整体状态</div></div>
+      </div>
+      <div class="hint" id="rvStatusMsg">选择日期并载入草稿；无草稿时请先运行梳理流水线。</div>
+      <div class="workflow-box">
+        <div class="tabs" style="margin-bottom:12px">
+          <a class="tab on" data-rv-kind="brief" href="javascript:void(0)">简报 brief</a>
+          <a class="tab" data-rv-kind="topic" href="javascript:void(0)">选题 topic</a>
+          <a class="tab" data-rv-kind="deep" href="javascript:void(0)">深评 deep</a>
+        </div>
+        <div id="rvEditor" style="min-height:120px"></div>
+        <div class="tools" style="margin-top:12px">
+          <button class="btn btn-sm" id="btnRvApprove">通过本类</button>
+          <button class="btn btn-sm" id="btnRvReject">驳回本类</button>
+          <span class="hint" id="rvEditMsg" style="margin-left:8px"></span>
+        </div>
+      </div>
+      <div class="workflow-box">
+        <h3>审核改动记录（字段级 diff）</h3>
+        <div id="rvReviews" class="hint">暂无改动</div>
       </div>
     </section>
   </div>
@@ -1576,14 +1616,15 @@ $('#srcBody').addEventListener('click', (e) => {
  * sources.html / workflow.html —— 点功能键就是真正跳页（可刷新、可直接分享链接）。
  * 这些 URL 都由 server.py 返回本文件，此处只按地址决定显示哪个 panel。
  */
-const PAGE_TABS = ['news', 'hot', 'smart', 'cats', 'sources', 'workflow'];
+const PAGE_TABS = ['news', 'hot', 'smart', 'cats', 'sources', 'workflow', 'review'];
 const PAGE_TITLES = {
   news: '新闻收录',
   hot: '今日最热 20 条',
   smart: '智能分类',
   cats: '分类清单',
   sources: '来源报纸',
-  workflow: '选题工作流'
+  workflow: '选题工作流',
+  review: '待审核'
 };
 
 function currentPage() {
@@ -1596,6 +1637,142 @@ function showPage(name) {
   document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'panel-' + name));
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.tab === name));
   if (PAGE_TITLES[name]) document.title = 'NewsRadar · ' + PAGE_TITLES[name];
+  if (name === 'review' && !rvState.loaded) initReview();
+}
+
+/* ===== 待审核面板（审核前草稿层；只写草稿，不碰 content.json）===== */
+const rvState = { loaded: false, date: '', runId: '', kind: 'brief', draft: null, reviews: [] };
+
+async function initReview() {
+  rvState.loaded = true;
+  const today = new Date().toISOString().slice(0, 10);
+  $('#rvDate').value = today;
+  $('#btnRvLoad').addEventListener('click', loadReviewRuns);
+  $('#btnRvApprove').addEventListener('click', () => submitReview('approved'));
+  $('#btnRvReject').addEventListener('click', () => submitReview('rejected'));
+  document.querySelectorAll('[data-rv-kind]').forEach(a => {
+    a.addEventListener('click', () => {
+      document.querySelectorAll('[data-rv-kind]').forEach(x => x.classList.toggle('on', x === a));
+      rvState.kind = a.dataset.rvKind;
+      renderReviewDraft();
+    });
+  });
+  await loadReviewRuns();
+}
+
+async function loadReviewRuns() {
+  const day = $('#rvDate').value;
+  if (!day) return;
+  rvState.date = day;
+  try {
+    const res = await fetch('/api/review/runs?date=' + encodeURIComponent(day), { cache: 'no-store' });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || '载入失败');
+    if (!data.runs.length) {
+      rvState.runId = ''; rvState.draft = null;
+      $('#rvRunId').textContent = '—';
+      $('#rvBrief').textContent = $('#rvTopic').textContent = $('#rvDeep').textContent = '—';
+      $('#rvStatus').textContent = '无草稿';
+      $('#rvStatusMsg').textContent = '当日暂无草稿。请先运行梳理流水线（curate）。';
+      $('#rvEditor').innerHTML = '<div class="hint">无草稿可审核</div>';
+      $('#rvReviews').textContent = '暂无改动';
+      return;
+    }
+    const run = data.runs[data.runs.length - 1]; // 最新一次运行
+    rvState.runId = run.runId;
+    $('#rvRunId').textContent = run.runId.slice(-12);
+    const badge = k => run.kinds[k].decision || '—';
+    $('#rvBrief').textContent = badge('brief');
+    $('#rvTopic').textContent = badge('topic');
+    $('#rvDeep').textContent = badge('deep');
+    $('#rvStatus').textContent = run.status;
+    $('#rvStatusMsg').textContent = '三类全部 approved 后整体状态才变为 approved，方可进入发布。';
+    await loadReviewDraft();
+  } catch (e) {
+    $('#rvStatusMsg').textContent = '载入失败：' + e.message;
+  }
+}
+
+async function loadReviewDraft() {
+  const q = new URLSearchParams({ date: rvState.date, runId: rvState.runId, kind: rvState.kind });
+  const res = await fetch('/api/review/draft?' + q, { cache: 'no-store' });
+  const data = await res.json();
+  if (!data.ok) throw new Error(data.error || '读取草稿失败');
+  rvState.draft = data.draft;
+  rvState.reviews = data.reviews || [];
+  renderReviewDraft();
+  renderReviewReviews();
+}
+
+function renderReviewDraft() {
+  const d = rvState.draft;
+  const box = $('#rvEditor');
+  if (!d) { box.innerHTML = '<div class="hint">无草稿</div>'; return; }
+  // 顶层标量字段可编辑；数组/对象字段只读展示为 JSON
+  let html = '';
+  for (const [k, v] of Object.entries(d)) {
+    if (['date', 'runId', 'engine'].includes(k)) continue;
+    if (typeof v === 'string' || typeof v === 'number') {
+      const isLong = String(v).length > 60;
+      html += `<div style="margin-bottom:10px"><label style="font-size:12px;color:var(--ink-2)">${k}</label>`;
+      html += isLong
+        ? `<textarea data-rv-field="${k}" rows="3" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)">${escapeHtml(String(v))}</textarea>`
+        : `<input data-rv-field="${k}" value="${escapeHtml(String(v))}" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)">`;
+      html += `</div>`;
+    } else {
+      html += `<div style="margin-bottom:10px"><label style="font-size:12px;color:var(--ink-2)">${k}（只读）</label>`;
+      html += `<pre style="white-space:pre-wrap;max-height:180px;overflow:auto;padding:8px;background:var(--paper);border-radius:6px;font-size:12px">${escapeHtml(JSON.stringify(v, null, 2))}</pre></div>`;
+    }
+  }
+  box.innerHTML = html || '<div class="hint">该草稿暂无可编辑字段</div>';
+}
+
+function renderReviewReviews() {
+  const rs = rvState.reviews.filter(r => r.kind === rvState.kind);
+  if (!rs.length) { $('#rvReviews').textContent = '暂无改动'; return; }
+  $('#rvReviews').innerHTML = rs.map(r => {
+    if (r.action === 'patch' && r.diff) {
+      return `<div style="margin-bottom:6px">· ${escapeHtml(r.at)} 修改 <b>${escapeHtml(r.diff.field)}</b>：${escapeHtml(String(r.diff.old))} → ${escapeHtml(String(r.diff.new))}</div>`;
+    }
+    return `<div style="margin-bottom:6px">· ${escapeHtml(r.at)} ${escapeHtml(r.action)}${r.note ? '：' + escapeHtml(r.note) : ''}</div>`;
+  }).join('');
+}
+
+async function submitReview(decision) {
+  if (!rvState.runId) { alert('请先载入草稿'); return; }
+  // 先把编辑框里的标量改动逐条 patch 保存，再提交审核决定
+  const fields = document.querySelectorAll('#rvEditor [data-rv-field]');
+  try {
+    for (const el of fields) {
+      const field = el.dataset.rvField;
+      const oldVal = (rvState.draft || {})[field];
+      const newVal = el.value;
+      if (String(oldVal) !== String(newVal)) {
+        const res = await fetch('/api/review/patch', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ date: rvState.date, runId: rvState.runId, kind: rvState.kind, field, value: newVal })
+        });
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error || '保存改动失败');
+      }
+    }
+    const res = await fetch('/api/review/decision', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ date: rvState.date, runId: rvState.runId, kind: rvState.kind, decision })
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || '审核提交失败');
+    $('#rvEditMsg').textContent = decision === 'approved' ? '已通过' : '已驳回';
+    await loadReviewRuns();
+    await loadReviewDraft();
+    renderReviewReviews();
+  } catch (e) {
+    $('#rvEditMsg').textContent = '失败：' + e.message;
+  }
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
 /* 跨页面带参：?q= 关键词（分类清单/来源表跳「新闻收录」时用） */

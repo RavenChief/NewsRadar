@@ -24,6 +24,7 @@ from typing import Any
 import classifier
 import edition
 import preview
+import review_api
 
 STUDIO = Path(__file__).resolve().parent
 APP = STUDIO.parent
@@ -37,7 +38,7 @@ INDEX = STUDIO / "index.html"
 PAGE_ROUTES: tuple[str, ...] = (
     "/", "/index.html", "/news.html",
     "/hot.html", "/smart.html", "/cats.html",
-    "/sources.html", "/workflow.html",
+    "/sources.html", "/workflow.html", "/review.html",
 )
 
 MAX_BODY = 8 * 1024 * 1024  # 8 MiB，足够容纳全部新闻底稿
@@ -225,6 +226,23 @@ class StudioHandler(BaseHTTPRequestHandler):
                         for d, c in sorted(dates.items(), key=lambda kv: -kv[1])
                     ],
                 })
+            elif path == "/api/review/runs":
+                # 待审核草稿：列出某日的运行及三类草稿状态（?date=YYYY-MM-DD）
+                from urllib.parse import parse_qs, urlparse
+                query = parse_qs(urlparse(self.path).query)
+                day = (query.get("date") or [""])[0] or date.today().isoformat()
+                self._json(200, {"ok": True, "date": day, "runs": review_api.list_runs(day)})
+            elif path == "/api/review/draft":
+                from urllib.parse import parse_qs, urlparse
+                query = parse_qs(urlparse(self.path).query)
+                day = (query.get("date") or [""])[0]
+                run_id = (query.get("runId") or [""])[0]
+                kind = (query.get("kind") or [""])[0]
+                if not day or not run_id or not kind:
+                    raise ApiError(400, "缺少 date / runId / kind")
+                draft = review_api.get_draft(day, run_id, kind)
+                manifest = review_api.get_manifest(day, run_id)
+                self._json(200, {"ok": True, "draft": draft, "reviews": manifest.get("reviews", [])})
             elif path == "/api/health":
                 self._json(200, {"ok": True, "service": "newsradar-studio"})
             else:
@@ -237,6 +255,31 @@ class StudioHandler(BaseHTTPRequestHandler):
     def do_POST(self) -> None:  # noqa: N802
         path = self.path.split("?", 1)[0]
         try:
+            if path in ("/api/review/patch", "/api/review/decision"):
+                # 审核操作：字段级修改 / 通过驳回。只写草稿层，不碰 content.json。
+                raw = self._read_body()
+                try:
+                    payload = json.loads(raw.decode("utf-8"))
+                except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                    raise ApiError(400, f"请求体不是合法 UTF-8 JSON：{exc}") from exc
+                day = str(payload.get("date") or "")
+                run_id = str(payload.get("runId") or "")
+                kind = str(payload.get("kind") or "")
+                if not day or not run_id or not kind:
+                    raise ApiError(400, "缺少 date / runId / kind")
+                if path == "/api/review/patch":
+                    field = str(payload.get("field") or "")
+                    if not field:
+                        raise ApiError(400, "缺少 field")
+                    result = review_api.patch(day, run_id, kind, field, payload.get("value"))
+                    self._json(200, {"ok": True, "draft": result})
+                else:
+                    decision = str(payload.get("decision") or "")
+                    if decision not in ("approved", "rejected"):
+                        raise ApiError(400, "decision 必须是 approved / rejected")
+                    result = review_api.review(day, run_id, kind, decision, payload.get("note", ""))
+                    self._json(200, {"ok": True, "status": result.get("status")})
+                return
             if path == "/api/preview":
                 # 预览「当前内存态」内容：含尚未保存的编辑
                 raw = self._read_body()
