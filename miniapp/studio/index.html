@@ -198,6 +198,16 @@ input[type=text]:focus, input[type=search]:focus { border-color: var(--accent); 
   position: absolute; left: 50%; top: 50%; width: 6px; height: 6px;
   margin: -3px 0 0 -3px; background: var(--rust); border-radius: 50%; z-index: 1;
 }
+.front-plate.has-img { height: auto; }
+.front-plate.has-img::before,
+.front-plate.has-img::after,
+.front-plate.has-img .front-plate-mark { display: none; }
+.front-plate-img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.front-plate.has-img .front-plate-img {
+  height: auto; object-fit: contain;
+}
 .front-plate-cap {
   position: absolute; left: 12px; bottom: 9px;
   font-size: 9px; letter-spacing: 2px; color: var(--paper-line);
@@ -223,6 +233,40 @@ input[type=text]:focus, input[type=search]:focus { border-color: var(--accent); 
   padding: 26px; border: 1px dashed var(--paper-line); border-radius: 2px;
   color: var(--ink-3); font-size: 13px; text-align: center;
 }
+
+/* ===== 国际新闻概览（al-monitor 风格栏目分区） ===== */
+.worldview { background: var(--card); border: 1px solid var(--paper-line); border-radius: 2px; padding: 0 0 26px; }
+.wv-masthead { padding: 20px 24px 14px; border-bottom: 3px double var(--ink); }
+.wv-masthead h3 { font-family: var(--serif); font-size: 22px; margin: 0; letter-spacing: -.3px; }
+.wv-masthead .wv-sub { font-size: 10.5px; letter-spacing: 2px; color: var(--warm); margin-top: 5px; }
+.wv-masthead .wv-updated { float: right; font-size: 10.5px; color: var(--ink-3); letter-spacing: .5px; }
+.wv-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 0; }
+.wv-lead { padding: 22px 24px; border-right: 1px solid var(--paper-line); }
+.wv-lead-img { width: 100%; height: 210px; object-fit: cover; display: block; margin-bottom: 14px; background: var(--paper); }
+.wv-kicker { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 2px; color: #fff; background: var(--rust); padding: 3px 9px; border-radius: 1px; }
+.wv-kicker.soft { background: transparent; color: var(--rust); border: 1px solid var(--rust); }
+.wv-lead h4 { font-family: var(--serif); font-size: 27px; line-height: 1.28; letter-spacing: -.4px; margin: 12px 0 8px; color: var(--ink); }
+.wv-lead p { font-size: 13px; line-height: 1.7; color: var(--ink-2); margin: 0 0 12px; }
+.wv-byline { font-size: 11px; color: var(--ink-3); letter-spacing: .4px; }
+.wv-byline .src { color: var(--rust); font-weight: 600; }
+.wv-side { padding: 22px 24px; }
+.wv-col { margin-bottom: 20px; }
+.wv-col:last-child { margin-bottom: 0; }
+.wv-col-h { display: flex; align-items: center; gap: 8px; border-bottom: 2px solid var(--ink); padding-bottom: 6px; margin-bottom: 10px; }
+.wv-col-h b { font-family: var(--serif); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+.wv-col-h .n { font-size: 10px; color: var(--ink-3); margin-left: auto; }
+.wv-item { display: flex; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--paper-line); }
+.wv-item:last-child { border-bottom: 0; }
+.wv-num { font-family: var(--serif); font-size: 17px; color: var(--rust); font-weight: 700; min-width: 20px; line-height: 1.2; }
+.wv-item a { color: var(--ink); font-size: 13px; font-weight: 600; line-height: 1.5; text-decoration: none; }
+.wv-item a:hover { color: var(--rust); }
+.wv-item .meta { font-size: 10.5px; color: var(--ink-3); margin-top: 3px; }
+.wv-item .tag { display: inline-block; font-size: 9px; letter-spacing: 1px; padding: 1px 5px; border: 1px solid var(--paper-line); color: var(--ink-2); border-radius: 1px; margin-right: 5px; }
+.wv-item .tag.multi { border-color: var(--rust); color: var(--rust); }
+.wv-foot { padding: 14px 24px 0; border-top: 1px solid var(--paper-line); margin-top: 8px; font-size: 10.5px; color: var(--ink-3); letter-spacing: .4px; }
+.wv-sections { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 28px; padding: 0 24px; }
+.wv-sec { padding-top: 20px; }
+@media (max-width: 900px) { .wv-grid, .wv-sections { grid-template-columns: 1fr; } .wv-lead { border-right: 0; border-bottom: 1px solid var(--paper-line); } }
 
 
 /* 智能分类 */
@@ -480,6 +524,14 @@ td.num { font-family: var(--serif); font-size: 17px; }
 
       <div class="sec-head" style="margin-top:32px">
         <div>
+          <h2>国际新闻概览</h2>
+          <p>按栏目分区呈现跨平台要闻：头条 / 独家 / 最新 / 分析 / 编辑精选。基于本期收录条目，点标题跳原文。</p>
+        </div>
+      </div>
+      <div class="worldview" id="worldView"></div>
+
+      <div class="sec-head" style="margin-top:32px">
+        <div>
           <h2>新闻收录</h2>
           <p>勾选要进入小程序首页的新闻，直接编辑标题与摘要，用序号调整顺序。</p>
         </div>
@@ -505,7 +557,7 @@ td.num { font-family: var(--serif); font-size: 17px; }
         <div class="summary-card accent"><div class="n" id="sumIncluded">0</div><div class="l">已收录进入小程序</div></div>
         <div class="summary-card"><div class="n" id="sumTotal">0</div><div class="l" id="sumTotalLabel">本期条数</div></div>
         <div class="summary-card"><div class="n" id="sumMulti">0</div><div class="l">多源报道</div></div>
-        <div class="summary-card"><div class="n" id="sumSources">0</div><div class="l">来源报纸</div></div>
+        <div class="summary-card"><div class="n" id="sumSources">0</div><div class="l" id="sumSourcesLabel">本期来源 / 全库</div></div>
         <div class="summary-card"><div class="n" id="sumFresh">0</div><div class="l">新鲜（≤3天）</div></div>
         <div class="summary-card"><div class="n" id="sumStale">0</div><div class="l">过期（&gt;14天）</div></div>
         <div class="summary-card"><div class="n" id="sumNoTime">0</div><div class="l">缺发布时间</div></div>
@@ -892,6 +944,8 @@ function renderAll() {
   $('#sumTotalLabel').textContent = SCOPE_ALL ? '全部日期条数' : '本期条数';
   $('#sumMulti').textContent = s.multi;
   $('#sumSources').textContent = s.sources;
+  const allSources = (content.sources || []).length;
+  $('#sumSourcesLabel').textContent = `本期来源 / 全库 ${allSources} 家`;
   // 期次切换下拉：把条数写进选项，避免用户不知道切过去有多少
   const scopeSel = $('#scopeFilter');
   if (scopeSel) {
@@ -1036,8 +1090,10 @@ function renderFront() {
     return;
   }
   const src = (lead.sources || [''])[0];
+  const cover = lead.image
+    ? `<img class="front-plate-img" src="${esc(lead.image)}" alt="头条封面" loading="lazy">` : '';
   box.innerHTML = `<div class="front-card">
-  <div class="front-plate"><div class="front-plate-mark"></div>
+  <div class="front-plate${cover ? ' has-img' : ''}">${cover}<div class="front-plate-mark"></div>
     <span class="front-plate-cap">NEWSRADAR · FRONT PAGE</span></div>
   <div class="front-kicker"><span class="front-kicker-t">头条</span>
     <div class="front-kicker-line"></div>
@@ -1073,8 +1129,59 @@ function freshnessOf(item) {
   return { level: '过期', ageDays: age, label: Math.floor(age) + ' 天前' };
 }
 
+/* al-monitor 风格：国际新闻概览（栏目分区） */
+function renderWorld() {
+  const box = $('#worldView');
+  if (!box) return;
+  const pool = (content.news || []).filter(x => x.included);
+  if (!pool.length) { box.innerHTML = '<div class="front-empty">还没有收录条目 — 下方勾选后这里会生成栏目概览</div>'; return; }
+  const byTime = [...pool].sort((a, b) => String(b.time || '').localeCompare(String(a.time || '')));
+  const byHeat = [...pool].sort((a, b) => (b.heat || (b.sources || []).length) - (a.heat || (a.sources || []).length) || String(b.time || '').localeCompare(String(a.time || '')));
+  const lead = byHeat[0];
+  const multi = byHeat.filter(x => (x.sources || []).length >= 2);
+  const analysis = pool.filter(x => ['地缘政治与战争', '财经', '科技'].includes(x.category));
+  const editors = byHeat.slice(0, 6);
+  const date = (content.meta && (content.meta.editionDate || content.meta.date)) || '';
+  const srcOf = x => (x.sources || [])[0] || '';
+  const item = (x, i, tag) => `<div class="wv-item">
+    <span class="wv-num">${String(i + 1).padStart(2, '0')}</span>
+    <div><a href="${esc(x.url || '#')}" target="_blank" rel="noopener">${esc(x.title || '')}</a>
+    <div class="meta">${tag ? `<span class="tag${tag === '独家' ? ' multi' : ''}">${esc(tag)}</span>` : ''}${esc(srcOf(x))} · ${esc(x.region || '')}</div></div></div>`;
+  const col = (title, arr, tag) => `<div class="wv-col">
+    <div class="wv-col-h"><b>${esc(title)}</b><span class="n">${arr.length} 条</span></div>
+    ${arr.slice(0, 5).map((x, i) => item(x, i, tag)).join('') || '<div class="wv-item"><span class="meta">暂无</span></div>'}
+  </div>`;
+  box.innerHTML = `
+    <div class="wv-masthead">
+      <span class="wv-updated">期次 ${esc(date)} · 更新 ${new Date().toLocaleDateString('zh-CN')}</span>
+      <h3>NewsRadar 国际新闻概览</h3>
+      <div class="wv-sub">ASIA · US · CHINA · RUSSIA · EUROPE — 跨平台主流媒体要闻</div>
+    </div>
+    <div class="wv-grid">
+      <div class="wv-lead">
+        ${lead.image ? `<img class="front-plate-img" style="height:210px" src="${esc(lead.image)}" alt="头条封面" loading="lazy">` : ''}
+        <span class="wv-kicker">头条 · LEAD</span>
+        <h4>${esc(lead.title || '')}</h4>
+        <p>${esc(lead.summary || '')}</p>
+        <div class="wv-byline"><span class="src">${esc(srcOf(lead))}</span> · ${esc(lead.region || '')} · ${esc((lead.time || '').slice(0, 10))}</div>
+      </div>
+      <div class="wv-side">
+        <div class="wv-col-h"><b>Breaking</b><span class="n">最新快讯</span></div>
+        ${byTime.slice(0, 5).map((x, i) => item(x, i, '')).join('')}
+      </div>
+    </div>
+    <div class="wv-sections">
+      ${col('Exclusive 独家', multi, '独家')}
+      ${col('Analysis 分析', analysis, '分析')}
+      ${col('Latest News 最新', byTime, '')}
+      ${col("Editor's choice 编辑精选", editors, '精选')}
+    </div>
+    <div class="wv-foot">共 ${pool.length} 条收录 · ${(content.sources || []).length} 家信源 · 头条按热度、快讯按时间排序 · 点标题查看原文</div>`;
+}
+
 function renderNews() {
   renderFront();
+  renderWorld();
   const q = ($('#newsSearch').value || '').trim().toLowerCase();
   const filter = $('#newsFilter').value;
   const list = scopeNews().filter(x => {
